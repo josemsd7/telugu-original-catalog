@@ -1,3 +1,4 @@
+import {releaseCheck,correctYear,conflictingEdition} from './release-checks.mjs';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {VERSION,LANGUAGES,normalize,parallelMap,wikiQuery,wikiRecords,releaseDate,newestFirst} from './identity.mjs';
@@ -26,7 +27,7 @@ export function parseSource(html,kind='ottreleasemovies',referenceDate=indiaDate
 }
 
 export function cleanTitle(title) {
-  return String(title||'').replace(/\b(?:web\s*series|movie|film)\b/gi,' ').replace(/\([^)]*\b(?:telugu|tamil|hindi|202\d)\b[^)]*\)/gi,' ').replace(/\b(?:season\s*\d+|\d+\s*-?\s*episodes?)\b/gi,' ').replace(/\bIII\b/g,'3').replace(/\bII\b/g,'2').replace(/\s+/g,' ').trim();
+  return String(title||'').replace(/\b(?:web\s*series|movie|film)\b/gi,' ').replace(/\([^)]*\b(?:telugu|tamil|hindi|kannada|malayalam|202\d)\b[^)]*\)/gi,' ').replace(/\b(?:season\s*\d+|\d+\s*-?\s*episodes?)\b/gi,' ').replace(/\bIII\b/g,'3').replace(/\bII\b/g,'2').replace(/\s+/g,' ').trim();
 }
 const titleKey=value=>normalize((titleAliases(cleanTitle(value))[0]||cleanTitle(value)).replace(/&/g,' and ').replace(/\b(?:and|the)\b/gi,' '));
 const phonetic=value=>titleKey(value).replace(/h/g,'').replace(/[gk]/g,'k').replace(/[td]/g,'t').replace(/[bp]/g,'p').replace(/[vw]/g,'v').replace(/(.)\1+/g,'$1');
@@ -36,6 +37,7 @@ const titleVariants=value=>{
   return [...new Set([...titleAliases(main),...aliases,...titleAliases(full)].filter(Boolean))];
 };
 export function titleScore(source,title) {
+  if(conflictingEdition(cleanTitle(source),cleanTitle(title)))return 0;
   const sourceVariants=titleVariants(source),targetVariants=titleVariants(title);
   if(sourceVariants.some(x=>targetVariants.some(y=>titleKey(x)===titleKey(y))))return 100;
   if(sourceVariants.some(x=>targetVariants.some(y=>phonetic(x)===phonetic(y))))return 90;
@@ -104,7 +106,12 @@ export function assessFilm(row,match,identity,facts) {
   if((row.requiresFilmYearForDate||['etv-official','sun-official'].includes(row.sourceKey))&&!meta.year)return {reason:'film_year_unconfirmed_for_platform_date'};
   const confirmed=confirmedIdentity(row,meta);
   if(confirmed?.ignoredTmdbId&&confirmed.ignoredTmdbId===meta.tmdbId)facts=undefined;
-  if(identity?.items.length>1)return {reason:'ambiguous_identity'};
+  // Both Wikidata entries for Zebra point to the same Indian Telugu film.
+  const zebra=meta.id==='tt27757690'&&meta.year==='2024'&&meta.tmdbId==='1035998'
+    &&meta.cast?.includes('Satyadev Kancharana')&&meta.cast.includes('Priya Bhavani Shankar')
+    &&identity?.tmdbIds?.join()==='1035998'&&identity.languages.join()==='Q8097'
+    &&identity.countries.join()==='Q668'&&identity.items.every(q=>['Q118431767','Q130375724'].includes(q));
+  if(identity?.items.length>1&&!zebra)return {reason:'ambiguous_identity'};
   if(facts&&![meta.name,...(meta.aliases||[])].some(name=>matchingPageTitle(name,facts.title)))return {reason:'original_language_identity_conflict'};
   const countries=meta.countries||[];
   if(countries.length&&!countries.includes('india'))return {reason:'non_indian_film'};
@@ -175,7 +182,7 @@ export async function refreshFromOtt(previous={},options={}) {
   async function search(row) {
     const key=titleKey(row.title),cached=searchCache[key];
     const recover=recoverKeys.has(key)&&cached?.recoveryVersion!==1;
-    const relevant=hit=>!hit.year||(Number(hit.year)<=Number(row.ottReleaseDate.slice(0,4))&&Number(hit.year)>=Number(row.ottReleaseDate.slice(0,4))-1);
+    const relevant=hit=>!hit.year||releaseCheck(row,hit).verificationUrl||(Number(hit.year)<=Number(row.ottReleaseDate.slice(0,4))&&Number(hit.year)>=Number(row.ottReleaseDate.slice(0,4))-1);
     const promiseKey=key+'|'+row.ottReleaseDate.slice(0,4);
     if(!recover&&cached?.schemaVersion===SEARCH_SCHEMA&&stamp(cached,now,cached?.hits.some(relevant)?WEEK:SIX_HOURS)){
       const hits=cached.hits.filter(x=>titleScore(row.title,x.name)>0&&relevant(x)).slice(0,8);
@@ -226,18 +233,27 @@ export async function refreshFromOtt(previous={},options={}) {
       let found=await search(row);
       if(confirmed?.ignoredTmdbId){
         if(!confirmedProofs.has(confirmed.id))confirmedProofs.set(confirmed.id,imdbTitleSearch(confirmed.title,'movie',fetcher,x=>x.id===confirmed.id));
-        const proof=await confirmedProofs.get(confirmed.id);found=[...new Map([...found,...proof].map(x=>[x.id,x])).values()];
+        let proof=[];
+        try{proof=await confirmedProofs.get(confirmed.id);}
+        catch(error){
+          const prior=metaCache[confirmed.id];
+          if(!confirmedIdentity(row,prior||{}))throw error;
+          warnings.push(row.title+': using previously confirmed ID after '+error.message);
+          proof=[prior];
+        }found=[...new Map([...found,...proof].map(x=>[x.id,x])).values()];
       }
-      const hits=found.filter(x=>titleScore(row.title,x.name)>0&&(!row.movieYearHint||!x.year||x.year===row.movieYearHint)&&(!confirmed||x.id===confirmed.id)).slice(0,8);
+      const hits=found.filter(x=>titleScore(row.title,x.name)>0&&(!confirmed||x.id===confirmed.id)).slice(0,8);
       const matches=[];let staleListing=false;
       for(const hit of hits){
-        if(hit.year&&Number(row.ottReleaseDate.slice(0,4))-Number(hit.year)>1){staleListing=true;continue;}
+        if(hit.year&&releaseCheck(row,hit).reason==='older_film_relisted_as_new'&&!['tt8142672','tt24330430','tt24060892'].includes(hit.id)){staleListing=true;continue;}
         if(hit.year&&Number(hit.year)>Number(row.ottReleaseDate.slice(0,4)))continue;
-        const meta=await getMeta(hit);
+        const meta=correctYear(await getMeta(hit));
         if(confirmed&&!confirmedIdentity(row,meta))continue;
         if(meta.type!=='movie'||(meta.year&&Number(meta.year)>Number(row.ottReleaseDate.slice(0,4)))||(row.movieYearHint&&meta.year&&row.movieYearHint!==meta.year))continue;
-        if(meta.year&&Number(row.ottReleaseDate.slice(0,4))-Number(meta.year)>1){staleListing=true;continue;}
+        const {reason}=releaseCheck(row,meta);
+        if(reason){if(reason==='older_film_relisted_as_new')staleListing=true;continue;}
         const castText=normalize(row.castText),castMatches=[...(meta.cast||[]),...(meta.directors||[])].filter(x=>normalize(x).length>=4&&castText.includes(normalize(x))).length;
+        if(conflictingEdition(cleanTitle(row.title),cleanTitle(meta.name)))continue;
         const score=metadataTitleScore(row.title,meta);
         matches.push({row,meta,titleScore:score,castMatches,score:score+Math.min(castMatches,4)*15});
       }
@@ -297,19 +313,21 @@ export async function refreshFromOtt(previous={},options={}) {
     const correction=confirmedIdentity(row,meta);
     const pagePoster=correction?.ignoredTmdbId&&correction.ignoredTmdbId===meta.tmdbId?null:originalCache[meta.tmdbId]?.poster;
     const posters=[...new Set([meta.poster,`https://images.metahub.space/poster/small/${meta.id}/img`,pagePoster].filter(Boolean))];
-    const listing={sourceName:row.sourceName||'OTTReleaseMovies',sourceUrl:row.sourceUrl,title:row.title,ottReleaseDate:row.ottReleaseDate,platforms:row.platforms,providerUrl:row.providerUrl,dateYearInferred:row.dateYearInferred,castEvidenceUrl:row.castEvidenceUrl,metadataEvidence:row.officialMetadataEvidence};
+    const verified=releaseCheck(row,meta);
+    const platforms=verified.platforms||row.platforms;
+    const listing={verificationUrl:verified.verificationUrl,yearSource:meta.yearSource,sourceName:row.sourceName||'OTTReleaseMovies',sourceUrl:row.sourceUrl,title:row.title,ottReleaseDate:row.ottReleaseDate,platforms,providerUrl:row.providerUrl,dateYearInferred:row.dateYearInferred,castEvidenceUrl:row.castEvidenceUrl,metadataEvidence:row.officialMetadataEvidence};
     const old=byId.get(meta.id);
     if(old){
-      old.platforms=[...new Set([...old.platforms,...row.platforms])];
+      old.platforms=[...new Set([...old.platforms,...platforms])];
       const existingListing=old.releaseListings.find(x=>x.sourceUrl===listing.sourceUrl&&x.ottReleaseDate===listing.ottReleaseDate&&x.title===listing.title);
-      if(existingListing)existingListing.platforms=[...new Set([...existingListing.platforms,...listing.platforms])];
+      if(existingListing)existingListing.platforms=[...new Set([...existingListing.platforms,...platforms])];
       else old.releaseListings.push(listing);
       if(row.ottReleaseDate<old.ottReleaseDate)old.ottReleaseDate=row.ottReleaseDate;
       continue;
     }
     byId.set(meta.id,{id:meta.id,type:'movie',name:cleanTitle(row.title),canonicalName:meta.name,poster:posters[0],posterCandidates:posters,releaseInfo:meta.year||undefined,released:meta.released||undefined,genres:languages,
       description:'',releaseListings:[listing],countryEvidence:assessment.countryEvidence,countrySourceUrl:assessment.countrySourceUrl,
-      links:[{name:'OTT release source',category:'Source',url:row.sourceUrl},...(assessment.originalSourceUrl?[{name:'Original language',category:'Source',url:assessment.originalSourceUrl}]:[])],ottReleaseDate:row.ottReleaseDate,platforms:row.platforms,sourceTitle:row.title,sourceUrl:row.sourceUrl,originalLanguageIds:assessment.originalLanguages,originalLanguageEvidence:assessment.originalEvidence,originalLanguageSourceUrl:assessment.originalSourceUrl,sourceRank:row.sourceRank});
+      links:[{name:'OTT release source',category:'Source',url:row.sourceUrl},...(assessment.originalSourceUrl?[{name:'Original language',category:'Source',url:assessment.originalSourceUrl}]:[])],ottReleaseDate:row.ottReleaseDate,platforms,sourceTitle:row.title,sourceUrl:row.sourceUrl,originalLanguageIds:assessment.originalLanguages,originalLanguageEvidence:assessment.originalEvidence,originalLanguageSourceUrl:assessment.originalSourceUrl,sourceRank:row.sourceRank});
   }
   for(const movie of byId.values()){
     const dateCorrection=dateCorrections.get(movie.id);

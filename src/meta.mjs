@@ -61,7 +61,7 @@ export function titleMetadata(item,cached={},details={}){
   if(cached.id!==item.id||cached.type!==item.type)cached={};
   if(details.id!==item.id||details.type!==item.type)details={};
   const meta={id:item.id,type:item.type,name:item.name,poster:item.poster,posterShape:'poster',releaseInfo:item.releaseInfo||cached.releaseInfo||cached.year,description:item.description,genres:strings(item.genres),links:item.links||[],cast:strings([...(cached.cast||[]),...(details.cast||[])]),director:strings([...(cached.directors||[]),...(details.director||[])]),language:strings(item.genres).join(', '),country:strings(cached.countries).join(', ')};
-  const released=date(item.released||cached.released||details.released);if(released)meta.released=released;
+  const released=date(item.released||cached.released||details.released);if(released&&(item.type!=='movie'||!item.releaseInfo||released.startsWith(item.releaseInfo)))meta.released=released;
   for(const field of ['background','logo']){const url=image(details[field]);if(url)meta[field]=url;}
   for(const field of ['imdbRating','runtime'])if(text(details[field]))meta[field]=details[field];
   if(item.type==='series')meta.videos=episodeVideos(item.id,details.videos);

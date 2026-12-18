@@ -8,11 +8,12 @@
   },
   "scripts": {
     "start": "node server.mjs",
-    "test": "node --test test-originals.mjs test-platforms.mjs test-meta.mjs",
+    "test": "node --test test-originals.mjs test-platforms.mjs test-meta.mjs test-release-checks.mjs",
     "verify": "node verify.mjs",
     "export": "node export.mjs",
     "posters": "node posters.mjs",
     "refresh:meta": "node refresh-meta.mjs",
-    "build": "npm run export && npm run posters && node export-series.mjs && node export-meta.mjs"
+    "build": "npm run export && npm run posters && node export-series.mjs && node export-meta.mjs",
+    "prebuild": "node check-catalogs.mjs original"
   }
 }

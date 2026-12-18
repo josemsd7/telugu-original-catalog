@@ -1,3 +1,4 @@
+import {normalizedEpisodes} from './release-checks.mjs';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {VERSION,LANGUAGES,normalize,parallelMap,wikiQuery,wikiRecords,releaseDate,newestFirst} from './identity.mjs';
@@ -55,14 +56,31 @@ async function get(url,fetcher){
   if(!r.ok)throw new Error(`Metadata HTTP ${r.status}`);return r;
 }
 function compactMeta(m,checkedAt,today){
+  // A season-only air date can establish availability but cannot create an episode ID.
+  const seasonDates=(m.videos||[]).filter(v=>v&&!v.id&&v.episode==null&&v.number==null&&Number.isInteger(v.season)&&v.released);
+  m={...m,videos:[...normalizedEpisodes(m.id,m.videos),...seasonDates]};
   const seasonLatestDates={};
   for(const v of m.videos||[]){const day=indiaDate(v.released);if(v.season>0&&day&&Date.parse(v.released)<=Date.parse(checkedAt)&&(!seasonLatestDates[v.season]||day>seasonLatestDates[v.season]))seasonLatestDates[v.season]=day;}
   const episodeOne=(m.videos||[]).filter(v=>v.season===1&&v.episode===1&&releaseDate(v.released)&&Date.parse(v.released)<=Date.parse(checkedAt)).map(v=>indiaDate(v.released)).sort()[0];
   const firstSeasonReleaseDate=episodeOne||(releaseDate(m.released)&&indiaDate(m.released)<=today?indiaDate(m.released):null);
   return {id:m.id,name:m.name,type:m.type,countries:String(m.country||'').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean),year:year(m.releaseInfo||m.year||m.released),releaseInfo:m.releaseInfo||m.year,released:releaseDate(m.released),firstSeasonReleaseDate,firstSeasonReleaseDateSource:firstSeasonReleaseDate?`https://v3-cinemeta.strem.io/meta/series/${m.id}.json`:null,poster:m.poster,tmdbId:m.moviedb_id?String(m.moviedb_id):null,cast:(m.cast||[]).slice(0,30),directors:[],schemaVersion:5,seasonLatestDates,seasons:[...new Set((m.videos||[]).filter(v=>v.season>0&&v.released&&indiaDate(v.released)<=today).map(v=>v.season))],checkedAt};
 }
+// Verified Telugu adaptations. Never accept the Bengali or Tamil namesake
+// when Cinemeta omits the matching Telugu show's metadata.
+// https://www.imdb.com/title/tt21203740/ and https://www.imdb.com/title/tt39221022/
+const editions=new Map([['trinayani|2020-03-02','tt21203740'],['madforeachother|2026-03-15','tt39221022']]);
+const ownerFor=row=>editions.get(normalize(cleanSeriesTitle(row.title))+'|'+row.ottReleaseDate);
 export function assessSeries(row,match,identity,facts){
-  const result=assessFilm(sourceTitle(row),match,identity,facts);
+  const owner=ownerFor(row);
+  if(owner&&owner!==match.meta.id)return {reason:'wrong_series_edition'};
+  // The exact 2026 Indian edition is listed as Telugu by IMDb and 91mobiles.
+  // TMDB currently tags the same premiere as English.
+  const verified=owner==='tt39221022'&&match.meta.id===owner&&match.meta.year==='2026'
+    &&match.meta.firstSeasonReleaseDate===row.ottReleaseDate&&match.meta.tmdbId==='316705'
+    &&facts?.languageIds?.join()==='Q1860'&&facts.countries?.join()==='india'
+    &&normalize(facts.title)===normalize(match.meta.name)&&languageHint(row)==='Q8097';
+  const result=assessFilm(sourceTitle(row),match,identity,verified?undefined:facts);
+  if(verified&&!result.reason)return {...result,originalEvidence:'IMDb language and Telugu premiere listing',originalSourceUrl:'https://www.imdb.com/title/tt39221022/'};
   if(!result.reason&&result.originalLanguages.includes('Q1860')&&!identity?.languages?.includes('Q1860')&&languageHint(row)!=='Q1860')return {reason:'english_original_uncorroborated'};
   return result;
 }
@@ -134,7 +152,13 @@ export async function refreshSeries(previous={},options={}){
       }
       if(!hits.length)try{hits=(await imdbTitleSearch(title,'series',fetcher,hit=>titleScore(title,hit.name)>0)).filter(x=>titleScore(title,x.name)>0).slice(0,8);}catch(e){warnings.push('IMDb title search: '+title+': '+e.message);}
       searches[key]={hits,checkedAt,schemaVersion:SEARCH_SCHEMA};return hits;
-    })());return searchPromises.get(key);
+    })());
+    try{return await searchPromises.get(key);}
+    catch(error){
+      if(!cached?.hits?.length)throw error;
+      warnings.push(title+': using previous series search after '+error.message);
+      return cached.hits.filter(hit=>/^tt\d+$/.test(hit.id)&&titleScore(title,hit.name)>0);
+    }
   }
   async function meta(hit){
     const remember=value=>{const result=withTitleAliases({...value,aliases:[...(value.aliases||[]),...(metas[hit.id]?.aliases||[])]},hit);metas[hit.id]=result;return result;};
@@ -150,10 +174,26 @@ export async function refreshSeries(previous={},options={}){
     try{
       const matches=[];let seasonRejected=false;
       for(const hit of await search(row)){
-        let m;try{m=await meta(hit);}catch(e){warnings.push(`${hit.name}: ${e.message}`);continue;}if(m.year&&m.year>row.ottReleaseDate.slice(0,4))continue;
+        let m;
+        try{m=await meta(hit);}
+        catch(error){
+          const last=metas[hit.id];
+          const usable=previous.series?.some(show=>show.id===hit.id)&&last?.id===hit.id&&last.type==='series'&&last.schemaVersion===5
+            &&Array.isArray(last.seasons)&&Array.isArray(last.cast)&&Array.isArray(last.countries);
+          warnings.push(hit.name+' ('+hit.id+'): '+error.message+(usable?' — previous metadata retained':''));
+          if(!usable){
+            if(previous.series?.some(show=>show.id===hit.id)){reject(row,'series_lookup_failed');return null;}
+            continue;
+          }
+          m=last;
+        }
+        if(m.year&&m.year>row.ottReleaseDate.slice(0,4))continue;
         if(m.countries.length&&!m.countries.includes('india'))continue;
         const season=seriesSeason(row);if(season&&!m.seasons.includes(season)){seasonRejected=true;continue;}
         const cast=normalize(row.castText),castMatches=m.cast.filter(x=>normalize(x).length>=4&&cast.includes(normalize(x))).length;
+        if(!ownerFor(row)&&row.sourceKey==='91mobiles'&&languageHint(row)==='Q8097'
+          &&!season&&!castMatches&&m.year!==row.ottReleaseDate.slice(0,4)
+          &&!identities[m.id]?.languages?.includes('Q8097')&&!originals[m.tmdbId]?.languageIds?.includes('Q8097'))continue;
         const score=metadataTitleScore(cleanSeriesTitle(row.title),m);matches.push({row,meta:m,titleScore:score,castMatches,score:score+15*Math.min(4,castMatches)});
       }
       matches.sort((a,b)=>b.score-a.score);
