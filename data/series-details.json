@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T01:05:39.819Z",
+  "checkedAt": "2026-12-18T01:16:42.193Z",
   "entries": {
     "tt52800690": {
       "schemaVersion": 1,
@@ -2291,6 +2291,583 @@
       "logo": "https://live.metahub.space/logo/medium/tt40600219/img",
       "imdbRating": "6.2",
       "runtime": ""
+    },
+    "tt39221022": {
+      "schemaVersion": 1,
+      "id": "tt39221022",
+      "type": "series",
+      "checkedAt": "2026-12-18T01:05:39.819Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt39221022.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt39221022:1:1",
+          "title": "The Ultimate Test Of Love Begins",
+          "season": 1,
+          "episode": 1,
+          "released": "2026-03-15T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/1/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:2",
+          "title": "Half Hearts And A Shocking Re-Entry",
+          "season": 1,
+          "episode": 2,
+          "released": "2026-03-16T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/2/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:3",
+          "title": "Truth, Dare and Room Swap",
+          "season": 1,
+          "episode": 3,
+          "released": "2026-03-17T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/3/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:4",
+          "title": "Mission Communication",
+          "season": 1,
+          "episode": 4,
+          "released": "2026-03-18T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/4/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:5",
+          "title": "If Tommorow Never Comes",
+          "season": 1,
+          "episode": 5,
+          "released": "2026-03-19T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/5/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:6",
+          "title": "Key To Heart",
+          "season": 1,
+          "episode": 6,
+          "released": "2026-03-20T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/6/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:7",
+          "title": "Real Or Fake",
+          "season": 1,
+          "episode": 7,
+          "released": "2026-03-21T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/7/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:8",
+          "title": "Scale Of Love",
+          "season": 1,
+          "episode": 8,
+          "released": "2026-03-22T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/8/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:9",
+          "title": "Tags That Trigger",
+          "season": 1,
+          "episode": 9,
+          "released": "2026-03-23T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/9/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:10",
+          "title": "Taste Of Understanding",
+          "season": 1,
+          "episode": 10,
+          "released": "2026-03-24T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/10/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:11",
+          "title": "Partners Turn Rivals",
+          "season": 1,
+          "episode": 11,
+          "released": "2026-03-25T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/11/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:12",
+          "title": "Walls, Wars and Wounds",
+          "season": 1,
+          "episode": 12,
+          "released": "2026-03-26T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/12/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:13",
+          "title": "High on Love.",
+          "season": 1,
+          "episode": 13,
+          "released": "2026-03-27T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/13/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:14",
+          "title": "Pass or Fail",
+          "season": 1,
+          "episode": 14,
+          "released": "2026-03-28T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/14/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:15",
+          "title": "Roses and Raptures",
+          "season": 1,
+          "episode": 15,
+          "released": "2026-03-29T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/15/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:16",
+          "title": "Can You Recognise Your Love?",
+          "season": 1,
+          "episode": 16,
+          "released": "2026-03-30T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/16/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:17",
+          "title": "Unlock the Trust",
+          "season": 1,
+          "episode": 17,
+          "released": "2026-03-31T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/17/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:18",
+          "title": "Split or Steal",
+          "season": 1,
+          "episode": 18,
+          "released": "2026-04-01T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/18/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:19",
+          "title": "Erase and Rebuild",
+          "season": 1,
+          "episode": 19,
+          "released": "2026-04-02T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/19/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:20",
+          "title": "Power, Pain and Payoff",
+          "season": 1,
+          "episode": 20,
+          "released": "2026-04-03T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/20/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:21",
+          "title": "Reality Check",
+          "season": 1,
+          "episode": 21,
+          "released": "2026-04-04T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/21/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:22",
+          "title": "Love on Trial",
+          "season": 1,
+          "episode": 22,
+          "released": "2026-04-05T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/22/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:23",
+          "title": "Walls Between Hearts",
+          "season": 1,
+          "episode": 23,
+          "released": "2026-04-06T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/23/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:24",
+          "title": "Love Without Touch",
+          "season": 1,
+          "episode": 24,
+          "released": "2026-04-07T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/24/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:25",
+          "title": "Battle to Reunite",
+          "season": 1,
+          "episode": 25,
+          "released": "2026-04-08T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/25/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:26",
+          "title": "Broken Strategies",
+          "season": 1,
+          "episode": 26,
+          "released": "2026-04-09T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/26/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:27",
+          "title": "Truths and Therapy",
+          "season": 1,
+          "episode": 27,
+          "released": "2026-04-10T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/27/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:28",
+          "title": "Judgement Day",
+          "season": 1,
+          "episode": 28,
+          "released": "2026-04-11T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/28/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:29",
+          "title": "Twist of Fate",
+          "season": 1,
+          "episode": 29,
+          "released": "2026-04-12T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/29/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:30",
+          "title": "Mirror of Responsibilities",
+          "season": 1,
+          "episode": 30,
+          "released": "2026-04-13T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/30/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:31",
+          "title": "Finance Face-Off",
+          "season": 1,
+          "episode": 31,
+          "released": "2026-04-14T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/31/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:32",
+          "title": "Wellness and Parenting",
+          "season": 1,
+          "episode": 32,
+          "released": "2026-04-15T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/32/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:33",
+          "title": "Household Hussle",
+          "season": 1,
+          "episode": 33,
+          "released": "2026-04-16T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/33/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:34",
+          "title": "Battery of Bonds",
+          "season": 1,
+          "episode": 34,
+          "released": "2026-04-17T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/34/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:35",
+          "title": "Love Meter Judgement",
+          "season": 1,
+          "episode": 35,
+          "released": "2026-04-18T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/35/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:36",
+          "title": "Celebration and Elimination",
+          "season": 1,
+          "episode": 36,
+          "released": "2026-04-19T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/36/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:37",
+          "title": "Balance Begins",
+          "season": 1,
+          "episode": 37,
+          "released": "2026-04-20T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/37/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:38",
+          "title": "Mansion in Imbalance",
+          "season": 1,
+          "episode": 38,
+          "released": "2026-04-21T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/38/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:39",
+          "title": "Green or Red",
+          "season": 1,
+          "episode": 39,
+          "released": "2026-04-22T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/39/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:40",
+          "title": "Clash to Conquer",
+          "season": 1,
+          "episode": 40,
+          "released": "2026-04-23T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/40/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:41",
+          "title": "The Journey of Love",
+          "season": 1,
+          "episode": 41,
+          "released": "2026-04-24T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/41/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:42",
+          "title": "Light and Shadow",
+          "season": 1,
+          "episode": 42,
+          "released": "2026-04-25T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/42/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:43",
+          "title": "Breaking Point",
+          "season": 1,
+          "episode": 43,
+          "released": "2026-04-26T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/43/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:44",
+          "title": "Tower of Compatibility",
+          "season": 1,
+          "episode": 44,
+          "released": "2026-04-27T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/44/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:45",
+          "title": "Realise, Rebuild, Restart",
+          "season": 1,
+          "episode": 45,
+          "released": "2026-04-28T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/45/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:46",
+          "title": "Knockout Pressure",
+          "season": 1,
+          "episode": 46,
+          "released": "2026-04-29T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/46/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:47",
+          "title": "Face-Off",
+          "season": 1,
+          "episode": 47,
+          "released": "2026-04-30T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/47/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:48",
+          "title": "Weak Link",
+          "season": 1,
+          "episode": 48,
+          "released": "2026-05-01T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/48/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:49",
+          "title": "Hearts on the Line",
+          "season": 1,
+          "episode": 49,
+          "released": "2026-05-02T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/49/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:50",
+          "title": "Entertainment Showdown",
+          "season": 1,
+          "episode": 50,
+          "released": "2026-05-03T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/50/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:51",
+          "title": "Week of Opportunities Begins",
+          "season": 1,
+          "episode": 51,
+          "released": "2026-05-04T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/51/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:52",
+          "title": "Balance Builder",
+          "season": 1,
+          "episode": 52,
+          "released": "2026-05-05T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/52/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:53",
+          "title": "Water Wars",
+          "season": 1,
+          "episode": 53,
+          "released": "2026-05-06T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/53/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:54",
+          "title": "Penalty Storm",
+          "season": 1,
+          "episode": 54,
+          "released": "2026-05-07T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/54/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:55",
+          "title": "Silencer Breaker",
+          "season": 1,
+          "episode": 55,
+          "released": "2026-05-08T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/55/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:56",
+          "title": "Light of Truth",
+          "season": 1,
+          "episode": 56,
+          "released": "2026-05-09T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/56/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:57",
+          "title": "Fun and Final Twist",
+          "season": 1,
+          "episode": 57,
+          "released": "2026-05-10T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/57/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:58",
+          "title": "Traits and Fights",
+          "season": 1,
+          "episode": 58,
+          "released": "2026-05-11T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/58/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:59",
+          "title": "Earn Your Spot",
+          "season": 1,
+          "episode": 59,
+          "released": "2026-05-12T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/59/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:60",
+          "title": "Strength and Struggles",
+          "season": 1,
+          "episode": 60,
+          "released": "2026-05-13T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/60/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:61",
+          "title": "Mind and Mirror",
+          "season": 1,
+          "episode": 61,
+          "released": "2026-05-14T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/61/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:62",
+          "title": "The Final Challenge",
+          "season": 1,
+          "episode": 62,
+          "released": "2026-05-15T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/62/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:63",
+          "title": "Hearts and Judgment",
+          "season": 1,
+          "episode": 63,
+          "released": "2026-05-16T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/63/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:64",
+          "title": "Sunday Celebrations",
+          "season": 1,
+          "episode": 64,
+          "released": "2026-05-17T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/64/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:65",
+          "title": "Promises and Pressures",
+          "season": 1,
+          "episode": 65,
+          "released": "2026-05-18T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/65/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:66",
+          "title": "Proposal and Passion",
+          "season": 1,
+          "episode": 66,
+          "released": "2026-05-19T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/66/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:67",
+          "title": "Riling Up with Ranking",
+          "season": 1,
+          "episode": 67,
+          "released": "2026-05-20T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/67/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:68",
+          "title": "Memories and Emotions",
+          "season": 1,
+          "episode": 68,
+          "released": "2026-05-21T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/68/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:69",
+          "title": "A Night of Farewells",
+          "season": 1,
+          "episode": 69,
+          "released": "2026-05-22T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/69/w780.jpg"
+        },
+        {
+          "id": "tt39221022:1:70",
+          "title": "The Final Chapter",
+          "season": 1,
+          "episode": 70,
+          "released": "2026-05-23T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39221022/1/70/w780.jpg"
+        }
+      ],
+      "cast": [],
+      "director": [],
+      "releaseInfo": "2026–",
+      "background": "https://live.metahub.space/background/medium/tt39221022/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39221022/img",
+      "imdbRating": "",
+      "runtime": "64 min"
     },
     "tt38628863": {
       "schemaVersion": 1,
@@ -23113,583 +23690,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt5345958/img",
       "imdbRating": "9.6",
       "runtime": "24 min"
-    },
-    "tt39221022": {
-      "schemaVersion": 1,
-      "id": "tt39221022",
-      "type": "series",
-      "checkedAt": "2026-12-18T01:05:39.819Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt39221022.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt39221022:1:1",
-          "title": "The Ultimate Test Of Love Begins",
-          "season": 1,
-          "episode": 1,
-          "released": "2026-03-15T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/1/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:2",
-          "title": "Half Hearts And A Shocking Re-Entry",
-          "season": 1,
-          "episode": 2,
-          "released": "2026-03-16T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/2/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:3",
-          "title": "Truth, Dare and Room Swap",
-          "season": 1,
-          "episode": 3,
-          "released": "2026-03-17T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/3/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:4",
-          "title": "Mission Communication",
-          "season": 1,
-          "episode": 4,
-          "released": "2026-03-18T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/4/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:5",
-          "title": "If Tommorow Never Comes",
-          "season": 1,
-          "episode": 5,
-          "released": "2026-03-19T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/5/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:6",
-          "title": "Key To Heart",
-          "season": 1,
-          "episode": 6,
-          "released": "2026-03-20T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/6/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:7",
-          "title": "Real Or Fake",
-          "season": 1,
-          "episode": 7,
-          "released": "2026-03-21T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/7/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:8",
-          "title": "Scale Of Love",
-          "season": 1,
-          "episode": 8,
-          "released": "2026-03-22T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/8/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:9",
-          "title": "Tags That Trigger",
-          "season": 1,
-          "episode": 9,
-          "released": "2026-03-23T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/9/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:10",
-          "title": "Taste Of Understanding",
-          "season": 1,
-          "episode": 10,
-          "released": "2026-03-24T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/10/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:11",
-          "title": "Partners Turn Rivals",
-          "season": 1,
-          "episode": 11,
-          "released": "2026-03-25T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/11/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:12",
-          "title": "Walls, Wars and Wounds",
-          "season": 1,
-          "episode": 12,
-          "released": "2026-03-26T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/12/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:13",
-          "title": "High on Love.",
-          "season": 1,
-          "episode": 13,
-          "released": "2026-03-27T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/13/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:14",
-          "title": "Pass or Fail",
-          "season": 1,
-          "episode": 14,
-          "released": "2026-03-28T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/14/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:15",
-          "title": "Roses and Raptures",
-          "season": 1,
-          "episode": 15,
-          "released": "2026-03-29T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/15/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:16",
-          "title": "Can You Recognise Your Love?",
-          "season": 1,
-          "episode": 16,
-          "released": "2026-03-30T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/16/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:17",
-          "title": "Unlock the Trust",
-          "season": 1,
-          "episode": 17,
-          "released": "2026-03-31T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/17/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:18",
-          "title": "Split or Steal",
-          "season": 1,
-          "episode": 18,
-          "released": "2026-04-01T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/18/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:19",
-          "title": "Erase and Rebuild",
-          "season": 1,
-          "episode": 19,
-          "released": "2026-04-02T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/19/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:20",
-          "title": "Power, Pain and Payoff",
-          "season": 1,
-          "episode": 20,
-          "released": "2026-04-03T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/20/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:21",
-          "title": "Reality Check",
-          "season": 1,
-          "episode": 21,
-          "released": "2026-04-04T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/21/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:22",
-          "title": "Love on Trial",
-          "season": 1,
-          "episode": 22,
-          "released": "2026-04-05T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/22/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:23",
-          "title": "Walls Between Hearts",
-          "season": 1,
-          "episode": 23,
-          "released": "2026-04-06T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/23/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:24",
-          "title": "Love Without Touch",
-          "season": 1,
-          "episode": 24,
-          "released": "2026-04-07T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/24/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:25",
-          "title": "Battle to Reunite",
-          "season": 1,
-          "episode": 25,
-          "released": "2026-04-08T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/25/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:26",
-          "title": "Broken Strategies",
-          "season": 1,
-          "episode": 26,
-          "released": "2026-04-09T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/26/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:27",
-          "title": "Truths and Therapy",
-          "season": 1,
-          "episode": 27,
-          "released": "2026-04-10T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/27/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:28",
-          "title": "Judgement Day",
-          "season": 1,
-          "episode": 28,
-          "released": "2026-04-11T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/28/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:29",
-          "title": "Twist of Fate",
-          "season": 1,
-          "episode": 29,
-          "released": "2026-04-12T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/29/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:30",
-          "title": "Mirror of Responsibilities",
-          "season": 1,
-          "episode": 30,
-          "released": "2026-04-13T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/30/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:31",
-          "title": "Finance Face-Off",
-          "season": 1,
-          "episode": 31,
-          "released": "2026-04-14T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/31/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:32",
-          "title": "Wellness and Parenting",
-          "season": 1,
-          "episode": 32,
-          "released": "2026-04-15T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/32/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:33",
-          "title": "Household Hussle",
-          "season": 1,
-          "episode": 33,
-          "released": "2026-04-16T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/33/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:34",
-          "title": "Battery of Bonds",
-          "season": 1,
-          "episode": 34,
-          "released": "2026-04-17T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/34/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:35",
-          "title": "Love Meter Judgement",
-          "season": 1,
-          "episode": 35,
-          "released": "2026-04-18T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/35/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:36",
-          "title": "Celebration and Elimination",
-          "season": 1,
-          "episode": 36,
-          "released": "2026-04-19T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/36/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:37",
-          "title": "Balance Begins",
-          "season": 1,
-          "episode": 37,
-          "released": "2026-04-20T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/37/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:38",
-          "title": "Mansion in Imbalance",
-          "season": 1,
-          "episode": 38,
-          "released": "2026-04-21T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/38/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:39",
-          "title": "Green or Red",
-          "season": 1,
-          "episode": 39,
-          "released": "2026-04-22T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/39/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:40",
-          "title": "Clash to Conquer",
-          "season": 1,
-          "episode": 40,
-          "released": "2026-04-23T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/40/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:41",
-          "title": "The Journey of Love",
-          "season": 1,
-          "episode": 41,
-          "released": "2026-04-24T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/41/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:42",
-          "title": "Light and Shadow",
-          "season": 1,
-          "episode": 42,
-          "released": "2026-04-25T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/42/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:43",
-          "title": "Breaking Point",
-          "season": 1,
-          "episode": 43,
-          "released": "2026-04-26T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/43/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:44",
-          "title": "Tower of Compatibility",
-          "season": 1,
-          "episode": 44,
-          "released": "2026-04-27T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/44/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:45",
-          "title": "Realise, Rebuild, Restart",
-          "season": 1,
-          "episode": 45,
-          "released": "2026-04-28T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/45/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:46",
-          "title": "Knockout Pressure",
-          "season": 1,
-          "episode": 46,
-          "released": "2026-04-29T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/46/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:47",
-          "title": "Face-Off",
-          "season": 1,
-          "episode": 47,
-          "released": "2026-04-30T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/47/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:48",
-          "title": "Weak Link",
-          "season": 1,
-          "episode": 48,
-          "released": "2026-05-01T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/48/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:49",
-          "title": "Hearts on the Line",
-          "season": 1,
-          "episode": 49,
-          "released": "2026-05-02T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/49/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:50",
-          "title": "Entertainment Showdown",
-          "season": 1,
-          "episode": 50,
-          "released": "2026-05-03T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/50/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:51",
-          "title": "Week of Opportunities Begins",
-          "season": 1,
-          "episode": 51,
-          "released": "2026-05-04T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/51/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:52",
-          "title": "Balance Builder",
-          "season": 1,
-          "episode": 52,
-          "released": "2026-05-05T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/52/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:53",
-          "title": "Water Wars",
-          "season": 1,
-          "episode": 53,
-          "released": "2026-05-06T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/53/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:54",
-          "title": "Penalty Storm",
-          "season": 1,
-          "episode": 54,
-          "released": "2026-05-07T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/54/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:55",
-          "title": "Silencer Breaker",
-          "season": 1,
-          "episode": 55,
-          "released": "2026-05-08T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/55/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:56",
-          "title": "Light of Truth",
-          "season": 1,
-          "episode": 56,
-          "released": "2026-05-09T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/56/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:57",
-          "title": "Fun and Final Twist",
-          "season": 1,
-          "episode": 57,
-          "released": "2026-05-10T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/57/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:58",
-          "title": "Traits and Fights",
-          "season": 1,
-          "episode": 58,
-          "released": "2026-05-11T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/58/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:59",
-          "title": "Earn Your Spot",
-          "season": 1,
-          "episode": 59,
-          "released": "2026-05-12T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/59/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:60",
-          "title": "Strength and Struggles",
-          "season": 1,
-          "episode": 60,
-          "released": "2026-05-13T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/60/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:61",
-          "title": "Mind and Mirror",
-          "season": 1,
-          "episode": 61,
-          "released": "2026-05-14T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/61/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:62",
-          "title": "The Final Challenge",
-          "season": 1,
-          "episode": 62,
-          "released": "2026-05-15T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/62/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:63",
-          "title": "Hearts and Judgment",
-          "season": 1,
-          "episode": 63,
-          "released": "2026-05-16T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/63/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:64",
-          "title": "Sunday Celebrations",
-          "season": 1,
-          "episode": 64,
-          "released": "2026-05-17T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/64/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:65",
-          "title": "Promises and Pressures",
-          "season": 1,
-          "episode": 65,
-          "released": "2026-05-18T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/65/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:66",
-          "title": "Proposal and Passion",
-          "season": 1,
-          "episode": 66,
-          "released": "2026-05-19T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/66/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:67",
-          "title": "Riling Up with Ranking",
-          "season": 1,
-          "episode": 67,
-          "released": "2026-05-20T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/67/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:68",
-          "title": "Memories and Emotions",
-          "season": 1,
-          "episode": 68,
-          "released": "2026-05-21T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/68/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:69",
-          "title": "A Night of Farewells",
-          "season": 1,
-          "episode": 69,
-          "released": "2026-05-22T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/69/w780.jpg"
-        },
-        {
-          "id": "tt39221022:1:70",
-          "title": "The Final Chapter",
-          "season": 1,
-          "episode": 70,
-          "released": "2026-05-23T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39221022/1/70/w780.jpg"
-        }
-      ],
-      "cast": [],
-      "director": [],
-      "releaseInfo": "2026–",
-      "background": "https://live.metahub.space/background/medium/tt39221022/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39221022/img",
-      "imdbRating": "",
-      "runtime": "64 min"
     }
   },
   "warnings": []
