@@ -2,6 +2,10 @@
 
 A free catalog and metadata add-on for Stremio and Nuvio, covering Telugu original movies and Telugu original series / TV shows. It combines public publisher listings with official OTT metadata. This is an independent repository and add-on, adapted from the MIT-licensed `josemsd7/telugu-dub-catalog` project.
 
+## Conflicting movie languages
+
+Both catalogs compare 123telugu's direct Telugu label with a 91mobiles Telugu movie card for the same title, date and platform. An override of a conflicting TMDB field requires a matching IMDb movie, year and two cast members. General Telugu audio listings do not count. An unresolved conflict with a matching direct-language listing is held out of both catalogs. The reviewed Fight Maha entry uses its certification record and Times of India listing with the exact ETV Win cast because Cinemeta lacks cast data. The original TMDB facts remain in the cache and resolved conflicts appear in Originals coverage. Existing release, identity, provider and Wikidata checks still apply.
+
 ## Install
 
 Manifest URL:

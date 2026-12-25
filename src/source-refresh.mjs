@@ -1,3 +1,4 @@
+import {languageDecisions} from './original-language.mjs';
 import {releaseCheck,correctYear,conflictingEdition} from './release-checks.mjs';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
@@ -102,7 +103,7 @@ function matchingPageTitle(a,b) {
   return [...longer].some((letter,i)=>/[aeiou]/.test(letter)&&longer.slice(0,i)+longer.slice(i+1)===shorter);
 }
 
-export function assessFilm(row,match,identity,facts) {
+export function assessFilm(row,match,identity,facts,resolution) {
   const meta=match.meta;
   if((row.requiresFilmYearForDate||['etv-official','sun-official'].includes(row.sourceKey))&&!meta.year)return {reason:'film_year_unconfirmed_for_platform_date'};
   const confirmed=confirmedIdentity(row,meta);
@@ -123,8 +124,9 @@ export function assessFilm(row,match,identity,facts) {
   if(match.titleScore===0)return {reason:'title_mismatch'};
   if(match.titleScore<80&&match.castMatches===0&&!row.movieYearHint)return {reason:'title_variant_uncorroborated'};
   if(row.providerOriginalLanguageConflict)return {reason:'original_language_conflict'};
+  if(resolution?.reason)return {reason:resolution.reason};
   const confirmedLanguages=confirmed?.originalLanguages||[];
-  const hint=languageHint(row),wikiLanguages=identity?.languages||[],pageLanguages=facts?.languageIds||[],providerLanguages=row.providerOriginalLanguageIds||[];
+  const hint=languageHint(row),wikiLanguages=identity?.languages||[],pageLanguages=resolution?.urls?['Q8097']:facts?.languageIds||[],providerLanguages=row.providerOriginalLanguageIds||[];
   if(wikiLanguages.length&&pageLanguages.some(id=>!wikiLanguages.includes(id)))return {reason:'original_language_conflict'};
   if(confirmedLanguages.length&&[...wikiLanguages,...pageLanguages].some(id=>!confirmedLanguages.includes(id)))return {reason:'original_language_conflict'};
   if(providerLanguages.length&&[wikiLanguages,pageLanguages,confirmedLanguages].some(ids=>ids.length&&providerLanguages.some(id=>!ids.includes(id))))return {reason:'original_language_conflict'};
@@ -133,7 +135,7 @@ export function assessFilm(row,match,identity,facts) {
   const originalLanguages=languages.length?languages:hint?[hint]:[];
   if(!originalLanguages.length)return {reason:'original_language_unconfirmed'};
   if(!originalLanguages.includes('Q8097'))return {reason:'not_original_telugu'};
-  return {reason:null,originalLanguages,originalEvidence:wikiLanguages.length?'Wikidata original-language metadata':pageLanguages.length?'TMDB public original-language field':confirmedLanguages.length?confirmed.sourceName:providerLanguages.length?'Official platform explicit Original audio label':'Publisher explicit original-language label',originalSourceUrl:!wikiLanguages.length?(pageLanguages.length?facts.sourceUrl:confirmed?.sourceUrl||row.providerOriginalLanguageSourceUrl):undefined,countryEvidence:countries.includes('india')?'Cinemeta country metadata':identity?.countries.includes('Q668')?'Wikidata country metadata':facts?.countries?.includes('india')?'TMDB public countryOfOrigin field':'Country field unavailable; original Telugu language verified separately',countrySourceUrl:!countries.includes('india')&&!identity?.countries.includes('Q668')?facts?.sourceUrl:undefined};
+  return {reason:null,originalLanguages,originalEvidence:resolution?.name||(wikiLanguages.length?'Wikidata original-language metadata':pageLanguages.length?'TMDB public original-language field':confirmedLanguages.length?confirmed.sourceName:providerLanguages.length?'Official platform explicit Original audio label':'Publisher explicit original-language label'),originalSourceUrl:resolution?.urls?.[0]||(!wikiLanguages.length?(pageLanguages.length?facts.sourceUrl:confirmed?.sourceUrl||row.providerOriginalLanguageSourceUrl):undefined),countryEvidence:countries.includes('india')?'Cinemeta country metadata':identity?.countries.includes('Q668')?'Wikidata country metadata':facts?.countries?.includes('india')?'TMDB public countryOfOrigin field':'Country field unavailable; original Telugu language verified separately',countrySourceUrl:!countries.includes('india')&&!identity?.countries.includes('Q668')?facts?.sourceUrl:undefined};
 }
 
 async function response(url,fetcher) {
@@ -148,7 +150,7 @@ function metadata(m,checkedAt) {
 
 export async function refreshFromOtt(previous={},options={}) {
   const fetcher=options.fetcher||fetch,now=options.now||Date.now(),checkedAt=new Date(now).toISOString(),today=indiaDate(now);
-  let source=options.source;
+  let source=options.source,languageRows=source?.rows;
   let officialDetailCache=previous.officialDetailCache||{};
   if(!source){
     const results=await Promise.allSettled([discoverSources(previous,{fetcher,now,parsePage:parseSource,onProgress:options.onProgress,allowCachedOnly:true}),discoverOfficial(previous,{fetcher,now,onProgress:options.onProgress}),discover91Movies(previous,{fetcher,now,onProgress:options.onProgress})]);
@@ -157,6 +159,7 @@ export async function refreshFromOtt(previous={},options={}) {
     const extra=results[2].status==='fulfilled'?results[2].value:{rows:[],status:{...NINETYONE_MOVIES,state:'unavailable',error:String(results[2].reason)},fresh:false};
     if(!base.freshSourceCount&&!official.freshSourceCount&&!extra.fresh)throw Error('All release sources failed; preserving last successful catalog');
     source={...base,rows:[...base.rows,...official.rows,...extra.rows],snapshots:{...base.snapshots,...official.snapshots,...(extra.snapshot?{[NINETYONE_MOVIES.key]:extra.snapshot}:{})},statuses:[...base.statuses,...official.statuses,extra.status],windowStart:null,historyDays:null};
+    languageRows=source.rows; // Keep the publisher cast separate from platform enrichment.
     source.rows=classifyReleaseRows(source.rows);
     officialDetailCache=official.cache||officialDetailCache;
   }
@@ -295,9 +298,14 @@ export async function refreshFromOtt(previous={},options={}) {
     finally{checkedOriginalCount++;if(checkedOriginalCount%25===0)options.onProgress?.(`Original-language checks ${checkedOriginalCount}/${needFacts.size}`);}
   });
   options.onProgress?.(`Checked original-language fallback for ${needFacts.size} Indian films`);
+  const decisions=languageDecisions(groups,languageRows,identities,originalCache);
+  const assess=match=>{
+    const {row,meta}=match;
+    return assessFilm(row,match,identities[meta.id],originalCache[meta.tmdbId],decisions.get(meta.id));
+  };
   const selected=[];
   for(const matches of groups){
-    const assessed=matches.map(match=>({match,result:assessFilm(match.row,match,identities[match.meta.id],originalCache[match.meta.tmdbId])}));
+    const assessed=matches.map(match=>({match,result:assess(match)}));
     const valid=assessed.filter(x=>!x.result.reason).map(x=>x.match).sort((a,b)=>b.score-a.score);
     if(!valid.length){record(matches[0].row,assessed[0].result.reason);continue;}
     if(valid[1]?.score===valid[0].score){record(matches[0].row,'ambiguous_movie_match');continue;}
@@ -305,7 +313,7 @@ export async function refreshFromOtt(previous={},options={}) {
   }
   const byId=new Map(),dateCorrections=new Map();let acceptedListingCount=0;
   for(const match of selected){
-    const {row,meta}=match,assessment=assessFilm(row,match,identities[meta.id],originalCache[meta.tmdbId]);
+    const {row,meta}=match,assessment=assess(match);
     if(assessment.reason){record(row,assessment.reason);continue;}
     const superseded=supersededRelease(row,meta);
     if(superseded){record(row,'superseded_ott_announcement');dateCorrections.set(meta.id,{...superseded,supersededListingUrl:row.sourceUrl});continue;}
@@ -331,6 +339,8 @@ export async function refreshFromOtt(previous={},options={}) {
       links:[{name:'OTT release source',category:'Source',url:row.sourceUrl},...(assessment.originalSourceUrl?[{name:'Original language',category:'Source',url:assessment.originalSourceUrl}]:[])],ottReleaseDate:row.ottReleaseDate,platforms,sourceTitle:row.title,sourceUrl:row.sourceUrl,originalLanguageIds:assessment.originalLanguages,originalLanguageEvidence:assessment.originalEvidence,originalLanguageSourceUrl:assessment.originalSourceUrl,sourceRank:row.sourceRank});
   }
   for(const movie of byId.values()){
+    const proof=decisions.get(movie.id);
+    if(proof?.urls)movie.originalLanguageResolution=proof;
     const dateCorrection=dateCorrections.get(movie.id);
     if(dateCorrection)movie.releaseDateCorrections=[dateCorrection];
     movie.sourceNames=[...new Set(movie.releaseListings.map(x=>x.sourceName))];
@@ -342,6 +352,7 @@ export async function refreshFromOtt(previous={},options={}) {
     movie.description=`Earliest Telugu OTT date reported by these sources: ${movie.ottReleaseDate}${movie.platforms.length?' — '+movie.platforms.join(', '):''}. Original language: ${movie.genres.join(', ')}. Telugu audio is reported by ${movie.sourceNames.join(', ')}; audio tracks and regional availability are not independently checked.${movie.releaseDateConflicts.length?' Some sources report different dates; see the release source links.':''}`;
     const sources=[...new Map(movie.releaseListings.map(x=>[x.sourceUrl,x])).values()];
     movie.links=[...sources.map(x=>({name:x.sourceName,category:'OTT release source',url:x.sourceUrl})),...(movie.originalLanguageSourceUrl?[{name:'Original language',category:'Source',url:movie.originalLanguageSourceUrl}]:[])];
+    for(const url of proof?.urls||[])if(!movie.links.some(x=>x.url===url))movie.links.push({name:'Original language verification',category:'Source',url});
     for(const evidence of movie.releaseListings.flatMap(x=>x.metadataEvidence||[]))if(!movie.links.some(x=>x.url===evidence.url))movie.links.push({name:evidence.name,url:evidence.url,category:'Official title metadata'});
     if(dateCorrection)movie.links.push({name:dateCorrection.sourceName,category:'Confirmed OTT date',url:dateCorrection.sourceUrl},{name:'Postponement announcement',category:'Release date correction',url:dateCorrection.postponementSourceUrl});
     for(const url of new Set(movie.releaseListings.map(x=>x.castEvidenceUrl).filter(Boolean)))if(!movie.links.some(x=>x.url===url))movie.links.push({name:'Platform title details',category:'Identity source',url});
