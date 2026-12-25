@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T01:46:45.570Z",
+  "checkedAt": "2026-12-25T06:38:45.203Z",
   "entries": {
     "tt50276390": {
       "schemaVersion": 1,
       "id": "tt50276390",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt50276390.json",
       "state": "ok",
       "videos": [
@@ -29,80 +29,184 @@
       "imdbRating": "",
       "runtime": ""
     },
-    "tt52800690": {
+    "tt49873734": {
       "schemaVersion": 1,
-      "id": "tt52800690",
+      "id": "tt49873734",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt52800690.json",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt49873734.json",
       "state": "ok",
       "videos": [
         {
-          "id": "tt52800690:1:1",
-          "title": "Meet Up",
+          "id": "tt49873734:1:1",
+          "title": "A Dark Discovery",
           "season": 1,
           "episode": 1,
-          "released": "2026-11-30T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt52800690/1/1/w780.jpg"
+          "released": "2026-10-30T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt49873734/1/1/w780.jpg"
         },
         {
-          "id": "tt52800690:1:2",
-          "title": "Melbourne Moments",
+          "id": "tt49873734:1:2",
+          "title": "Shadows of Doubts",
           "season": 1,
           "episode": 2,
-          "released": "2026-11-30T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt52800690/1/2/w780.jpg"
+          "released": "2026-10-30T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt49873734/1/2/w780.jpg"
         },
         {
-          "id": "tt52800690:1:3",
-          "title": "Mismatch",
+          "id": "tt49873734:1:3",
+          "title": "The Missing Link",
           "season": 1,
           "episode": 3,
-          "released": "2026-11-30T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt52800690/1/3/w780.jpg"
+          "released": "2026-10-30T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt49873734/1/3/w780.jpg"
         },
         {
-          "id": "tt52800690:1:4",
-          "title": "Making Moves",
+          "id": "tt49873734:1:4",
+          "title": "A Trail of Blood",
           "season": 1,
           "episode": 4,
-          "released": "2026-11-30T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt52800690/1/4/w780.jpg"
+          "released": "2026-10-30T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt49873734/1/4/w780.jpg"
         },
         {
-          "id": "tt52800690:1:5",
-          "title": "Mess Up",
+          "id": "tt49873734:1:5",
+          "title": "The Broken Truth",
           "season": 1,
           "episode": 5,
-          "released": "2026-11-30T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt52800690/1/5/w780.jpg"
+          "released": "2026-10-30T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt49873734/1/5/w780.jpg"
         },
         {
-          "id": "tt52800690:1:6",
-          "title": "Melancholy",
+          "id": "tt49873734:1:6",
+          "title": "The Monster Within",
           "season": 1,
           "episode": 6,
-          "released": "2026-11-30T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt52800690/1/6/w780.jpg"
+          "released": "2026-10-30T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt49873734/1/6/w780.jpg"
+        },
+        {
+          "id": "tt49873734:1:7",
+          "title": "Face of a Killer",
+          "season": 1,
+          "episode": 7,
+          "released": "2026-10-30T00:00:06.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt49873734/1/7/w780.jpg"
         }
       ],
       "cast": [
-        "Kaushik Ghantasala",
-        "Divya Sripada",
-        "Abhignya Vuthaluru"
+        "Naresh Agastya",
+        "Banerjee",
+        "Raja Ravindra"
+      ],
+      "director": [
+        "Sasidhar Munnangi"
+      ],
+      "releaseInfo": "2026–2026",
+      "background": "https://live.metahub.space/background/medium/tt49873734/img",
+      "logo": "https://live.metahub.space/logo/medium/tt49873734/img",
+      "imdbRating": "7.0",
+      "runtime": ""
+    },
+    "tt39216427": {
+      "schemaVersion": 1,
+      "id": "tt39216427",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt39216427.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt39216427:1:1",
+          "title": "S1.E1 Episode #1.1",
+          "season": 1,
+          "episode": 1,
+          "released": "2026-12-25T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39216427/1/1/w780.jpg"
+        }
+      ],
+      "cast": [],
+      "director": [],
+      "releaseInfo": "2026–",
+      "background": "https://live.metahub.space/background/medium/tt39216427/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39216427/img",
+      "imdbRating": "",
+      "runtime": ""
+    },
+    "tt39216437": {
+      "schemaVersion": 1,
+      "id": "tt39216437",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt39216437.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt39216437:1:1",
+          "title": "Fortune",
+          "season": 1,
+          "episode": 1,
+          "released": "2026-10-22T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39216437/1/1/w780.jpg"
+        },
+        {
+          "id": "tt39216437:1:2",
+          "title": "Resound",
+          "season": 1,
+          "episode": 2,
+          "released": "2026-10-22T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39216437/1/2/w780.jpg"
+        },
+        {
+          "id": "tt39216437:1:3",
+          "title": "Belief",
+          "season": 1,
+          "episode": 3,
+          "released": "2026-10-29T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39216437/1/3/w780.jpg"
+        },
+        {
+          "id": "tt39216437:1:4",
+          "title": "Vara",
+          "season": 1,
+          "episode": 4,
+          "released": "2026-10-29T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39216437/1/4/w780.jpg"
+        },
+        {
+          "id": "tt39216437:1:5",
+          "title": "Criminal",
+          "season": 1,
+          "episode": 5,
+          "released": "2026-11-05T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39216437/1/5/w780.jpg"
+        },
+        {
+          "id": "tt39216437:1:6",
+          "title": "Curse",
+          "season": 1,
+          "episode": 6,
+          "released": "2026-11-05T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39216437/1/6/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Vishwadev Rachakonda",
+        "Srinivas Avasarala",
+        "Shivathmika"
       ],
       "director": [],
       "releaseInfo": "2026–",
-      "background": "https://live.metahub.space/background/medium/tt52800690/img",
-      "logo": "https://live.metahub.space/logo/medium/tt52800690/img",
-      "imdbRating": "5.6",
+      "background": "https://live.metahub.space/background/medium/tt39216437/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39216437/img",
+      "imdbRating": "4.9",
       "runtime": ""
     },
     "tt50089775": {
       "schemaVersion": 1,
       "id": "tt50089775",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt50089775.json",
       "state": "ok",
       "videos": [
@@ -313,102 +417,80 @@
       "imdbRating": "6.3",
       "runtime": ""
     },
-    "tt49873734": {
+    "tt52800690": {
       "schemaVersion": 1,
-      "id": "tt49873734",
+      "id": "tt52800690",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt49873734.json",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt52800690.json",
       "state": "ok",
       "videos": [
         {
-          "id": "tt49873734:1:1",
-          "title": "Episode #1.1",
+          "id": "tt52800690:1:1",
+          "title": "Meet Up",
           "season": 1,
           "episode": 1,
-          "released": "2026-10-30T00:00:00.000Z"
-        }
-      ],
-      "cast": [],
-      "director": [],
-      "releaseInfo": "",
-      "imdbRating": "",
-      "runtime": ""
-    },
-    "tt39216437": {
-      "schemaVersion": 1,
-      "id": "tt39216437",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt39216437.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt39216437:1:1",
-          "title": "Fortune",
-          "season": 1,
-          "episode": 1,
-          "released": "2026-10-22T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39216437/1/1/w780.jpg"
+          "released": "2026-11-30T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt52800690/1/1/w780.jpg"
         },
         {
-          "id": "tt39216437:1:2",
-          "title": "Resound",
+          "id": "tt52800690:1:2",
+          "title": "Melbourne Moments",
           "season": 1,
           "episode": 2,
-          "released": "2026-10-22T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39216437/1/2/w780.jpg"
+          "released": "2026-11-30T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt52800690/1/2/w780.jpg"
         },
         {
-          "id": "tt39216437:1:3",
-          "title": "Belief",
+          "id": "tt52800690:1:3",
+          "title": "Mismatch",
           "season": 1,
           "episode": 3,
-          "released": "2026-10-29T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39216437/1/3/w780.jpg"
+          "released": "2026-11-30T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt52800690/1/3/w780.jpg"
         },
         {
-          "id": "tt39216437:1:4",
-          "title": "Vara",
+          "id": "tt52800690:1:4",
+          "title": "Making Moves",
           "season": 1,
           "episode": 4,
-          "released": "2026-10-29T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39216437/1/4/w780.jpg"
+          "released": "2026-11-30T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt52800690/1/4/w780.jpg"
         },
         {
-          "id": "tt39216437:1:5",
-          "title": "Criminal",
+          "id": "tt52800690:1:5",
+          "title": "Mess Up",
           "season": 1,
           "episode": 5,
-          "released": "2026-11-05T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39216437/1/5/w780.jpg"
+          "released": "2026-11-30T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt52800690/1/5/w780.jpg"
         },
         {
-          "id": "tt39216437:1:6",
-          "title": "Curse",
+          "id": "tt52800690:1:6",
+          "title": "Melancholy",
           "season": 1,
           "episode": 6,
-          "released": "2026-11-05T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39216437/1/6/w780.jpg"
+          "released": "2026-11-30T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt52800690/1/6/w780.jpg"
         }
       ],
       "cast": [
-        "Vishwadev Rachakonda",
-        "Srinivas Avasarala",
-        "Shivathmika"
+        "Kaushik Ghantasala",
+        "Divya Sripada",
+        "Abhignya Vuthaluru"
       ],
       "director": [],
       "releaseInfo": "2026–",
-      "background": "https://live.metahub.space/background/medium/tt39216437/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39216437/img",
-      "imdbRating": "4.9",
+      "background": "https://live.metahub.space/background/medium/tt52800690/img",
+      "logo": "https://live.metahub.space/logo/medium/tt52800690/img",
+      "imdbRating": "5.5",
       "runtime": ""
     },
     "tt48242205": {
       "schemaVersion": 1,
       "id": "tt48242205",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt48242205.json",
       "state": "ok",
       "videos": [
@@ -472,14 +554,14 @@
       "releaseInfo": "2026–",
       "background": "https://live.metahub.space/background/medium/tt48242205/img",
       "logo": "https://live.metahub.space/logo/medium/tt48242205/img",
-      "imdbRating": "6.5",
+      "imdbRating": "6.6",
       "runtime": ""
     },
     "tt46065204": {
       "schemaVersion": 1,
       "id": "tt46065204",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt46065204.json",
       "state": "ok",
       "videos": [
@@ -546,82 +628,11 @@
       "imdbRating": "",
       "runtime": ""
     },
-    "tt45381529": {
-      "schemaVersion": 1,
-      "id": "tt45381529",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt45381529.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt45381529:1:1",
-          "title": "The Masked Man",
-          "season": 1,
-          "episode": 1,
-          "released": "2026-09-11T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt45381529/1/1/w780.jpg"
-        },
-        {
-          "id": "tt45381529:1:2",
-          "title": "The Body Without an Identity",
-          "season": 1,
-          "episode": 2,
-          "released": "2026-09-11T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt45381529/1/2/w780.jpg"
-        },
-        {
-          "id": "tt45381529:1:3",
-          "title": "The Buried Secrets",
-          "season": 1,
-          "episode": 3,
-          "released": "2026-09-11T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt45381529/1/3/w780.jpg"
-        },
-        {
-          "id": "tt45381529:1:4",
-          "title": "The Experiment",
-          "season": 1,
-          "episode": 4,
-          "released": "2026-09-11T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt45381529/1/4/w780.jpg"
-        },
-        {
-          "id": "tt45381529:1:5",
-          "title": "The Hidden Scar",
-          "season": 1,
-          "episode": 5,
-          "released": "2026-09-11T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt45381529/1/5/w780.jpg"
-        },
-        {
-          "id": "tt45381529:1:6",
-          "title": "The Human Trial",
-          "season": 1,
-          "episode": 6,
-          "released": "2026-09-11T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt45381529/1/6/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Bharath Srinivasan",
-        "Shivaji Raja",
-        "Medha Reddy"
-      ],
-      "director": [
-        "Mohan Srivatsa"
-      ],
-      "releaseInfo": "2026–2026",
-      "background": "https://live.metahub.space/background/medium/tt45381529/img",
-      "logo": "https://live.metahub.space/logo/medium/tt45381529/img",
-      "imdbRating": "6.1",
-      "runtime": ""
-    },
     "tt40857865": {
       "schemaVersion": 1,
       "id": "tt40857865",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt40857865.json",
       "state": "ok",
       "videos": [
@@ -704,11 +715,161 @@
       "imdbRating": "4.4",
       "runtime": ""
     },
+    "tt43715856": {
+      "schemaVersion": 1,
+      "id": "tt43715856",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43715856.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt43715856:1:1",
+          "title": "Flames of justice",
+          "season": 1,
+          "episode": 1,
+          "released": "2026-07-31T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43715856/1/1/w780.jpg"
+        },
+        {
+          "id": "tt43715856:1:2",
+          "title": "Sparks of Change",
+          "season": 1,
+          "episode": 2,
+          "released": "2026-07-31T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43715856/1/2/w780.jpg"
+        },
+        {
+          "id": "tt43715856:1:3",
+          "title": "The Breaking Point",
+          "season": 1,
+          "episode": 3,
+          "released": "2026-07-31T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43715856/1/3/w780.jpg"
+        },
+        {
+          "id": "tt43715856:1:4",
+          "title": "Surmount the Challenge",
+          "season": 1,
+          "episode": 4,
+          "released": "2026-07-31T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43715856/1/4/w780.jpg"
+        },
+        {
+          "id": "tt43715856:1:5",
+          "title": "The Hunt for Truth",
+          "season": 1,
+          "episode": 5,
+          "released": "2026-07-31T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43715856/1/5/w780.jpg"
+        },
+        {
+          "id": "tt43715856:1:6",
+          "title": "The Concealed Reality",
+          "season": 1,
+          "episode": 6,
+          "released": "2026-07-31T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43715856/1/6/w780.jpg"
+        },
+        {
+          "id": "tt43715856:1:7",
+          "title": "The Truth Unveiled ​",
+          "season": 1,
+          "episode": 7,
+          "released": "2026-07-31T00:00:06.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43715856/1/7/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Srikanth",
+        "Mukesh Rishi",
+        "Ananya Sharma"
+      ],
+      "director": [
+        "santosh ayyapan"
+      ],
+      "releaseInfo": "2026–",
+      "background": "https://live.metahub.space/background/medium/tt43715856/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43715856/img",
+      "imdbRating": "7.7",
+      "runtime": ""
+    },
+    "tt45381529": {
+      "schemaVersion": 1,
+      "id": "tt45381529",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt45381529.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt45381529:1:1",
+          "title": "The Masked Man",
+          "season": 1,
+          "episode": 1,
+          "released": "2026-09-11T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt45381529/1/1/w780.jpg"
+        },
+        {
+          "id": "tt45381529:1:2",
+          "title": "The Body Without an Identity",
+          "season": 1,
+          "episode": 2,
+          "released": "2026-09-11T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt45381529/1/2/w780.jpg"
+        },
+        {
+          "id": "tt45381529:1:3",
+          "title": "The Buried Secrets",
+          "season": 1,
+          "episode": 3,
+          "released": "2026-09-11T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt45381529/1/3/w780.jpg"
+        },
+        {
+          "id": "tt45381529:1:4",
+          "title": "The Experiment",
+          "season": 1,
+          "episode": 4,
+          "released": "2026-09-11T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt45381529/1/4/w780.jpg"
+        },
+        {
+          "id": "tt45381529:1:5",
+          "title": "The Hidden Scar",
+          "season": 1,
+          "episode": 5,
+          "released": "2026-09-11T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt45381529/1/5/w780.jpg"
+        },
+        {
+          "id": "tt45381529:1:6",
+          "title": "The Human Trial",
+          "season": 1,
+          "episode": 6,
+          "released": "2026-09-11T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt45381529/1/6/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Bharath Srinivasan",
+        "Shivaji Raja",
+        "Medha Reddy"
+      ],
+      "director": [
+        "Mohan Srivatsa"
+      ],
+      "releaseInfo": "2026–2026",
+      "background": "https://live.metahub.space/background/medium/tt45381529/img",
+      "logo": "https://live.metahub.space/logo/medium/tt45381529/img",
+      "imdbRating": "6.1",
+      "runtime": ""
+    },
     "tt44841089": {
       "schemaVersion": 1,
       "id": "tt44841089",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt44841089.json",
       "state": "ok",
       "videos": [
@@ -1223,6 +1384,38 @@
           "episode": 64,
           "released": "2026-12-11T00:00:03.000Z",
           "thumbnail": "https://episodes.metahub.space/tt44841089/1/64/w780.jpg"
+        },
+        {
+          "id": "tt44841089:1:65",
+          "title": "Building Bridges",
+          "season": 1,
+          "episode": 65,
+          "released": "2026-12-18T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt44841089/1/65/w780.jpg"
+        },
+        {
+          "id": "tt44841089:1:66",
+          "title": "The Team Takes Shape",
+          "season": 1,
+          "episode": 66,
+          "released": "2026-12-18T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt44841089/1/66/w780.jpg"
+        },
+        {
+          "id": "tt44841089:1:67",
+          "title": "Making Room for Ambition",
+          "season": 1,
+          "episode": 67,
+          "released": "2026-12-18T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt44841089/1/67/w780.jpg"
+        },
+        {
+          "id": "tt44841089:1:68",
+          "title": "Dreams and New Bonds",
+          "season": 1,
+          "episode": 68,
+          "released": "2026-12-18T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt44841089/1/68/w780.jpg"
         }
       ],
       "cast": [
@@ -1239,90 +1432,80 @@
       "imdbRating": "4.9",
       "runtime": ""
     },
-    "tt43715856": {
+    "tt43709931": {
       "schemaVersion": 1,
-      "id": "tt43715856",
+      "id": "tt43709931",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43715856.json",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43709931.json",
       "state": "ok",
       "videos": [
         {
-          "id": "tt43715856:1:1",
-          "title": "Flames of justice",
+          "id": "tt43709931:1:1",
+          "title": "Episode 1",
           "season": 1,
           "episode": 1,
-          "released": "2026-07-31T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43715856/1/1/w780.jpg"
+          "released": "2026-07-29T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43709931/1/1/w780.jpg"
         },
         {
-          "id": "tt43715856:1:2",
-          "title": "Sparks of Change",
+          "id": "tt43709931:1:2",
+          "title": "Episode 2",
           "season": 1,
           "episode": 2,
-          "released": "2026-07-31T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43715856/1/2/w780.jpg"
+          "released": "2026-07-29T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43709931/1/2/w780.jpg"
         },
         {
-          "id": "tt43715856:1:3",
-          "title": "The Breaking Point",
+          "id": "tt43709931:1:3",
+          "title": "Episode 3",
           "season": 1,
           "episode": 3,
-          "released": "2026-07-31T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43715856/1/3/w780.jpg"
+          "released": "2026-07-29T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43709931/1/3/w780.jpg"
         },
         {
-          "id": "tt43715856:1:4",
-          "title": "Surmount the Challenge",
+          "id": "tt43709931:1:4",
+          "title": "Episode 4",
           "season": 1,
           "episode": 4,
-          "released": "2026-07-31T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43715856/1/4/w780.jpg"
+          "released": "2026-07-29T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43709931/1/4/w780.jpg"
         },
         {
-          "id": "tt43715856:1:5",
-          "title": "The Hunt for Truth",
+          "id": "tt43709931:1:5",
+          "title": "Episode 5",
           "season": 1,
           "episode": 5,
-          "released": "2026-07-31T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43715856/1/5/w780.jpg"
+          "released": "2026-07-29T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43709931/1/5/w780.jpg"
         },
         {
-          "id": "tt43715856:1:6",
-          "title": "The Concealed Reality",
+          "id": "tt43709931:1:6",
+          "title": "Episode 6",
           "season": 1,
           "episode": 6,
-          "released": "2026-07-31T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43715856/1/6/w780.jpg"
-        },
-        {
-          "id": "tt43715856:1:7",
-          "title": "The Truth Unveiled ​",
-          "season": 1,
-          "episode": 7,
-          "released": "2026-07-31T00:00:06.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43715856/1/7/w780.jpg"
+          "released": "2026-07-29T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt43709931/1/6/w780.jpg"
         }
       ],
       "cast": [
-        "Srikanth",
-        "Mukesh Rishi",
-        "Ananya Sharma"
+        "Sai Teja Kalvakota",
+        "Harsha Vardhan",
+        "Shashank"
       ],
-      "director": [
-        "santosh ayyapan"
-      ],
-      "releaseInfo": "2026–",
-      "background": "https://live.metahub.space/background/medium/tt43715856/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43715856/img",
-      "imdbRating": "7.7",
-      "runtime": ""
+      "director": [],
+      "releaseInfo": "2026–2026",
+      "background": "https://live.metahub.space/background/medium/tt43709931/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43709931/img",
+      "imdbRating": "8.5",
+      "runtime": "229 min"
     },
     "tt43490036": {
       "schemaVersion": 1,
       "id": "tt43490036",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43490036.json",
       "state": "ok",
       "videos": [
@@ -1389,80 +1572,11 @@
       "imdbRating": "7.9",
       "runtime": ""
     },
-    "tt43709931": {
-      "schemaVersion": 1,
-      "id": "tt43709931",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43709931.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt43709931:1:1",
-          "title": "Episode 1",
-          "season": 1,
-          "episode": 1,
-          "released": "2026-07-29T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43709931/1/1/w780.jpg"
-        },
-        {
-          "id": "tt43709931:1:2",
-          "title": "Episode 2",
-          "season": 1,
-          "episode": 2,
-          "released": "2026-07-29T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43709931/1/2/w780.jpg"
-        },
-        {
-          "id": "tt43709931:1:3",
-          "title": "Episode 3",
-          "season": 1,
-          "episode": 3,
-          "released": "2026-07-29T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43709931/1/3/w780.jpg"
-        },
-        {
-          "id": "tt43709931:1:4",
-          "title": "Episode 4",
-          "season": 1,
-          "episode": 4,
-          "released": "2026-07-29T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43709931/1/4/w780.jpg"
-        },
-        {
-          "id": "tt43709931:1:5",
-          "title": "Episode 5",
-          "season": 1,
-          "episode": 5,
-          "released": "2026-07-29T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43709931/1/5/w780.jpg"
-        },
-        {
-          "id": "tt43709931:1:6",
-          "title": "Episode 6",
-          "season": 1,
-          "episode": 6,
-          "released": "2026-07-29T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt43709931/1/6/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Sai Teja Kalvakota",
-        "Harsha Vardhan",
-        "Shashank"
-      ],
-      "director": [],
-      "releaseInfo": "2026–2026",
-      "background": "https://live.metahub.space/background/medium/tt43709931/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43709931/img",
-      "imdbRating": "8.5",
-      "runtime": "229 min"
-    },
     "tt43632572": {
       "schemaVersion": 1,
       "id": "tt43632572",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43632572.json",
       "state": "ok",
       "videos": [
@@ -1541,7 +1655,7 @@
       "schemaVersion": 1,
       "id": "tt43618325",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43618325.json",
       "state": "ok",
       "videos": [
@@ -2044,7 +2158,7 @@
       "schemaVersion": 1,
       "id": "tt40857820",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt40857820.json",
       "state": "ok",
       "videos": [
@@ -2116,14 +2230,14 @@
       "releaseInfo": "2026–",
       "background": "https://live.metahub.space/background/medium/tt40857820/img",
       "logo": "https://live.metahub.space/logo/medium/tt40857820/img",
-      "imdbRating": "7.8",
+      "imdbRating": "7.9",
       "runtime": ""
     },
     "tt31989291": {
       "schemaVersion": 1,
       "id": "tt31989291",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31989291.json",
       "state": "ok",
       "videos": [
@@ -2202,7 +2316,7 @@
       "schemaVersion": 1,
       "id": "tt43620256",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43620256.json",
       "state": "ok",
       "videos": [
@@ -2248,14 +2362,14 @@
       "releaseInfo": "2026–2026",
       "background": "https://live.metahub.space/background/medium/tt43620256/img",
       "logo": "https://live.metahub.space/logo/medium/tt43620256/img",
-      "imdbRating": "8.2",
+      "imdbRating": "8.3",
       "runtime": ""
     },
     "tt42656754": {
       "schemaVersion": 1,
       "id": "tt42656754",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt42656754.json",
       "state": "ok",
       "videos": [
@@ -2324,7 +2438,7 @@
       "schemaVersion": 1,
       "id": "tt40600219",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt40600219.json",
       "state": "ok",
       "videos": [
@@ -2380,14 +2494,83 @@
       "releaseInfo": "2026–",
       "background": "https://live.metahub.space/background/medium/tt40600219/img",
       "logo": "https://live.metahub.space/logo/medium/tt40600219/img",
-      "imdbRating": "6.1",
+      "imdbRating": "6.2",
+      "runtime": ""
+    },
+    "tt39089506": {
+      "schemaVersion": 1,
+      "id": "tt39089506",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt39089506.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt39089506:1:1",
+          "title": "The Eye Beyond",
+          "season": 1,
+          "episode": 1,
+          "released": "2025-12-19T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39089506/1/1/w780.jpg"
+        },
+        {
+          "id": "tt39089506:1:2",
+          "title": "Through Her Eyes",
+          "season": 1,
+          "episode": 2,
+          "released": "2025-12-19T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39089506/1/2/w780.jpg"
+        },
+        {
+          "id": "tt39089506:1:3",
+          "title": "The Watcher Is Watched",
+          "season": 1,
+          "episode": 3,
+          "released": "2025-12-19T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39089506/1/3/w780.jpg"
+        },
+        {
+          "id": "tt39089506:1:4",
+          "title": "The Echoes Of Deceit",
+          "season": 1,
+          "episode": 4,
+          "released": "2025-12-19T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39089506/1/4/w780.jpg"
+        },
+        {
+          "id": "tt39089506:1:5",
+          "title": "The Door Behind The Eye",
+          "season": 1,
+          "episode": 5,
+          "released": "2025-12-19T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39089506/1/5/w780.jpg"
+        },
+        {
+          "id": "tt39089506:1:6",
+          "title": "The Scars Of Silence",
+          "season": 1,
+          "episode": 6,
+          "released": "2025-12-19T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt39089506/1/6/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Varun Sandesh",
+        "Uttej",
+        "Priyanka Jain"
+      ],
+      "director": [],
+      "releaseInfo": "2025–",
+      "background": "https://live.metahub.space/background/medium/tt39089506/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39089506/img",
+      "imdbRating": "6.4",
       "runtime": ""
     },
     "tt39221022": {
       "schemaVersion": 1,
       "id": "tt39221022",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt39221022.json",
       "state": "ok",
       "videos": [
@@ -2964,7 +3147,7 @@
       "schemaVersion": 1,
       "id": "tt38628863",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt38628863.json",
       "state": "ok",
       "videos": [
@@ -3031,105 +3214,11 @@
       "imdbRating": "7.1",
       "runtime": ""
     },
-    "tt39216427": {
-      "schemaVersion": 1,
-      "id": "tt39216427",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt39216427.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt39216427:1:1",
-          "title": "S1.E1 Episode #1.1",
-          "season": 1,
-          "episode": 1,
-          "released": "2026-12-25T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39216427/1/1/w780.jpg"
-        }
-      ],
-      "cast": [],
-      "director": [],
-      "releaseInfo": "2026–",
-      "background": "https://live.metahub.space/background/medium/tt39216427/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39216427/img",
-      "imdbRating": "",
-      "runtime": ""
-    },
-    "tt39089506": {
-      "schemaVersion": 1,
-      "id": "tt39089506",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt39089506.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt39089506:1:1",
-          "title": "The Eye Beyond",
-          "season": 1,
-          "episode": 1,
-          "released": "2025-12-19T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39089506/1/1/w780.jpg"
-        },
-        {
-          "id": "tt39089506:1:2",
-          "title": "Through Her Eyes",
-          "season": 1,
-          "episode": 2,
-          "released": "2025-12-19T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39089506/1/2/w780.jpg"
-        },
-        {
-          "id": "tt39089506:1:3",
-          "title": "The Watcher Is Watched",
-          "season": 1,
-          "episode": 3,
-          "released": "2025-12-19T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39089506/1/3/w780.jpg"
-        },
-        {
-          "id": "tt39089506:1:4",
-          "title": "The Echoes Of Deceit",
-          "season": 1,
-          "episode": 4,
-          "released": "2025-12-19T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39089506/1/4/w780.jpg"
-        },
-        {
-          "id": "tt39089506:1:5",
-          "title": "The Door Behind The Eye",
-          "season": 1,
-          "episode": 5,
-          "released": "2025-12-19T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39089506/1/5/w780.jpg"
-        },
-        {
-          "id": "tt39089506:1:6",
-          "title": "The Scars Of Silence",
-          "season": 1,
-          "episode": 6,
-          "released": "2025-12-19T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt39089506/1/6/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Varun Sandesh",
-        "Uttej",
-        "Priyanka Jain"
-      ],
-      "director": [],
-      "releaseInfo": "2025–",
-      "background": "https://live.metahub.space/background/medium/tt39089506/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39089506/img",
-      "imdbRating": "6.4",
-      "runtime": ""
-    },
     "tt39163330": {
       "schemaVersion": 1,
       "id": "tt39163330",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt39163330.json",
       "state": "ok",
       "videos": [
@@ -3660,11 +3749,98 @@
       "imdbRating": "8.1",
       "runtime": ""
     },
+    "tt31925699": {
+      "schemaVersion": 1,
+      "id": "tt31925699",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31925699.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt31925699:1:1",
+          "title": "Episode 1",
+          "season": 1,
+          "episode": 1,
+          "released": "2025-08-08T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt31925699/1/1/w780.jpg"
+        },
+        {
+          "id": "tt31925699:1:2",
+          "title": "Episode 2",
+          "season": 1,
+          "episode": 2,
+          "released": "2025-08-08T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt31925699/1/2/w780.jpg"
+        },
+        {
+          "id": "tt31925699:1:3",
+          "title": "Episode 3",
+          "season": 1,
+          "episode": 3,
+          "released": "2025-08-08T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt31925699/1/3/w780.jpg"
+        },
+        {
+          "id": "tt31925699:1:4",
+          "title": "Episode 4",
+          "season": 1,
+          "episode": 4,
+          "released": "2025-08-08T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt31925699/1/4/w780.jpg"
+        },
+        {
+          "id": "tt31925699:1:5",
+          "title": "Episode 5",
+          "season": 1,
+          "episode": 5,
+          "released": "2025-08-08T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt31925699/1/5/w780.jpg"
+        },
+        {
+          "id": "tt31925699:1:6",
+          "title": "Episode 6",
+          "season": 1,
+          "episode": 6,
+          "released": "2025-08-08T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt31925699/1/6/w780.jpg"
+        },
+        {
+          "id": "tt31925699:1:7",
+          "title": "Episode 7",
+          "season": 1,
+          "episode": 7,
+          "released": "2025-08-08T00:00:06.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt31925699/1/7/w780.jpg"
+        },
+        {
+          "id": "tt31925699:1:8",
+          "title": "Episode 8",
+          "season": 1,
+          "episode": 8,
+          "released": "2025-08-08T00:00:07.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt31925699/1/8/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Satyadev Kancharana",
+        "Anandhi",
+        "Harsh Roshan"
+      ],
+      "director": [
+        "Surya Kumar"
+      ],
+      "releaseInfo": "2025–",
+      "background": "https://live.metahub.space/background/medium/tt31925699/img",
+      "logo": "https://live.metahub.space/logo/medium/tt31925699/img",
+      "imdbRating": "6.2",
+      "runtime": ""
+    },
     "tt37443874": {
       "schemaVersion": 1,
       "id": "tt37443874",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt37443874.json",
       "state": "ok",
       "videos": [
@@ -3761,98 +3937,167 @@
       "imdbRating": "6.6",
       "runtime": ""
     },
-    "tt31925699": {
+    "tt37353853": {
       "schemaVersion": 1,
-      "id": "tt31925699",
+      "id": "tt37353853",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31925699.json",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt37353853.json",
       "state": "ok",
       "videos": [
         {
-          "id": "tt31925699:1:1",
-          "title": "Episode 1",
+          "id": "tt37353853:1:1",
+          "title": "The Red Wedding",
           "season": 1,
           "episode": 1,
-          "released": "2025-08-08T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt31925699/1/1/w780.jpg"
+          "released": "2025-06-27T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37353853/1/1/w780.jpg"
         },
         {
-          "id": "tt31925699:1:2",
-          "title": "Episode 2",
+          "id": "tt37353853:1:2",
+          "title": "The Bride and the Curse",
           "season": 1,
           "episode": 2,
-          "released": "2025-08-08T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt31925699/1/2/w780.jpg"
+          "released": "2025-06-27T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37353853/1/2/w780.jpg"
         },
         {
-          "id": "tt31925699:1:3",
-          "title": "Episode 3",
+          "id": "tt37353853:1:3",
+          "title": "Staking It All",
           "season": 1,
           "episode": 3,
-          "released": "2025-08-08T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt31925699/1/3/w780.jpg"
+          "released": "2025-06-27T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37353853/1/3/w780.jpg"
         },
         {
-          "id": "tt31925699:1:4",
-          "title": "Episode 4",
+          "id": "tt37353853:1:4",
+          "title": "Encounter With The Truth",
           "season": 1,
           "episode": 4,
-          "released": "2025-08-08T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt31925699/1/4/w780.jpg"
+          "released": "2025-06-27T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37353853/1/4/w780.jpg"
         },
         {
-          "id": "tt31925699:1:5",
-          "title": "Episode 5",
+          "id": "tt37353853:1:5",
+          "title": "Forever Bride",
           "season": 1,
           "episode": 5,
-          "released": "2025-08-08T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt31925699/1/5/w780.jpg"
+          "released": "2025-06-27T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37353853/1/5/w780.jpg"
         },
         {
-          "id": "tt31925699:1:6",
-          "title": "Episode 6",
+          "id": "tt37353853:1:6",
+          "title": "The Last Straw",
           "season": 1,
           "episode": 6,
-          "released": "2025-08-08T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt31925699/1/6/w780.jpg"
+          "released": "2025-06-27T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37353853/1/6/w780.jpg"
         },
         {
-          "id": "tt31925699:1:7",
-          "title": "Episode 7",
+          "id": "tt37353853:1:7",
+          "title": "Mystery of Viraatapalem",
           "season": 1,
           "episode": 7,
-          "released": "2025-08-08T00:00:06.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt31925699/1/7/w780.jpg"
-        },
-        {
-          "id": "tt31925699:1:8",
-          "title": "Episode 8",
-          "season": 1,
-          "episode": 8,
-          "released": "2025-08-08T00:00:07.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt31925699/1/8/w780.jpg"
+          "released": "2025-06-27T00:00:06.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37353853/1/7/w780.jpg"
         }
       ],
       "cast": [
-        "Satyadev Kancharana",
-        "Anandhi",
-        "Harsh Roshan"
+        "Abhignya Vuthaluru",
+        "Charan Lakkaraju",
+        "Surabhi Prabhavathi"
       ],
       "director": [
-        "Surya Kumar"
+        "Poluru Krishna"
       ],
+      "releaseInfo": "2025–2025",
+      "background": "https://live.metahub.space/background/medium/tt37353853/img",
+      "logo": "https://live.metahub.space/logo/medium/tt37353853/img",
+      "imdbRating": "5.8",
+      "runtime": ""
+    },
+    "tt37356230": {
+      "schemaVersion": 1,
+      "id": "tt37356230",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt37356230.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt37356230:1:1",
+          "title": "Integration",
+          "season": 1,
+          "episode": 1,
+          "released": "2025-07-03T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37356230/1/1/w780.jpg"
+        },
+        {
+          "id": "tt37356230:1:2",
+          "title": "Resistance",
+          "season": 1,
+          "episode": 2,
+          "released": "2025-07-03T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37356230/1/2/w780.jpg"
+        },
+        {
+          "id": "tt37356230:1:3",
+          "title": "Radioactive",
+          "season": 1,
+          "episode": 3,
+          "released": "2025-07-03T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37356230/1/3/w780.jpg"
+        },
+        {
+          "id": "tt37356230:1:4",
+          "title": "Fusion",
+          "season": 1,
+          "episode": 4,
+          "released": "2025-07-03T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37356230/1/4/w780.jpg"
+        },
+        {
+          "id": "tt37356230:1:5",
+          "title": "Irreversible",
+          "season": 1,
+          "episode": 5,
+          "released": "2025-07-03T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37356230/1/5/w780.jpg"
+        },
+        {
+          "id": "tt37356230:1:6",
+          "title": "The Catalyst",
+          "season": 1,
+          "episode": 6,
+          "released": "2025-07-03T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37356230/1/6/w780.jpg"
+        },
+        {
+          "id": "tt37356230:1:7",
+          "title": "Equilibrium",
+          "season": 1,
+          "episode": 7,
+          "released": "2025-07-03T00:00:06.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt37356230/1/7/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Harsh Roshan",
+        "Bhanu Prakashan",
+        "Jayateertha Molugu"
+      ],
+      "director": [],
       "releaseInfo": "2025–",
-      "background": "https://live.metahub.space/background/medium/tt31925699/img",
-      "logo": "https://live.metahub.space/logo/medium/tt31925699/img",
-      "imdbRating": "6.2",
+      "background": "https://live.metahub.space/background/medium/tt37356230/img",
+      "logo": "https://live.metahub.space/logo/medium/tt37356230/img",
+      "imdbRating": "6.4",
       "runtime": ""
     },
     "tt36600023": {
       "schemaVersion": 1,
       "id": "tt36600023",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt36600023.json",
       "state": "ok",
       "videos": [
@@ -3944,167 +4189,145 @@
       "imdbRating": "8.9",
       "runtime": ""
     },
-    "tt37356230": {
+    "tt36238306": {
       "schemaVersion": 1,
-      "id": "tt37356230",
+      "id": "tt36238306",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt37356230.json",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt36238306.json",
       "state": "ok",
       "videos": [
         {
-          "id": "tt37356230:1:1",
-          "title": "Integration",
+          "id": "tt36238306:1:1",
+          "title": "The Fire that Changed Everything",
           "season": 1,
           "episode": 1,
-          "released": "2025-07-03T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37356230/1/1/w780.jpg"
+          "released": "2025-04-04T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt36238306/1/1/w780.jpg"
         },
         {
-          "id": "tt37356230:1:2",
-          "title": "Resistance",
+          "id": "tt36238306:1:2",
+          "title": "Secrets Beneath the Flames",
           "season": 1,
           "episode": 2,
-          "released": "2025-07-03T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37356230/1/2/w780.jpg"
+          "released": "2025-04-04T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt36238306/1/2/w780.jpg"
         },
         {
-          "id": "tt37356230:1:3",
-          "title": "Radioactive",
+          "id": "tt36238306:1:3",
+          "title": "Suitcase Murder",
           "season": 1,
           "episode": 3,
-          "released": "2025-07-03T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37356230/1/3/w780.jpg"
+          "released": "2025-04-04T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt36238306/1/3/w780.jpg"
         },
         {
-          "id": "tt37356230:1:4",
-          "title": "Fusion",
+          "id": "tt36238306:1:4",
+          "title": "Raghavs Nightmare Returns",
           "season": 1,
           "episode": 4,
-          "released": "2025-07-03T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37356230/1/4/w780.jpg"
+          "released": "2025-04-04T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt36238306/1/4/w780.jpg"
         },
         {
-          "id": "tt37356230:1:5",
-          "title": "Irreversible",
+          "id": "tt36238306:1:5",
+          "title": "Visions of the Victim",
           "season": 1,
           "episode": 5,
-          "released": "2025-07-03T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37356230/1/5/w780.jpg"
+          "released": "2025-04-04T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt36238306/1/5/w780.jpg"
         },
         {
-          "id": "tt37356230:1:6",
-          "title": "The Catalyst",
+          "id": "tt36238306:1:6",
+          "title": "Unmasking the Past",
           "season": 1,
           "episode": 6,
-          "released": "2025-07-03T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37356230/1/6/w780.jpg"
-        },
-        {
-          "id": "tt37356230:1:7",
-          "title": "Equilibrium",
-          "season": 1,
-          "episode": 7,
-          "released": "2025-07-03T00:00:06.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37356230/1/7/w780.jpg"
+          "released": "2025-04-04T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt36238306/1/6/w780.jpg"
         }
       ],
       "cast": [
-        "Harsh Roshan",
-        "Bhanu Prakashan",
-        "Jayateertha Molugu"
-      ],
-      "director": [],
-      "releaseInfo": "2025–",
-      "background": "https://live.metahub.space/background/medium/tt37356230/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37356230/img",
-      "imdbRating": "6.4",
-      "runtime": ""
-    },
-    "tt37353853": {
-      "schemaVersion": 1,
-      "id": "tt37353853",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt37353853.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt37353853:1:1",
-          "title": "The Red Wedding",
-          "season": 1,
-          "episode": 1,
-          "released": "2025-06-27T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37353853/1/1/w780.jpg"
-        },
-        {
-          "id": "tt37353853:1:2",
-          "title": "The Bride and the Curse",
-          "season": 1,
-          "episode": 2,
-          "released": "2025-06-27T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37353853/1/2/w780.jpg"
-        },
-        {
-          "id": "tt37353853:1:3",
-          "title": "Staking It All",
-          "season": 1,
-          "episode": 3,
-          "released": "2025-06-27T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37353853/1/3/w780.jpg"
-        },
-        {
-          "id": "tt37353853:1:4",
-          "title": "Encounter With The Truth",
-          "season": 1,
-          "episode": 4,
-          "released": "2025-06-27T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37353853/1/4/w780.jpg"
-        },
-        {
-          "id": "tt37353853:1:5",
-          "title": "Forever Bride",
-          "season": 1,
-          "episode": 5,
-          "released": "2025-06-27T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37353853/1/5/w780.jpg"
-        },
-        {
-          "id": "tt37353853:1:6",
-          "title": "The Last Straw",
-          "season": 1,
-          "episode": 6,
-          "released": "2025-06-27T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37353853/1/6/w780.jpg"
-        },
-        {
-          "id": "tt37353853:1:7",
-          "title": "Mystery of Viraatapalem",
-          "season": 1,
-          "episode": 7,
-          "released": "2025-06-27T00:00:06.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt37353853/1/7/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Abhignya Vuthaluru",
-        "Charan Lakkaraju",
-        "Surabhi Prabhavathi"
+        "Navdeep",
+        "Dheekshith Shetty",
+        "Babloo Prithiveeraj"
       ],
       "director": [
-        "Poluru Krishna"
+        "Ramana Teja"
       ],
       "releaseInfo": "2025–2025",
-      "background": "https://live.metahub.space/background/medium/tt37353853/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37353853/img",
-      "imdbRating": "5.8",
+      "background": "https://live.metahub.space/background/medium/tt36238306/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36238306/img",
+      "imdbRating": "4.8",
+      "runtime": ""
+    },
+    "tt35977284": {
+      "schemaVersion": 1,
+      "id": "tt35977284",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt35977284.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt35977284:1:1",
+          "title": "Cricket World Cup",
+          "season": 1,
+          "episode": 1,
+          "released": "2025-04-04T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt35977284/1/1/w780.jpg"
+        },
+        {
+          "id": "tt35977284:1:2",
+          "title": "Weekly Magazine",
+          "season": 1,
+          "episode": 2,
+          "released": "2025-04-04T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt35977284/1/2/w780.jpg"
+        },
+        {
+          "id": "tt35977284:1:3",
+          "title": "Love",
+          "season": 1,
+          "episode": 3,
+          "released": "2025-04-04T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt35977284/1/3/w780.jpg"
+        },
+        {
+          "id": "tt35977284:1:4",
+          "title": "Facebook",
+          "season": 1,
+          "episode": 4,
+          "released": "2025-04-04T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt35977284/1/4/w780.jpg"
+        },
+        {
+          "id": "tt35977284:1:5",
+          "title": "Fly",
+          "season": 1,
+          "episode": 5,
+          "released": "2025-04-04T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt35977284/1/5/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Rajeev Kanakala",
+        "Prajwal Yadma",
+        "Jyothi"
+      ],
+      "director": [
+        "Srikanth Reddy Palle"
+      ],
+      "releaseInfo": "2025–",
+      "background": "https://live.metahub.space/background/medium/tt35977284/img",
+      "logo": "https://live.metahub.space/logo/medium/tt35977284/img",
+      "imdbRating": "6.1",
       "runtime": ""
     },
     "tt36912840": {
       "schemaVersion": 1,
       "id": "tt36912840",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt36912840.json",
       "state": "ok",
       "videos": [
@@ -4177,145 +4400,11 @@
       "imdbRating": "8.7",
       "runtime": ""
     },
-    "tt35977284": {
-      "schemaVersion": 1,
-      "id": "tt35977284",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt35977284.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt35977284:1:1",
-          "title": "Cricket World Cup",
-          "season": 1,
-          "episode": 1,
-          "released": "2025-04-04T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt35977284/1/1/w780.jpg"
-        },
-        {
-          "id": "tt35977284:1:2",
-          "title": "Weekly Magazine",
-          "season": 1,
-          "episode": 2,
-          "released": "2025-04-04T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt35977284/1/2/w780.jpg"
-        },
-        {
-          "id": "tt35977284:1:3",
-          "title": "Love",
-          "season": 1,
-          "episode": 3,
-          "released": "2025-04-04T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt35977284/1/3/w780.jpg"
-        },
-        {
-          "id": "tt35977284:1:4",
-          "title": "Facebook",
-          "season": 1,
-          "episode": 4,
-          "released": "2025-04-04T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt35977284/1/4/w780.jpg"
-        },
-        {
-          "id": "tt35977284:1:5",
-          "title": "Fly",
-          "season": 1,
-          "episode": 5,
-          "released": "2025-04-04T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt35977284/1/5/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Rajeev Kanakala",
-        "Prajwal Yadma",
-        "Jyothi"
-      ],
-      "director": [
-        "Srikanth Reddy Palle"
-      ],
-      "releaseInfo": "2025–",
-      "background": "https://live.metahub.space/background/medium/tt35977284/img",
-      "logo": "https://live.metahub.space/logo/medium/tt35977284/img",
-      "imdbRating": "6.1",
-      "runtime": ""
-    },
-    "tt36238306": {
-      "schemaVersion": 1,
-      "id": "tt36238306",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt36238306.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt36238306:1:1",
-          "title": "The Fire that Changed Everything",
-          "season": 1,
-          "episode": 1,
-          "released": "2025-04-04T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt36238306/1/1/w780.jpg"
-        },
-        {
-          "id": "tt36238306:1:2",
-          "title": "Secrets Beneath the Flames",
-          "season": 1,
-          "episode": 2,
-          "released": "2025-04-04T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt36238306/1/2/w780.jpg"
-        },
-        {
-          "id": "tt36238306:1:3",
-          "title": "Suitcase Murder",
-          "season": 1,
-          "episode": 3,
-          "released": "2025-04-04T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt36238306/1/3/w780.jpg"
-        },
-        {
-          "id": "tt36238306:1:4",
-          "title": "Raghavs Nightmare Returns",
-          "season": 1,
-          "episode": 4,
-          "released": "2025-04-04T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt36238306/1/4/w780.jpg"
-        },
-        {
-          "id": "tt36238306:1:5",
-          "title": "Visions of the Victim",
-          "season": 1,
-          "episode": 5,
-          "released": "2025-04-04T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt36238306/1/5/w780.jpg"
-        },
-        {
-          "id": "tt36238306:1:6",
-          "title": "Unmasking the Past",
-          "season": 1,
-          "episode": 6,
-          "released": "2025-04-04T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt36238306/1/6/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Navdeep",
-        "Dheekshith Shetty",
-        "Babloo Prithiveeraj"
-      ],
-      "director": [
-        "Ramana Teja"
-      ],
-      "releaseInfo": "2025–2025",
-      "background": "https://live.metahub.space/background/medium/tt36238306/img",
-      "logo": "https://live.metahub.space/logo/medium/tt36238306/img",
-      "imdbRating": "4.8",
-      "runtime": ""
-    },
     "tt35465105": {
       "schemaVersion": 1,
       "id": "tt35465105",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt35465105.json",
       "state": "ok",
       "videos": [
@@ -4402,7 +4491,7 @@
       "schemaVersion": 1,
       "id": "tt31914057",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31914057.json",
       "state": "ok",
       "videos": [
@@ -4482,14 +4571,14 @@
       "releaseInfo": "2025–",
       "background": "https://live.metahub.space/background/medium/tt31914057/img",
       "logo": "https://live.metahub.space/logo/medium/tt31914057/img",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "runtime": ""
     },
     "tt34733919": {
       "schemaVersion": 1,
       "id": "tt34733919",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt34733919.json",
       "state": "ok",
       "videos": [
@@ -4556,82 +4645,11 @@
       "imdbRating": "7.1",
       "runtime": ""
     },
-    "tt32047599": {
-      "schemaVersion": 1,
-      "id": "tt32047599",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32047599.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt32047599:1:1",
-          "title": "Whispers of the Cursed",
-          "season": 1,
-          "episode": 1,
-          "released": "2024-11-28T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32047599/1/1/w780.jpg"
-        },
-        {
-          "id": "tt32047599:1:2",
-          "title": "Echoes of the Unseen",
-          "season": 1,
-          "episode": 2,
-          "released": "2024-11-28T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32047599/1/2/w780.jpg"
-        },
-        {
-          "id": "tt32047599:1:3",
-          "title": "Blood Moon Rising",
-          "season": 1,
-          "episode": 3,
-          "released": "2024-11-28T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32047599/1/3/w780.jpg"
-        },
-        {
-          "id": "tt32047599:1:4",
-          "title": "Lost Secrets",
-          "season": 1,
-          "episode": 4,
-          "released": "2024-11-28T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32047599/1/4/w780.jpg"
-        },
-        {
-          "id": "tt32047599:1:5",
-          "title": "Tales of the Unburnt",
-          "season": 1,
-          "episode": 5,
-          "released": "2024-11-28T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32047599/1/5/w780.jpg"
-        },
-        {
-          "id": "tt32047599:1:6",
-          "title": "Unleashing the Wrath",
-          "season": 1,
-          "episode": 6,
-          "released": "2024-11-28T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32047599/1/6/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Naresh Agastya",
-        "Rasha Kirmani",
-        "Rama Rao Jadhav"
-      ],
-      "director": [
-        "Pradeep Maddali"
-      ],
-      "releaseInfo": "2024–",
-      "background": "https://live.metahub.space/background/medium/tt32047599/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32047599/img",
-      "imdbRating": "7.3",
-      "runtime": ""
-    },
     "tt31924772": {
       "schemaVersion": 1,
       "id": "tt31924772",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31924772.json",
       "state": "ok",
       "videos": [
@@ -4710,11 +4728,82 @@
       "imdbRating": "6.6",
       "runtime": ""
     },
+    "tt32047599": {
+      "schemaVersion": 1,
+      "id": "tt32047599",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32047599.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt32047599:1:1",
+          "title": "Whispers of the Cursed",
+          "season": 1,
+          "episode": 1,
+          "released": "2024-11-28T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32047599/1/1/w780.jpg"
+        },
+        {
+          "id": "tt32047599:1:2",
+          "title": "Echoes of the Unseen",
+          "season": 1,
+          "episode": 2,
+          "released": "2024-11-28T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32047599/1/2/w780.jpg"
+        },
+        {
+          "id": "tt32047599:1:3",
+          "title": "Blood Moon Rising",
+          "season": 1,
+          "episode": 3,
+          "released": "2024-11-28T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32047599/1/3/w780.jpg"
+        },
+        {
+          "id": "tt32047599:1:4",
+          "title": "Lost Secrets",
+          "season": 1,
+          "episode": 4,
+          "released": "2024-11-28T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32047599/1/4/w780.jpg"
+        },
+        {
+          "id": "tt32047599:1:5",
+          "title": "Tales of the Unburnt",
+          "season": 1,
+          "episode": 5,
+          "released": "2024-11-28T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32047599/1/5/w780.jpg"
+        },
+        {
+          "id": "tt32047599:1:6",
+          "title": "Unleashing the Wrath",
+          "season": 1,
+          "episode": 6,
+          "released": "2024-11-28T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32047599/1/6/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Naresh Agastya",
+        "Rasha Kirmani",
+        "Rama Rao Jadhav"
+      ],
+      "director": [
+        "Pradeep Maddali"
+      ],
+      "releaseInfo": "2024–",
+      "background": "https://live.metahub.space/background/medium/tt32047599/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32047599/img",
+      "imdbRating": "7.3",
+      "runtime": ""
+    },
     "tt33091601": {
       "schemaVersion": 1,
       "id": "tt33091601",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt33091601.json",
       "state": "ok",
       "videos": [
@@ -4797,74 +4886,11 @@
       "imdbRating": "4.2",
       "runtime": ""
     },
-    "tt30821976": {
-      "schemaVersion": 1,
-      "id": "tt30821976",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30821976.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt30821976:1:1",
-          "title": "Code Error",
-          "season": 1,
-          "episode": 1,
-          "released": "2024-09-12T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt30821976/1/1/w780.jpg"
-        },
-        {
-          "id": "tt30821976:1:2",
-          "title": "Firewall",
-          "season": 1,
-          "episode": 2,
-          "released": "2024-09-12T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt30821976/1/2/w780.jpg"
-        },
-        {
-          "id": "tt30821976:1:3",
-          "title": "Debugging",
-          "season": 1,
-          "episode": 3,
-          "released": "2024-09-12T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt30821976/1/3/w780.jpg"
-        },
-        {
-          "id": "tt30821976:1:4",
-          "title": "Testing",
-          "season": 1,
-          "episode": 4,
-          "released": "2024-09-12T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt30821976/1/4/w780.jpg"
-        },
-        {
-          "id": "tt30821976:1:5",
-          "title": "The Real Bench",
-          "season": 1,
-          "episode": 5,
-          "released": "2024-09-19T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt30821976/1/5/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Rajendra Prasad",
-        "Vaibhav",
-        "Charan Peri"
-      ],
-      "director": [
-        "Manasa Sharma"
-      ],
-      "releaseInfo": "2024–",
-      "background": "https://live.metahub.space/background/medium/tt30821976/img",
-      "logo": "https://live.metahub.space/logo/medium/tt30821976/img",
-      "imdbRating": "7.1",
-      "runtime": ""
-    },
     "tt15722548": {
       "schemaVersion": 1,
       "id": "tt15722548",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15722548.json",
       "state": "ok",
       "videos": [
@@ -4947,11 +4973,74 @@
       "imdbRating": "7.3",
       "runtime": ""
     },
+    "tt30821976": {
+      "schemaVersion": 1,
+      "id": "tt30821976",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30821976.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt30821976:1:1",
+          "title": "Code Error",
+          "season": 1,
+          "episode": 1,
+          "released": "2024-09-12T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt30821976/1/1/w780.jpg"
+        },
+        {
+          "id": "tt30821976:1:2",
+          "title": "Firewall",
+          "season": 1,
+          "episode": 2,
+          "released": "2024-09-12T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt30821976/1/2/w780.jpg"
+        },
+        {
+          "id": "tt30821976:1:3",
+          "title": "Debugging",
+          "season": 1,
+          "episode": 3,
+          "released": "2024-09-12T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt30821976/1/3/w780.jpg"
+        },
+        {
+          "id": "tt30821976:1:4",
+          "title": "Testing",
+          "season": 1,
+          "episode": 4,
+          "released": "2024-09-12T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt30821976/1/4/w780.jpg"
+        },
+        {
+          "id": "tt30821976:1:5",
+          "title": "The Real Bench",
+          "season": 1,
+          "episode": 5,
+          "released": "2024-09-19T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt30821976/1/5/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Rajendra Prasad",
+        "Vaibhav",
+        "Charan Peri"
+      ],
+      "director": [
+        "Manasa Sharma"
+      ],
+      "releaseInfo": "2024–",
+      "background": "https://live.metahub.space/background/medium/tt30821976/img",
+      "logo": "https://live.metahub.space/logo/medium/tt30821976/img",
+      "imdbRating": "7.2",
+      "runtime": ""
+    },
     "tt28756614": {
       "schemaVersion": 1,
       "id": "tt28756614",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt28756614.json",
       "state": "ok",
       "videos": [
@@ -5018,76 +5107,11 @@
       "imdbRating": "7.1",
       "runtime": ""
     },
-    "tt32176549": {
-      "schemaVersion": 1,
-      "id": "tt32176549",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32176549.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt32176549:1:1",
-          "title": "Calling Bell",
-          "season": 1,
-          "episode": 1,
-          "released": "2024-07-04T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32176549/1/1/w780.jpg"
-        },
-        {
-          "id": "tt32176549:1:2",
-          "title": "The Rangammatha",
-          "season": 1,
-          "episode": 2,
-          "released": "2024-07-04T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32176549/1/2/w780.jpg"
-        },
-        {
-          "id": "tt32176549:1:3",
-          "title": "Who is the groom?",
-          "season": 1,
-          "episode": 3,
-          "released": "2024-07-04T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32176549/1/3/w780.jpg"
-        },
-        {
-          "id": "tt32176549:1:4",
-          "title": "OMG-Oh My Ghost",
-          "season": 1,
-          "episode": 4,
-          "released": "2024-07-04T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32176549/1/4/w780.jpg"
-        },
-        {
-          "id": "tt32176549:1:5",
-          "title": "The Tape Recorder",
-          "season": 1,
-          "episode": 5,
-          "released": "2024-07-04T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32176549/1/5/w780.jpg"
-        },
-        {
-          "id": "tt32176549:1:6",
-          "title": "The Cat Got Caught",
-          "season": 1,
-          "episode": 6,
-          "released": "2024-07-04T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt32176549/1/6/w780.jpg"
-        }
-      ],
-      "cast": [],
-      "director": [],
-      "releaseInfo": "2024–",
-      "background": "https://live.metahub.space/background/medium/tt32176549/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32176549/img",
-      "imdbRating": "9.1",
-      "runtime": ""
-    },
     "tt32539169": {
       "schemaVersion": 1,
       "id": "tt32539169",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32539169.json",
       "state": "ok",
       "videos": [
@@ -5162,8 +5186,8 @@
         "Nagendra Babu"
       ],
       "director": [
-        "Siddharth Naidu",
-        "Rajashekar Vadlapati"
+        "Rajashekar Vadlapati",
+        "Siddharth Naidu"
       ],
       "releaseInfo": "2024–",
       "background": "https://live.metahub.space/background/medium/tt32539169/img",
@@ -5171,11 +5195,76 @@
       "imdbRating": "6.4",
       "runtime": ""
     },
+    "tt32176549": {
+      "schemaVersion": 1,
+      "id": "tt32176549",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32176549.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt32176549:1:1",
+          "title": "Calling Bell",
+          "season": 1,
+          "episode": 1,
+          "released": "2024-07-04T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32176549/1/1/w780.jpg"
+        },
+        {
+          "id": "tt32176549:1:2",
+          "title": "The Rangammatha",
+          "season": 1,
+          "episode": 2,
+          "released": "2024-07-04T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32176549/1/2/w780.jpg"
+        },
+        {
+          "id": "tt32176549:1:3",
+          "title": "Who is the groom?",
+          "season": 1,
+          "episode": 3,
+          "released": "2024-07-04T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32176549/1/3/w780.jpg"
+        },
+        {
+          "id": "tt32176549:1:4",
+          "title": "OMG-Oh My Ghost",
+          "season": 1,
+          "episode": 4,
+          "released": "2024-07-04T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32176549/1/4/w780.jpg"
+        },
+        {
+          "id": "tt32176549:1:5",
+          "title": "The Tape Recorder",
+          "season": 1,
+          "episode": 5,
+          "released": "2024-07-04T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32176549/1/5/w780.jpg"
+        },
+        {
+          "id": "tt32176549:1:6",
+          "title": "The Cat Got Caught",
+          "season": 1,
+          "episode": 6,
+          "released": "2024-07-04T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt32176549/1/6/w780.jpg"
+        }
+      ],
+      "cast": [],
+      "director": [],
+      "releaseInfo": "2024–",
+      "background": "https://live.metahub.space/background/medium/tt32176549/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32176549/img",
+      "imdbRating": "9.1",
+      "runtime": ""
+    },
     "tt32468463": {
       "schemaVersion": 1,
       "id": "tt32468463",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32468463.json",
       "state": "ok",
       "videos": [
@@ -5246,7 +5335,7 @@
       "schemaVersion": 1,
       "id": "tt32501022",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32501022.json",
       "state": "ok",
       "videos": [
@@ -5285,7 +5374,7 @@
       "schemaVersion": 1,
       "id": "tt31577377",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31577377.json",
       "state": "ok",
       "videos": [
@@ -5354,7 +5443,7 @@
       "schemaVersion": 1,
       "id": "tt30852844",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30852844.json",
       "state": "ok",
       "videos": [
@@ -5441,7 +5530,7 @@
       "schemaVersion": 1,
       "id": "tt29764006",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29764006.json",
       "state": "ok",
       "videos": [
@@ -5512,7 +5601,7 @@
       "schemaVersion": 1,
       "id": "tt30490534",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30490534.json",
       "state": "ok",
       "videos": [
@@ -5581,7 +5670,7 @@
       "schemaVersion": 1,
       "id": "tt30401803",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30401803.json",
       "state": "ok",
       "videos": [
@@ -5668,7 +5757,7 @@
       "schemaVersion": 1,
       "id": "tt29961423",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29961423.json",
       "state": "ok",
       "videos": [
@@ -5743,98 +5832,11 @@
       "imdbRating": "6.4",
       "runtime": ""
     },
-    "tt19868374": {
-      "schemaVersion": 1,
-      "id": "tt19868374",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt19868374.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt19868374:1:1",
-          "title": "The Puzzle",
-          "season": 1,
-          "episode": 1,
-          "released": "2023-11-30T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19868374/1/1/w780.jpg"
-        },
-        {
-          "id": "tt19868374:1:2",
-          "title": "Editorial Cartoon",
-          "season": 1,
-          "episode": 2,
-          "released": "2023-11-30T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19868374/1/2/w780.jpg"
-        },
-        {
-          "id": "tt19868374:1:3",
-          "title": "Horoscope",
-          "season": 1,
-          "episode": 3,
-          "released": "2023-11-30T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19868374/1/3/w780.jpg"
-        },
-        {
-          "id": "tt19868374:1:4",
-          "title": "Crime Report",
-          "season": 1,
-          "episode": 4,
-          "released": "2023-11-30T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19868374/1/4/w780.jpg"
-        },
-        {
-          "id": "tt19868374:1:5",
-          "title": "Page 3",
-          "season": 1,
-          "episode": 5,
-          "released": "2023-11-30T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19868374/1/5/w780.jpg"
-        },
-        {
-          "id": "tt19868374:1:6",
-          "title": "This Day, That Year",
-          "season": 1,
-          "episode": 6,
-          "released": "2023-11-30T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19868374/1/6/w780.jpg"
-        },
-        {
-          "id": "tt19868374:1:7",
-          "title": "Continued on Page 6",
-          "season": 1,
-          "episode": 7,
-          "released": "2023-11-30T00:00:06.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19868374/1/7/w780.jpg"
-        },
-        {
-          "id": "tt19868374:1:8",
-          "title": "Headlines",
-          "season": 1,
-          "episode": 8,
-          "released": "2023-11-30T00:00:07.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19868374/1/8/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Naga Chaitanya Akkineni",
-        "Parvathy Thiruvothu",
-        "Priya Bhavani Shankar"
-      ],
-      "director": [
-        "Vikram Kumar"
-      ],
-      "releaseInfo": "2023–",
-      "background": "https://live.metahub.space/background/medium/tt19868374/img",
-      "logo": "https://live.metahub.space/logo/medium/tt19868374/img",
-      "imdbRating": "7.7",
-      "runtime": ""
-    },
     "tt27577967": {
       "schemaVersion": 1,
       "id": "tt27577967",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt27577967.json",
       "state": "ok",
       "videos": [
@@ -5905,7 +5907,7 @@
       "schemaVersion": 1,
       "id": "tt29225030",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29225030.json",
       "state": "ok",
       "videos": [
@@ -5980,82 +5982,70 @@
       "imdbRating": "7.2",
       "runtime": ""
     },
-    "tt28802669": {
+    "tt29494549": {
       "schemaVersion": 1,
-      "id": "tt28802669",
+      "id": "tt29494549",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt28802669.json",
-      "state": "ok",
+      "checkedAt": "2026-12-23T14:11:46.332Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29494549.json",
+      "state": "cached",
       "videos": [
         {
-          "id": "tt28802669:1:1",
-          "title": "Strange Beauty",
+          "id": "tt29494549:1:0",
+          "title": "Online pellichupulu",
+          "season": 1,
+          "episode": 0,
+          "released": "2023-10-13T00:00:00.000Z"
+        },
+        {
+          "id": "tt29494549:1:1",
+          "title": "Online Pellichupulu",
           "season": 1,
           "episode": 1,
-          "released": "2023-09-19T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt28802669/1/1/w780.jpg"
+          "released": "2023-10-13T00:00:00.000Z"
         },
         {
-          "id": "tt28802669:1:2",
-          "title": "Two Short Stories",
-          "season": 1,
-          "episode": 2,
-          "released": "2023-09-19T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt28802669/1/2/w780.jpg"
+          "id": "tt29494549:2:0",
+          "title": "Trail and Error",
+          "season": 2,
+          "episode": 0,
+          "released": "2023-10-13T00:00:00.000Z"
         },
         {
-          "id": "tt28802669:1:3",
-          "title": "The Murder",
-          "season": 1,
-          "episode": 3,
-          "released": "2023-09-19T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt28802669/1/3/w780.jpg"
+          "id": "tt29494549:3:0",
+          "title": "Engineer weds Doctor",
+          "season": 3,
+          "episode": 0,
+          "released": "2023-10-13T00:00:00.000Z"
         },
         {
-          "id": "tt28802669:1:4",
-          "title": "Back and Forth",
-          "season": 1,
-          "episode": 4,
-          "released": "2023-09-19T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt28802669/1/4/w780.jpg"
+          "id": "tt29494549:4:0",
+          "title": "Long drive",
+          "season": 4,
+          "episode": 0,
+          "released": "2023-10-13T00:00:00.000Z"
         },
         {
-          "id": "tt28802669:1:5",
-          "title": "The Key Factor",
-          "season": 1,
-          "episode": 5,
-          "released": "2023-09-19T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt28802669/1/5/w780.jpg"
-        },
-        {
-          "id": "tt28802669:1:6",
-          "title": "Arishadvarga",
-          "season": 1,
-          "episode": 6,
-          "released": "2023-09-19T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt28802669/1/6/w780.jpg"
+          "id": "tt29494549:5:0",
+          "title": "Maha rani",
+          "season": 5,
+          "episode": 0,
+          "released": "2023-10-13T00:00:00.000Z"
         }
       ],
-      "cast": [
-        "Venu Thottempudi",
-        "Avantika Mishra",
-        "Aditi Gautam"
-      ],
-      "director": [
-        "Y. G. Bharath"
-      ],
+      "cast": [],
+      "director": [],
       "releaseInfo": "2023–",
-      "background": "https://live.metahub.space/background/medium/tt28802669/img",
-      "logo": "https://live.metahub.space/logo/medium/tt28802669/img",
-      "imdbRating": "6.1",
-      "runtime": ""
+      "imdbRating": "8.1",
+      "runtime": "",
+      "lastAttemptAt": "2026-12-25T06:38:45.203Z",
+      "error": "Episode metadata identity mismatch"
     },
     "tt28314319": {
       "schemaVersion": 1,
       "id": "tt28314319",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt28314319.json",
       "state": "ok",
       "videos": [
@@ -6138,11 +6128,82 @@
       "imdbRating": "6.2",
       "runtime": ""
     },
+    "tt28802669": {
+      "schemaVersion": 1,
+      "id": "tt28802669",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt28802669.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt28802669:1:1",
+          "title": "Strange Beauty",
+          "season": 1,
+          "episode": 1,
+          "released": "2023-09-19T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt28802669/1/1/w780.jpg"
+        },
+        {
+          "id": "tt28802669:1:2",
+          "title": "Two Short Stories",
+          "season": 1,
+          "episode": 2,
+          "released": "2023-09-19T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt28802669/1/2/w780.jpg"
+        },
+        {
+          "id": "tt28802669:1:3",
+          "title": "The Murder",
+          "season": 1,
+          "episode": 3,
+          "released": "2023-09-19T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt28802669/1/3/w780.jpg"
+        },
+        {
+          "id": "tt28802669:1:4",
+          "title": "Back and Forth",
+          "season": 1,
+          "episode": 4,
+          "released": "2023-09-19T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt28802669/1/4/w780.jpg"
+        },
+        {
+          "id": "tt28802669:1:5",
+          "title": "The Key Factor",
+          "season": 1,
+          "episode": 5,
+          "released": "2023-09-19T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt28802669/1/5/w780.jpg"
+        },
+        {
+          "id": "tt28802669:1:6",
+          "title": "Arishadvarga",
+          "season": 1,
+          "episode": 6,
+          "released": "2023-09-19T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt28802669/1/6/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Venu Thottempudi",
+        "Avantika Mishra",
+        "Aditi Gautam"
+      ],
+      "director": [
+        "Y. G. Bharath"
+      ],
+      "releaseInfo": "2023–",
+      "background": "https://live.metahub.space/background/medium/tt28802669/img",
+      "logo": "https://live.metahub.space/logo/medium/tt28802669/img",
+      "imdbRating": "6.1",
+      "runtime": ""
+    },
     "tt27519661": {
       "schemaVersion": 1,
       "id": "tt27519661",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt27519661.json",
       "state": "ok",
       "videos": [
@@ -6221,7 +6282,7 @@
       "schemaVersion": 1,
       "id": "tt28306899",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt28306899.json",
       "state": "ok",
       "videos": [
@@ -6282,7 +6343,7 @@
       "schemaVersion": 1,
       "id": "tt27412560",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt27412560.json",
       "state": "ok",
       "videos": [
@@ -6377,7 +6438,7 @@
       "schemaVersion": 1,
       "id": "tt26915205",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt26915205.json",
       "state": "ok",
       "videos": [
@@ -6446,7 +6507,7 @@
       "schemaVersion": 1,
       "id": "tt14783936",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt14783936.json",
       "state": "ok",
       "videos": [
@@ -6529,62 +6590,11 @@
       "imdbRating": "6.3",
       "runtime": "20 min"
     },
-    "tt25836892": {
-      "schemaVersion": 1,
-      "id": "tt25836892",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt25836892.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt25836892:1:1",
-          "title": "Benefit Show",
-          "season": 1,
-          "episode": 1,
-          "released": "2023-03-09T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt25836892/1/1/w780.jpg"
-        },
-        {
-          "id": "tt25836892:1:2",
-          "title": "Food Festival",
-          "season": 1,
-          "episode": 2,
-          "released": "2023-03-09T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt25836892/1/2/w780.jpg"
-        },
-        {
-          "id": "tt25836892:1:3",
-          "title": "An Afternoon Nap",
-          "season": 1,
-          "episode": 3,
-          "released": "2023-03-09T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt25836892/1/3/w780.jpg"
-        },
-        {
-          "id": "tt25836892:1:4",
-          "title": "Helmet Head",
-          "season": 1,
-          "episode": 4,
-          "released": "2023-03-09T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt25836892/1/4/w780.jpg"
-        }
-      ],
-      "cast": [],
-      "director": [
-        "Prabhala Tilak"
-      ],
-      "releaseInfo": "2023–2023",
-      "background": "https://live.metahub.space/background/medium/tt25836892/img",
-      "logo": "https://live.metahub.space/logo/medium/tt25836892/img",
-      "imdbRating": "5.4",
-      "runtime": ""
-    },
     "tt26699205": {
       "schemaVersion": 1,
       "id": "tt26699205",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt26699205.json",
       "state": "ok",
       "videos": [
@@ -6667,11 +6677,62 @@
       "imdbRating": "6.3",
       "runtime": ""
     },
+    "tt25836892": {
+      "schemaVersion": 1,
+      "id": "tt25836892",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt25836892.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt25836892:1:1",
+          "title": "Benefit Show",
+          "season": 1,
+          "episode": 1,
+          "released": "2023-03-09T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt25836892/1/1/w780.jpg"
+        },
+        {
+          "id": "tt25836892:1:2",
+          "title": "Food Festival",
+          "season": 1,
+          "episode": 2,
+          "released": "2023-03-09T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt25836892/1/2/w780.jpg"
+        },
+        {
+          "id": "tt25836892:1:3",
+          "title": "An Afternoon Nap",
+          "season": 1,
+          "episode": 3,
+          "released": "2023-03-09T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt25836892/1/3/w780.jpg"
+        },
+        {
+          "id": "tt25836892:1:4",
+          "title": "Helmet Head",
+          "season": 1,
+          "episode": 4,
+          "released": "2023-03-09T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt25836892/1/4/w780.jpg"
+        }
+      ],
+      "cast": [],
+      "director": [
+        "Prabhala Tilak"
+      ],
+      "releaseInfo": "2023–2023",
+      "background": "https://live.metahub.space/background/medium/tt25836892/img",
+      "logo": "https://live.metahub.space/logo/medium/tt25836892/img",
+      "imdbRating": "5.4",
+      "runtime": ""
+    },
     "tt25728686": {
       "schemaVersion": 1,
       "id": "tt25728686",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt25728686.json",
       "state": "ok",
       "videos": [
@@ -6758,7 +6819,7 @@
       "schemaVersion": 1,
       "id": "tt25394956",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt25394956.json",
       "state": "ok",
       "videos": [
@@ -6823,7 +6884,7 @@
       "schemaVersion": 1,
       "id": "tt15211130",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15211130.json",
       "state": "ok",
       "videos": [
@@ -6882,7 +6943,7 @@
       "schemaVersion": 1,
       "id": "tt23321516",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt23321516.json",
       "state": "ok",
       "videos": [
@@ -6969,7 +7030,7 @@
       "schemaVersion": 1,
       "id": "tt21935310",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21935310.json",
       "state": "ok",
       "videos": [
@@ -7072,7 +7133,7 @@
       "schemaVersion": 1,
       "id": "tt21617580",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21617580.json",
       "state": "ok",
       "videos": [
@@ -7159,7 +7220,7 @@
       "schemaVersion": 1,
       "id": "tt21265148",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21265148.json",
       "state": "ok",
       "videos": [
@@ -7230,7 +7291,7 @@
       "schemaVersion": 1,
       "id": "tt21267508",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21267508.json",
       "state": "ok",
       "videos": [
@@ -7317,7 +7378,7 @@
       "schemaVersion": 1,
       "id": "tt18341722",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt18341722.json",
       "state": "ok",
       "videos": [
@@ -7387,7 +7448,7 @@
       "schemaVersion": 1,
       "id": "tt21048590",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21048590.json",
       "state": "ok",
       "videos": [
@@ -7466,7 +7527,7 @@
       "schemaVersion": 1,
       "id": "tt20784064",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt20784064.json",
       "state": "ok",
       "videos": [
@@ -7541,90 +7602,11 @@
       "imdbRating": "7.1",
       "runtime": ""
     },
-    "tt19336492": {
-      "schemaVersion": 1,
-      "id": "tt19336492",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt19336492.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt19336492:1:1",
-          "title": "Back Stab",
-          "season": 1,
-          "episode": 1,
-          "released": "2022-04-14T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19336492/1/1/w780.jpg"
-        },
-        {
-          "id": "tt19336492:1:2",
-          "title": "On the Run",
-          "season": 1,
-          "episode": 2,
-          "released": "2022-04-14T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19336492/1/2/w780.jpg"
-        },
-        {
-          "id": "tt19336492:1:3",
-          "title": "The Plot",
-          "season": 1,
-          "episode": 3,
-          "released": "2022-04-14T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19336492/1/3/w780.jpg"
-        },
-        {
-          "id": "tt19336492:1:4",
-          "title": "Warning",
-          "season": 1,
-          "episode": 4,
-          "released": "2022-04-14T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19336492/1/4/w780.jpg"
-        },
-        {
-          "id": "tt19336492:1:5",
-          "title": "Game",
-          "season": 1,
-          "episode": 5,
-          "released": "2022-04-14T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19336492/1/5/w780.jpg"
-        },
-        {
-          "id": "tt19336492:1:6",
-          "title": "Attack",
-          "season": 1,
-          "episode": 6,
-          "released": "2022-04-14T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19336492/1/6/w780.jpg"
-        },
-        {
-          "id": "tt19336492:1:7",
-          "title": "Vow",
-          "season": 1,
-          "episode": 7,
-          "released": "2022-04-14T00:00:06.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt19336492/1/7/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Naina Ganguly",
-        "Isha Koppikar",
-        "Sayaji Shinde"
-      ],
-      "director": [
-        "Agasthya Manju"
-      ],
-      "releaseInfo": "2022–",
-      "background": "https://live.metahub.space/background/medium/tt19336492/img",
-      "logo": "https://live.metahub.space/logo/medium/tt19336492/img",
-      "imdbRating": "6.5",
-      "runtime": "29 min"
-    },
     "tt19372336": {
       "schemaVersion": 1,
       "id": "tt19372336",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt19372336.json",
       "state": "ok",
       "videos": [
@@ -7699,13 +7681,92 @@
       "imdbRating": "6.5",
       "runtime": "254 min"
     },
+    "tt19336492": {
+      "schemaVersion": 1,
+      "id": "tt19336492",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt19336492.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt19336492:1:1",
+          "title": "Back Stab",
+          "season": 1,
+          "episode": 1,
+          "released": "2022-04-14T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19336492/1/1/w780.jpg"
+        },
+        {
+          "id": "tt19336492:1:2",
+          "title": "On the Run",
+          "season": 1,
+          "episode": 2,
+          "released": "2022-04-14T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19336492/1/2/w780.jpg"
+        },
+        {
+          "id": "tt19336492:1:3",
+          "title": "The Plot",
+          "season": 1,
+          "episode": 3,
+          "released": "2022-04-14T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19336492/1/3/w780.jpg"
+        },
+        {
+          "id": "tt19336492:1:4",
+          "title": "Warning",
+          "season": 1,
+          "episode": 4,
+          "released": "2022-04-14T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19336492/1/4/w780.jpg"
+        },
+        {
+          "id": "tt19336492:1:5",
+          "title": "Game",
+          "season": 1,
+          "episode": 5,
+          "released": "2022-04-14T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19336492/1/5/w780.jpg"
+        },
+        {
+          "id": "tt19336492:1:6",
+          "title": "Attack",
+          "season": 1,
+          "episode": 6,
+          "released": "2022-04-14T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19336492/1/6/w780.jpg"
+        },
+        {
+          "id": "tt19336492:1:7",
+          "title": "Vow",
+          "season": 1,
+          "episode": 7,
+          "released": "2022-04-14T00:00:06.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19336492/1/7/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Naina Ganguly",
+        "Isha Koppikar",
+        "Sayaji Shinde"
+      ],
+      "director": [
+        "Agasthya Manju"
+      ],
+      "releaseInfo": "2022–",
+      "background": "https://live.metahub.space/background/medium/tt19336492/img",
+      "logo": "https://live.metahub.space/logo/medium/tt19336492/img",
+      "imdbRating": "6.5",
+      "runtime": "29 min"
+    },
     "tt18336500": {
       "schemaVersion": 1,
       "id": "tt18336500",
       "type": "series",
       "checkedAt": "2026-12-24T23:11:06.793Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt18336500.json",
-      "state": "ok",
+      "state": "cached",
       "videos": [
         {
           "id": "tt18336500:1:1",
@@ -7732,13 +7793,165 @@
       "director": [],
       "releaseInfo": "2022–",
       "imdbRating": "7.2",
+      "runtime": "",
+      "lastAttemptAt": "2026-12-25T06:38:45.203Z",
+      "error": "Episode metadata identity mismatch"
+    },
+    "tt19868374": {
+      "schemaVersion": 1,
+      "id": "tt19868374",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt19868374.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt19868374:1:1",
+          "title": "The Puzzle",
+          "season": 1,
+          "episode": 1,
+          "released": "2023-11-30T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19868374/1/1/w780.jpg"
+        },
+        {
+          "id": "tt19868374:1:2",
+          "title": "Editorial Cartoon",
+          "season": 1,
+          "episode": 2,
+          "released": "2023-11-30T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19868374/1/2/w780.jpg"
+        },
+        {
+          "id": "tt19868374:1:3",
+          "title": "Horoscope",
+          "season": 1,
+          "episode": 3,
+          "released": "2023-11-30T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19868374/1/3/w780.jpg"
+        },
+        {
+          "id": "tt19868374:1:4",
+          "title": "Crime Report",
+          "season": 1,
+          "episode": 4,
+          "released": "2023-11-30T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19868374/1/4/w780.jpg"
+        },
+        {
+          "id": "tt19868374:1:5",
+          "title": "Page 3",
+          "season": 1,
+          "episode": 5,
+          "released": "2023-11-30T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19868374/1/5/w780.jpg"
+        },
+        {
+          "id": "tt19868374:1:6",
+          "title": "This Day, That Year",
+          "season": 1,
+          "episode": 6,
+          "released": "2023-11-30T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19868374/1/6/w780.jpg"
+        },
+        {
+          "id": "tt19868374:1:7",
+          "title": "Continued on Page 6",
+          "season": 1,
+          "episode": 7,
+          "released": "2023-11-30T00:00:06.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19868374/1/7/w780.jpg"
+        },
+        {
+          "id": "tt19868374:1:8",
+          "title": "Headlines",
+          "season": 1,
+          "episode": 8,
+          "released": "2023-11-30T00:00:07.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt19868374/1/8/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Naga Chaitanya Akkineni",
+        "Parvathy Thiruvothu",
+        "Priya Bhavani Shankar"
+      ],
+      "director": [
+        "Vikram Kumar"
+      ],
+      "releaseInfo": "2023–",
+      "background": "https://live.metahub.space/background/medium/tt19868374/img",
+      "logo": "https://live.metahub.space/logo/medium/tt19868374/img",
+      "imdbRating": "7.7",
       "runtime": ""
+    },
+    "tt15819134": {
+      "schemaVersion": 1,
+      "id": "tt15819134",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15819134.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt15819134:1:1",
+          "title": "EP1",
+          "season": 1,
+          "episode": 1,
+          "released": "2021-11-19T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15819134/1/1/w780.jpg"
+        },
+        {
+          "id": "tt15819134:1:2",
+          "title": "The First EMI",
+          "season": 1,
+          "episode": 2,
+          "released": "2021-11-19T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15819134/1/2/w780.jpg"
+        },
+        {
+          "id": "tt15819134:1:3",
+          "title": "Of the money, by the money, for the money",
+          "season": 1,
+          "episode": 3,
+          "released": "2021-11-19T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15819134/1/3/w780.jpg"
+        },
+        {
+          "id": "tt15819134:1:4",
+          "title": "Ousting Days",
+          "season": 1,
+          "episode": 4,
+          "released": "2021-11-19T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15819134/1/4/w780.jpg"
+        },
+        {
+          "id": "tt15819134:1:5",
+          "title": "Truth or Dare",
+          "season": 1,
+          "episode": 5,
+          "released": "2021-11-19T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15819134/1/5/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Sangeeth Shobhan",
+        "Simran Sharma",
+        "Tulasi"
+      ],
+      "director": [
+        "Mahesh Uppala"
+      ],
+      "releaseInfo": "2021–2021",
+      "background": "https://live.metahub.space/background/medium/tt15819134/img",
+      "logo": "https://live.metahub.space/logo/medium/tt15819134/img",
+      "imdbRating": "8.0",
+      "runtime": "40 min"
     },
     "tt15128106": {
       "schemaVersion": 1,
       "id": "tt15128106",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15128106.json",
       "state": "ok",
       "videos": [
@@ -7847,74 +8060,11 @@
       "imdbRating": "7.1",
       "runtime": "49 min"
     },
-    "tt15819134": {
-      "schemaVersion": 1,
-      "id": "tt15819134",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15819134.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt15819134:1:1",
-          "title": "EP1",
-          "season": 1,
-          "episode": 1,
-          "released": "2021-11-19T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15819134/1/1/w780.jpg"
-        },
-        {
-          "id": "tt15819134:1:2",
-          "title": "The First EMI",
-          "season": 1,
-          "episode": 2,
-          "released": "2021-11-19T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15819134/1/2/w780.jpg"
-        },
-        {
-          "id": "tt15819134:1:3",
-          "title": "Of the money, by the money, for the money",
-          "season": 1,
-          "episode": 3,
-          "released": "2021-11-19T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15819134/1/3/w780.jpg"
-        },
-        {
-          "id": "tt15819134:1:4",
-          "title": "Ousting Days",
-          "season": 1,
-          "episode": 4,
-          "released": "2021-11-19T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15819134/1/4/w780.jpg"
-        },
-        {
-          "id": "tt15819134:1:5",
-          "title": "Truth or Dare",
-          "season": 1,
-          "episode": 5,
-          "released": "2021-11-19T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15819134/1/5/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Sangeeth Shobhan",
-        "Simran Sharma",
-        "Tulasi"
-      ],
-      "director": [
-        "Mahesh Uppala"
-      ],
-      "releaseInfo": "2021–2021",
-      "background": "https://live.metahub.space/background/medium/tt15819134/img",
-      "logo": "https://live.metahub.space/logo/medium/tt15819134/img",
-      "imdbRating": "8.0",
-      "runtime": "40 min"
-    },
     "tt15529076": {
       "schemaVersion": 1,
       "id": "tt15529076",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15529076.json",
       "state": "ok",
       "videos": [
@@ -8049,7 +8199,7 @@
       "schemaVersion": 1,
       "id": "tt29275002",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29275002.json",
       "state": "ok",
       "videos": [
@@ -11990,7 +12140,7 @@
       "schemaVersion": 1,
       "id": "tt15381296",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15381296.json",
       "state": "ok",
       "videos": [
@@ -12055,11 +12205,150 @@
       "imdbRating": "8.0",
       "runtime": ""
     },
+    "tt15151786": {
+      "schemaVersion": 1,
+      "id": "tt15151786",
+      "type": "series",
+      "checkedAt": "2026-12-20T21:52:44.275Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15151786.json",
+      "state": "cached",
+      "videos": [
+        {
+          "id": "tt15151786:1:1",
+          "title": "Episode 1",
+          "season": 1,
+          "episode": 1,
+          "released": "2021-08-20T00:00:00.000Z"
+        },
+        {
+          "id": "tt15151786:1:2",
+          "title": "Eenade edho ayyindhi",
+          "season": 1,
+          "episode": 2,
+          "released": "2021-08-20T00:00:00.000Z"
+        },
+        {
+          "id": "tt15151786:1:3",
+          "title": "Prema entha madhuram",
+          "season": 1,
+          "episode": 3,
+          "released": "2021-08-20T00:00:00.000Z"
+        },
+        {
+          "id": "tt15151786:1:4",
+          "title": "Priyuralu Antha Katinam",
+          "season": 1,
+          "episode": 4,
+          "released": "2021-08-20T00:00:00.000Z"
+        },
+        {
+          "id": "tt15151786:1:5",
+          "title": "Nuvvakada Nenikkada",
+          "season": 1,
+          "episode": 5,
+          "released": "2021-08-20T00:00:00.000Z"
+        }
+      ],
+      "cast": [],
+      "director": [],
+      "releaseInfo": "2021–",
+      "imdbRating": "7.8",
+      "runtime": "",
+      "lastAttemptAt": "2026-12-25T06:38:45.203Z",
+      "error": "Episode metadata identity mismatch"
+    },
+    "tt14932842": {
+      "schemaVersion": 1,
+      "id": "tt14932842",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt14932842.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt14932842:1:1",
+          "title": "Him & Her",
+          "season": 1,
+          "episode": 1,
+          "released": "2021-07-16T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt14932842/1/1/w780.jpg"
+        },
+        {
+          "id": "tt14932842:1:2",
+          "title": "Her & Him",
+          "season": 1,
+          "episode": 2,
+          "released": "2021-07-16T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt14932842/1/2/w780.jpg"
+        },
+        {
+          "id": "tt14932842:1:3",
+          "title": "Parvathy's Blind Date",
+          "season": 1,
+          "episode": 3,
+          "released": "2021-07-16T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt14932842/1/3/w780.jpg"
+        },
+        {
+          "id": "tt14932842:1:4",
+          "title": "Die To Restart",
+          "season": 1,
+          "episode": 4,
+          "released": "2021-07-16T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt14932842/1/4/w780.jpg"
+        },
+        {
+          "id": "tt14932842:1:5",
+          "title": "The Face-Off",
+          "season": 1,
+          "episode": 5,
+          "released": "2021-07-16T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt14932842/1/5/w780.jpg"
+        },
+        {
+          "id": "tt14932842:1:6",
+          "title": "Second Chance",
+          "season": 1,
+          "episode": 6,
+          "released": "2021-07-16T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt14932842/1/6/w780.jpg"
+        },
+        {
+          "id": "tt14932842:1:7",
+          "title": "Save Parvathy ?",
+          "season": 1,
+          "episode": 7,
+          "released": "2021-07-16T00:00:06.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt14932842/1/7/w780.jpg"
+        },
+        {
+          "id": "tt14932842:1:8",
+          "title": "Is This The End",
+          "season": 1,
+          "episode": 8,
+          "released": "2021-07-16T00:00:07.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt14932842/1/8/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Amala Paul",
+        "Rahul Vijay",
+        "Pawan Kumar"
+      ],
+      "director": [
+        "Pawan Kumar"
+      ],
+      "releaseInfo": "2021–",
+      "background": "https://live.metahub.space/background/medium/tt14932842/img",
+      "logo": "https://live.metahub.space/logo/medium/tt14932842/img",
+      "imdbRating": "8.1",
+      "runtime": "35 min"
+    },
     "tt18358308": {
       "schemaVersion": 1,
       "id": "tt18358308",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt18358308.json",
       "state": "ok",
       "videos": [
@@ -12648,98 +12937,11 @@
       "imdbRating": "",
       "runtime": ""
     },
-    "tt14932842": {
-      "schemaVersion": 1,
-      "id": "tt14932842",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt14932842.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt14932842:1:1",
-          "title": "Him & Her",
-          "season": 1,
-          "episode": 1,
-          "released": "2021-07-16T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt14932842/1/1/w780.jpg"
-        },
-        {
-          "id": "tt14932842:1:2",
-          "title": "Her & Him",
-          "season": 1,
-          "episode": 2,
-          "released": "2021-07-16T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt14932842/1/2/w780.jpg"
-        },
-        {
-          "id": "tt14932842:1:3",
-          "title": "Parvathy's Blind Date",
-          "season": 1,
-          "episode": 3,
-          "released": "2021-07-16T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt14932842/1/3/w780.jpg"
-        },
-        {
-          "id": "tt14932842:1:4",
-          "title": "Die To Restart",
-          "season": 1,
-          "episode": 4,
-          "released": "2021-07-16T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt14932842/1/4/w780.jpg"
-        },
-        {
-          "id": "tt14932842:1:5",
-          "title": "The Face-Off",
-          "season": 1,
-          "episode": 5,
-          "released": "2021-07-16T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt14932842/1/5/w780.jpg"
-        },
-        {
-          "id": "tt14932842:1:6",
-          "title": "Second Chance",
-          "season": 1,
-          "episode": 6,
-          "released": "2021-07-16T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt14932842/1/6/w780.jpg"
-        },
-        {
-          "id": "tt14932842:1:7",
-          "title": "Save Parvathy ?",
-          "season": 1,
-          "episode": 7,
-          "released": "2021-07-16T00:00:06.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt14932842/1/7/w780.jpg"
-        },
-        {
-          "id": "tt14932842:1:8",
-          "title": "Is This The End",
-          "season": 1,
-          "episode": 8,
-          "released": "2021-07-16T00:00:07.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt14932842/1/8/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Amala Paul",
-        "Rahul Vijay",
-        "Pawan Kumar"
-      ],
-      "director": [
-        "Pawan Kumar"
-      ],
-      "releaseInfo": "2021–",
-      "background": "https://live.metahub.space/background/medium/tt14932842/img",
-      "logo": "https://live.metahub.space/logo/medium/tt14932842/img",
-      "imdbRating": "8.1",
-      "runtime": "35 min"
-    },
     "tt14690100": {
       "schemaVersion": 1,
       "id": "tt14690100",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt14690100.json",
       "state": "ok",
       "videos": [
@@ -12816,7 +13018,7 @@
       "schemaVersion": 1,
       "id": "tt13429172",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt13429172.json",
       "state": "ok",
       "videos": [
@@ -12903,7 +13105,7 @@
       "schemaVersion": 1,
       "id": "tt13878800",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt13878800.json",
       "state": "ok",
       "videos": [
@@ -12948,11 +13150,92 @@
       "imdbRating": "5.2",
       "runtime": "38 min"
     },
+    "tt13358084": {
+      "schemaVersion": 1,
+      "id": "tt13358084",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt13358084.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt13358084:1:1",
+          "title": "Niharika and Navadeep",
+          "season": 1,
+          "episode": 1,
+          "released": "2020-11-06T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt13358084/1/1/w780.jpg"
+        },
+        {
+          "id": "tt13358084:1:2",
+          "title": "Suhas and Sandeep Raj",
+          "season": 1,
+          "episode": 2,
+          "released": "2020-11-13T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt13358084/1/2/w780.jpg"
+        },
+        {
+          "id": "tt13358084:1:3",
+          "title": "Kartikeya and Payal Rajput",
+          "season": 1,
+          "episode": 3,
+          "released": "2020-11-20T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt13358084/1/3/w780.jpg"
+        },
+        {
+          "id": "tt13358084:1:4",
+          "title": "Satya and Sudarshan",
+          "season": 1,
+          "episode": 4,
+          "released": "2020-11-27T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt13358084/1/4/w780.jpg"
+        },
+        {
+          "id": "tt13358084:1:5",
+          "title": "Raj Tarun and Chandini Chowdary",
+          "season": 1,
+          "episode": 5,
+          "released": "2020-12-04T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt13358084/1/5/w780.jpg"
+        },
+        {
+          "id": "tt13358084:1:6",
+          "title": "Siddu Jonnalagadda, Ravikanth Perepu and Aditya Mandala",
+          "season": 1,
+          "episode": 6,
+          "released": "2020-12-11T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt13358084/1/6/w780.jpg"
+        },
+        {
+          "id": "tt13358084:1:7",
+          "title": "Sumanth and Nandita",
+          "season": 1,
+          "episode": 7,
+          "released": "2020-12-18T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt13358084/1/7/w780.jpg"
+        },
+        {
+          "id": "tt13358084:1:8",
+          "title": "Anand Deverakonda and Varsha Bollamma",
+          "season": 1,
+          "episode": 8,
+          "released": "2020-12-25T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt13358084/1/8/w780.jpg"
+        }
+      ],
+      "cast": [],
+      "director": [],
+      "releaseInfo": "2020–2020",
+      "background": "https://live.metahub.space/background/medium/tt13358084/img",
+      "logo": "https://live.metahub.space/logo/medium/tt13358084/img",
+      "imdbRating": "7.0",
+      "runtime": ""
+    },
     "tt12929228": {
       "schemaVersion": 1,
       "id": "tt12929228",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12929228.json",
       "state": "ok",
       "videos": [
@@ -13030,95 +13313,14 @@
       "releaseInfo": "2020–2021",
       "background": "https://live.metahub.space/background/medium/tt12929228/img",
       "logo": "https://live.metahub.space/logo/medium/tt12929228/img",
-      "imdbRating": "6.6",
+      "imdbRating": "5.4",
       "runtime": "32 min"
-    },
-    "tt13358084": {
-      "schemaVersion": 1,
-      "id": "tt13358084",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt13358084.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt13358084:1:1",
-          "title": "Niharika and Navadeep",
-          "season": 1,
-          "episode": 1,
-          "released": "2020-11-06T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt13358084/1/1/w780.jpg"
-        },
-        {
-          "id": "tt13358084:1:2",
-          "title": "Suhas and Sandeep Raj",
-          "season": 1,
-          "episode": 2,
-          "released": "2020-11-13T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt13358084/1/2/w780.jpg"
-        },
-        {
-          "id": "tt13358084:1:3",
-          "title": "Kartikeya and Payal Rajput",
-          "season": 1,
-          "episode": 3,
-          "released": "2020-11-20T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt13358084/1/3/w780.jpg"
-        },
-        {
-          "id": "tt13358084:1:4",
-          "title": "Satya and Sudarshan",
-          "season": 1,
-          "episode": 4,
-          "released": "2020-11-27T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt13358084/1/4/w780.jpg"
-        },
-        {
-          "id": "tt13358084:1:5",
-          "title": "Raj Tarun and Chandini Chowdary",
-          "season": 1,
-          "episode": 5,
-          "released": "2020-12-04T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt13358084/1/5/w780.jpg"
-        },
-        {
-          "id": "tt13358084:1:6",
-          "title": "Siddu Jonnalagadda, Ravikanth Perepu and Aditya Mandala",
-          "season": 1,
-          "episode": 6,
-          "released": "2020-12-11T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt13358084/1/6/w780.jpg"
-        },
-        {
-          "id": "tt13358084:1:7",
-          "title": "Sumanth and Nandita",
-          "season": 1,
-          "episode": 7,
-          "released": "2020-12-18T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt13358084/1/7/w780.jpg"
-        },
-        {
-          "id": "tt13358084:1:8",
-          "title": "Anand Deverakonda and Varsha Bollamma",
-          "season": 1,
-          "episode": 8,
-          "released": "2020-12-25T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt13358084/1/8/w780.jpg"
-        }
-      ],
-      "cast": [],
-      "director": [],
-      "releaseInfo": "2020–2020",
-      "background": "https://live.metahub.space/background/medium/tt13358084/img",
-      "logo": "https://live.metahub.space/logo/medium/tt13358084/img",
-      "imdbRating": "7.0",
-      "runtime": ""
     },
     "tt13241324": {
       "schemaVersion": 1,
       "id": "tt13241324",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt13241324.json",
       "state": "ok",
       "videos": [
@@ -13159,7 +13361,7 @@
       "schemaVersion": 1,
       "id": "tt11893070",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt11893070.json",
       "state": "ok",
       "videos": [
@@ -13324,7 +13526,7 @@
       "schemaVersion": 1,
       "id": "tt12234738",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12234738.json",
       "state": "ok",
       "videos": [
@@ -13399,8 +13601,8 @@
         "Bindu Madhavi"
       ],
       "director": [
-        "Krish Jagarlamudi",
-        "Ajay Bhuyan"
+        "Ajay Bhuyan",
+        "Krish Jagarlamudi"
       ],
       "releaseInfo": "2020–2020",
       "background": "https://live.metahub.space/background/medium/tt12234738/img",
@@ -13412,7 +13614,7 @@
       "schemaVersion": 1,
       "id": "tt12351276",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12351276.json",
       "state": "ok",
       "videos": [
@@ -13637,90 +13839,11 @@
       "imdbRating": "8.1",
       "runtime": "30 min"
     },
-    "tt12127974": {
-      "schemaVersion": 1,
-      "id": "tt12127974",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12127974.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt12127974:1:1",
-          "title": "The Loot of a Lifetime",
-          "season": 1,
-          "episode": 1,
-          "released": "2020-03-25T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt12127974/1/1/w780.jpg"
-        },
-        {
-          "id": "tt12127974:1:2",
-          "title": "Hired Guns",
-          "season": 1,
-          "episode": 2,
-          "released": "2020-03-25T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt12127974/1/2/w780.jpg"
-        },
-        {
-          "id": "tt12127974:1:3",
-          "title": "Parched",
-          "season": 1,
-          "episode": 3,
-          "released": "2020-03-25T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt12127974/1/3/w780.jpg"
-        },
-        {
-          "id": "tt12127974:1:4",
-          "title": "Euphoric Mind",
-          "season": 1,
-          "episode": 4,
-          "released": "2020-03-25T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt12127974/1/4/w780.jpg"
-        },
-        {
-          "id": "tt12127974:1:5",
-          "title": "The Demons Calling",
-          "season": 1,
-          "episode": 5,
-          "released": "2020-03-25T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt12127974/1/5/w780.jpg"
-        },
-        {
-          "id": "tt12127974:1:6",
-          "title": "A Mare's Nest",
-          "season": 1,
-          "episode": 6,
-          "released": "2020-03-25T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt12127974/1/6/w780.jpg"
-        },
-        {
-          "id": "tt12127974:1:7",
-          "title": "Tabula Rasa",
-          "season": 1,
-          "episode": 7,
-          "released": "2020-04-01T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt12127974/1/7/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Satyadev Kancharana",
-        "Samyukta Hornad",
-        "Aberaam Varma"
-      ],
-      "director": [
-        "Pradeep Devakumar"
-      ],
-      "releaseInfo": "2020–",
-      "background": "https://live.metahub.space/background/medium/tt12127974/img",
-      "logo": "https://live.metahub.space/logo/medium/tt12127974/img",
-      "imdbRating": "7.1",
-      "runtime": "25 min"
-    },
     "tt12363422": {
       "schemaVersion": 1,
       "id": "tt12363422",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12363422.json",
       "state": "ok",
       "videos": [
@@ -15425,11 +15548,90 @@
       "imdbRating": "",
       "runtime": "22 min"
     },
+    "tt12127974": {
+      "schemaVersion": 1,
+      "id": "tt12127974",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12127974.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt12127974:1:1",
+          "title": "The Loot of a Lifetime",
+          "season": 1,
+          "episode": 1,
+          "released": "2020-03-25T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt12127974/1/1/w780.jpg"
+        },
+        {
+          "id": "tt12127974:1:2",
+          "title": "Hired Guns",
+          "season": 1,
+          "episode": 2,
+          "released": "2020-03-25T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt12127974/1/2/w780.jpg"
+        },
+        {
+          "id": "tt12127974:1:3",
+          "title": "Parched",
+          "season": 1,
+          "episode": 3,
+          "released": "2020-03-25T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt12127974/1/3/w780.jpg"
+        },
+        {
+          "id": "tt12127974:1:4",
+          "title": "Euphoric Mind",
+          "season": 1,
+          "episode": 4,
+          "released": "2020-03-25T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt12127974/1/4/w780.jpg"
+        },
+        {
+          "id": "tt12127974:1:5",
+          "title": "The Demons Calling",
+          "season": 1,
+          "episode": 5,
+          "released": "2020-03-25T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt12127974/1/5/w780.jpg"
+        },
+        {
+          "id": "tt12127974:1:6",
+          "title": "A Mare's Nest",
+          "season": 1,
+          "episode": 6,
+          "released": "2020-03-25T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt12127974/1/6/w780.jpg"
+        },
+        {
+          "id": "tt12127974:1:7",
+          "title": "Tabula Rasa",
+          "season": 1,
+          "episode": 7,
+          "released": "2020-04-01T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt12127974/1/7/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Satyadev Kancharana",
+        "Samyukta Hornad",
+        "Aberaam Varma"
+      ],
+      "director": [
+        "Pradeep Devakumar"
+      ],
+      "releaseInfo": "2020–",
+      "background": "https://live.metahub.space/background/medium/tt12127974/img",
+      "logo": "https://live.metahub.space/logo/medium/tt12127974/img",
+      "imdbRating": "7.1",
+      "runtime": "25 min"
+    },
     "tt12612308": {
       "schemaVersion": 1,
       "id": "tt12612308",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12612308.json",
       "state": "ok",
       "videos": [
@@ -16040,7 +16242,7 @@
       "schemaVersion": 1,
       "id": "tt11728852",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt11728852.json",
       "state": "ok",
       "videos": [
@@ -16141,7 +16343,7 @@
       "schemaVersion": 1,
       "id": "tt12369190",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12369190.json",
       "state": "ok",
       "videos": [
@@ -18434,7 +18636,7 @@
       "schemaVersion": 1,
       "id": "tt12452482",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12452482.json",
       "state": "ok",
       "videos": [
@@ -18475,7 +18677,7 @@
       "schemaVersion": 1,
       "id": "tt10173178",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt10173178.json",
       "state": "ok",
       "videos": [
@@ -18558,11 +18760,129 @@
       "imdbRating": "6.5",
       "runtime": ""
     },
+    "tt8461164": {
+      "schemaVersion": 1,
+      "id": "tt8461164",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt8461164.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt8461164:1:1",
+          "title": "Episode 1",
+          "season": 1,
+          "episode": 1,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/1/w780.jpg"
+        },
+        {
+          "id": "tt8461164:1:2",
+          "title": "Episode 2",
+          "season": 1,
+          "episode": 2,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/2/w780.jpg"
+        },
+        {
+          "id": "tt8461164:1:3",
+          "title": "Episode 3",
+          "season": 1,
+          "episode": 3,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/3/w780.jpg"
+        },
+        {
+          "id": "tt8461164:1:4",
+          "title": "Episode 4",
+          "season": 1,
+          "episode": 4,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/4/w780.jpg"
+        },
+        {
+          "id": "tt8461164:1:5",
+          "title": "Episode 5",
+          "season": 1,
+          "episode": 5,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/5/w780.jpg"
+        },
+        {
+          "id": "tt8461164:1:6",
+          "title": "Episode 6",
+          "season": 1,
+          "episode": 6,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/6/w780.jpg"
+        },
+        {
+          "id": "tt8461164:1:7",
+          "title": "Episode 7",
+          "season": 1,
+          "episode": 7,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/7/w780.jpg"
+        },
+        {
+          "id": "tt8461164:1:8",
+          "title": "Episode 8",
+          "season": 1,
+          "episode": 8,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/8/w780.jpg"
+        },
+        {
+          "id": "tt8461164:1:9",
+          "title": "Episode 9",
+          "season": 1,
+          "episode": 9,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/9/w780.jpg"
+        },
+        {
+          "id": "tt8461164:1:10",
+          "title": "Episode 10",
+          "season": 1,
+          "episode": 10,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/10/w780.jpg"
+        },
+        {
+          "id": "tt8461164:1:11",
+          "title": "Episode 11",
+          "season": 1,
+          "episode": 11,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/11/w780.jpg"
+        },
+        {
+          "id": "tt8461164:1:12",
+          "title": "Episode 12",
+          "season": 1,
+          "episode": 12,
+          "released": "2018-06-01T12:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt8461164/1/12/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Shweta Basu Prasad",
+        "Sidhu Jonnalagadda",
+        "Jagapathi Babu"
+      ],
+      "director": [],
+      "releaseInfo": "2018–",
+      "released": "2018-05-31T00:00:00.000Z",
+      "background": "https://images.metahub.space/background/medium/tt8461164/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8461164/img",
+      "imdbRating": "6.5",
+      "runtime": "20 min"
+    },
     "tt9861940": {
       "schemaVersion": 1,
       "id": "tt9861940",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt9861940.json",
       "state": "ok",
       "videos": [
@@ -18659,11 +18979,113 @@
       "imdbRating": "5.0",
       "runtime": ""
     },
+    "tt9025352": {
+      "schemaVersion": 1,
+      "id": "tt9025352",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt9025352.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt9025352:1:1",
+          "title": "One",
+          "season": 1,
+          "episode": 1,
+          "released": "2018-04-28T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9025352/1/1/w780.jpg"
+        },
+        {
+          "id": "tt9025352:1:2",
+          "title": "Episode 2",
+          "season": 1,
+          "episode": 2,
+          "released": "2018-05-05T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9025352/1/2/w780.jpg"
+        },
+        {
+          "id": "tt9025352:1:3",
+          "title": "Episode 3",
+          "season": 1,
+          "episode": 3,
+          "released": "2018-05-07T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9025352/1/3/w780.jpg"
+        },
+        {
+          "id": "tt9025352:1:4",
+          "title": "Episode 4",
+          "season": 1,
+          "episode": 4,
+          "released": "2018-05-14T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9025352/1/4/w780.jpg"
+        },
+        {
+          "id": "tt9025352:1:5",
+          "title": "Episode 5",
+          "season": 1,
+          "episode": 5,
+          "released": "2018-05-20T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9025352/1/5/w780.jpg"
+        },
+        {
+          "id": "tt9025352:1:6",
+          "title": "Episode 6",
+          "season": 1,
+          "episode": 6,
+          "released": "2018-05-22T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9025352/1/6/w780.jpg"
+        },
+        {
+          "id": "tt9025352:1:7",
+          "title": "Episode 7",
+          "season": 1,
+          "episode": 7,
+          "released": "2018-05-30T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9025352/1/7/w780.jpg"
+        },
+        {
+          "id": "tt9025352:1:8",
+          "title": "Episode 8",
+          "season": 1,
+          "episode": 8,
+          "released": "2018-06-10T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9025352/1/8/w780.jpg"
+        },
+        {
+          "id": "tt9025352:1:9",
+          "title": "Episode 9",
+          "season": 1,
+          "episode": 9,
+          "released": "2018-06-10T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9025352/1/9/w780.jpg"
+        },
+        {
+          "id": "tt9025352:1:10",
+          "title": "Season Finale",
+          "season": 1,
+          "episode": 10,
+          "released": "2018-06-24T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9025352/1/10/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Jagadeesh Prathap Bandari",
+        "Laxman Meesala",
+        "Anvesh Michael"
+      ],
+      "director": [],
+      "releaseInfo": "2018–",
+      "released": "2018-04-28T00:00:00.000Z",
+      "background": "https://images.metahub.space/background/medium/tt9025352/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9025352/img",
+      "imdbRating": "8.5",
+      "runtime": ""
+    },
     "tt9486344": {
       "schemaVersion": 1,
       "id": "tt9486344",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt9486344.json",
       "state": "ok",
       "videos": [
@@ -18732,7 +19154,7 @@
       "schemaVersion": 1,
       "id": "tt13545860",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt13545860.json",
       "state": "ok",
       "videos": [
@@ -22677,635 +23099,11 @@
       "imdbRating": "",
       "runtime": "22 min"
     },
-    "tt8461164": {
-      "schemaVersion": 1,
-      "id": "tt8461164",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt8461164.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt8461164:1:1",
-          "title": "Episode 1",
-          "season": 1,
-          "episode": 1,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/1/w780.jpg"
-        },
-        {
-          "id": "tt8461164:1:2",
-          "title": "Episode 2",
-          "season": 1,
-          "episode": 2,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/2/w780.jpg"
-        },
-        {
-          "id": "tt8461164:1:3",
-          "title": "Episode 3",
-          "season": 1,
-          "episode": 3,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/3/w780.jpg"
-        },
-        {
-          "id": "tt8461164:1:4",
-          "title": "Episode 4",
-          "season": 1,
-          "episode": 4,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/4/w780.jpg"
-        },
-        {
-          "id": "tt8461164:1:5",
-          "title": "Episode 5",
-          "season": 1,
-          "episode": 5,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/5/w780.jpg"
-        },
-        {
-          "id": "tt8461164:1:6",
-          "title": "Episode 6",
-          "season": 1,
-          "episode": 6,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/6/w780.jpg"
-        },
-        {
-          "id": "tt8461164:1:7",
-          "title": "Episode 7",
-          "season": 1,
-          "episode": 7,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/7/w780.jpg"
-        },
-        {
-          "id": "tt8461164:1:8",
-          "title": "Episode 8",
-          "season": 1,
-          "episode": 8,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/8/w780.jpg"
-        },
-        {
-          "id": "tt8461164:1:9",
-          "title": "Episode 9",
-          "season": 1,
-          "episode": 9,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/9/w780.jpg"
-        },
-        {
-          "id": "tt8461164:1:10",
-          "title": "Episode 10",
-          "season": 1,
-          "episode": 10,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/10/w780.jpg"
-        },
-        {
-          "id": "tt8461164:1:11",
-          "title": "Episode 11",
-          "season": 1,
-          "episode": 11,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/11/w780.jpg"
-        },
-        {
-          "id": "tt8461164:1:12",
-          "title": "Episode 12",
-          "season": 1,
-          "episode": 12,
-          "released": "2018-06-01T12:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt8461164/1/12/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Shweta Basu Prasad",
-        "Sidhu Jonnalagadda",
-        "Jagapathi Babu"
-      ],
-      "director": [],
-      "releaseInfo": "2018–",
-      "released": "2018-05-31T00:00:00.000Z",
-      "background": "https://images.metahub.space/background/medium/tt8461164/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8461164/img",
-      "imdbRating": "6.5",
-      "runtime": "20 min"
-    },
-    "tt9025352": {
-      "schemaVersion": 1,
-      "id": "tt9025352",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt9025352.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt9025352:1:1",
-          "title": "One",
-          "season": 1,
-          "episode": 1,
-          "released": "2018-04-28T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9025352/1/1/w780.jpg"
-        },
-        {
-          "id": "tt9025352:1:2",
-          "title": "Episode 2",
-          "season": 1,
-          "episode": 2,
-          "released": "2018-05-05T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9025352/1/2/w780.jpg"
-        },
-        {
-          "id": "tt9025352:1:3",
-          "title": "Episode 3",
-          "season": 1,
-          "episode": 3,
-          "released": "2018-05-07T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9025352/1/3/w780.jpg"
-        },
-        {
-          "id": "tt9025352:1:4",
-          "title": "Episode 4",
-          "season": 1,
-          "episode": 4,
-          "released": "2018-05-14T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9025352/1/4/w780.jpg"
-        },
-        {
-          "id": "tt9025352:1:5",
-          "title": "Episode 5",
-          "season": 1,
-          "episode": 5,
-          "released": "2018-05-20T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9025352/1/5/w780.jpg"
-        },
-        {
-          "id": "tt9025352:1:6",
-          "title": "Episode 6",
-          "season": 1,
-          "episode": 6,
-          "released": "2018-05-22T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9025352/1/6/w780.jpg"
-        },
-        {
-          "id": "tt9025352:1:7",
-          "title": "Episode 7",
-          "season": 1,
-          "episode": 7,
-          "released": "2018-05-30T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9025352/1/7/w780.jpg"
-        },
-        {
-          "id": "tt9025352:1:8",
-          "title": "Episode 8",
-          "season": 1,
-          "episode": 8,
-          "released": "2018-06-10T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9025352/1/8/w780.jpg"
-        },
-        {
-          "id": "tt9025352:1:9",
-          "title": "Episode 9",
-          "season": 1,
-          "episode": 9,
-          "released": "2018-06-10T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9025352/1/9/w780.jpg"
-        },
-        {
-          "id": "tt9025352:1:10",
-          "title": "Season Finale",
-          "season": 1,
-          "episode": 10,
-          "released": "2018-06-24T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9025352/1/10/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Jagadeesh Prathap Bandari",
-        "Laxman Meesala",
-        "Anvesh Michael"
-      ],
-      "director": [],
-      "releaseInfo": "2018–",
-      "released": "2018-04-28T00:00:00.000Z",
-      "background": "https://images.metahub.space/background/medium/tt9025352/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9025352/img",
-      "imdbRating": "8.5",
-      "runtime": ""
-    },
-    "tt9054552": {
-      "schemaVersion": 1,
-      "id": "tt9054552",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt9054552.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt9054552:1:1",
-          "title": "Episode 1",
-          "season": 1,
-          "episode": 1,
-          "released": "2017-07-26T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/1/1/w780.jpg"
-        },
-        {
-          "id": "tt9054552:1:2",
-          "title": "Episode 2",
-          "season": 1,
-          "episode": 2,
-          "released": "2017-08-02T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/1/2/w780.jpg"
-        },
-        {
-          "id": "tt9054552:1:3",
-          "title": "Episode 3",
-          "season": 1,
-          "episode": 3,
-          "released": "2017-08-09T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/1/3/w780.jpg"
-        },
-        {
-          "id": "tt9054552:1:4",
-          "title": "Episode 4",
-          "season": 1,
-          "episode": 4,
-          "released": "2017-08-16T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/1/4/w780.jpg"
-        },
-        {
-          "id": "tt9054552:1:5",
-          "title": "Episode 5",
-          "season": 1,
-          "episode": 5,
-          "released": "2017-08-23T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/1/5/w780.jpg"
-        },
-        {
-          "id": "tt9054552:1:6",
-          "title": "Episode 6",
-          "season": 1,
-          "episode": 6,
-          "released": "2017-08-30T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/1/6/w780.jpg"
-        },
-        {
-          "id": "tt9054552:1:7",
-          "title": "Episode 7",
-          "season": 1,
-          "episode": 7,
-          "released": "2017-09-07T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/1/7/w780.jpg"
-        },
-        {
-          "id": "tt9054552:1:8",
-          "title": "Episode 8",
-          "season": 1,
-          "episode": 8,
-          "released": "2017-09-14T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/1/8/w780.jpg"
-        },
-        {
-          "id": "tt9054552:1:9",
-          "title": "Episode 9",
-          "season": 1,
-          "episode": 9,
-          "released": "2017-09-23T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/1/9/w780.jpg"
-        },
-        {
-          "id": "tt9054552:1:10",
-          "title": "Episode 10",
-          "season": 1,
-          "episode": 10,
-          "released": "2017-10-11T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/1/10/w780.jpg"
-        },
-        {
-          "id": "tt9054552:2:1",
-          "title": "Borewell Boys",
-          "season": 2,
-          "episode": 1,
-          "released": "2020-08-22T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/2/1/w780.jpg"
-        },
-        {
-          "id": "tt9054552:2:2",
-          "title": "A Day in the Life of Prakash Chowdary",
-          "season": 2,
-          "episode": 2,
-          "released": "2020-08-22T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/2/2/w780.jpg"
-        },
-        {
-          "id": "tt9054552:2:3",
-          "title": "Money Money",
-          "season": 2,
-          "episode": 3,
-          "released": "2020-08-22T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/2/3/w780.jpg"
-        },
-        {
-          "id": "tt9054552:2:4",
-          "title": "Mon Amour",
-          "season": 2,
-          "episode": 4,
-          "released": "2020-08-22T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/2/4/w780.jpg"
-        },
-        {
-          "id": "tt9054552:2:5",
-          "title": "Dundagudu",
-          "season": 2,
-          "episode": 5,
-          "released": "2020-08-22T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/2/5/w780.jpg"
-        },
-        {
-          "id": "tt9054552:2:6",
-          "title": "Masterpiece",
-          "season": 2,
-          "episode": 6,
-          "released": "2020-08-22T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/2/6/w780.jpg"
-        },
-        {
-          "id": "tt9054552:2:7",
-          "title": "Back from the Dead",
-          "season": 2,
-          "episode": 7,
-          "released": "2020-08-22T00:00:06.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/2/7/w780.jpg"
-        },
-        {
-          "id": "tt9054552:2:8",
-          "title": "The Office",
-          "season": 2,
-          "episode": 8,
-          "released": "2020-08-22T00:00:07.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/2/8/w780.jpg"
-        },
-        {
-          "id": "tt9054552:2:9",
-          "title": "Maatalu",
-          "season": 2,
-          "episode": 9,
-          "released": "2020-08-22T00:00:08.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/2/9/w780.jpg"
-        },
-        {
-          "id": "tt9054552:2:10",
-          "title": "Pathanam",
-          "season": 2,
-          "episode": 10,
-          "released": "2020-08-22T00:00:09.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt9054552/2/10/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Laxman Meesala",
-        "Harsha Vardhana Nannapaneni"
-      ],
-      "director": [
-        "Camp Sasi",
-        "Rohit Penumatsa"
-      ],
-      "releaseInfo": "2017–",
-      "background": "https://live.metahub.space/background/medium/tt9054552/img",
-      "logo": "https://live.metahub.space/logo/medium/tt9054552/img",
-      "imdbRating": "9.2",
-      "runtime": ""
-    },
-    "tt15001342": {
-      "schemaVersion": 1,
-      "id": "tt15001342",
-      "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15001342.json",
-      "state": "ok",
-      "videos": [
-        {
-          "id": "tt15001342:1:1",
-          "title": "Pilot",
-          "season": 1,
-          "episode": 1,
-          "released": "2017-03-03T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/1/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:2",
-          "title": "The Breakup",
-          "season": 1,
-          "episode": 2,
-          "released": "2017-03-10T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/2/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:3",
-          "title": "Lechipodama",
-          "season": 1,
-          "episode": 3,
-          "released": "2017-03-17T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/3/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:4",
-          "title": "Birthday Surprise",
-          "season": 1,
-          "episode": 4,
-          "released": "2017-03-24T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/4/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:5",
-          "title": "Panimanishi",
-          "season": 1,
-          "episode": 5,
-          "released": "2017-03-31T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/5/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:6",
-          "title": "Truth or Dare",
-          "season": 1,
-          "episode": 6,
-          "released": "2017-04-07T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/6/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:7",
-          "title": "The Guest",
-          "season": 1,
-          "episode": 7,
-          "released": "2017-04-14T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/7/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:8",
-          "title": "Then & Now",
-          "season": 1,
-          "episode": 8,
-          "released": "2017-04-21T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/8/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:9",
-          "title": "Ardhalu Apardhalu",
-          "season": 1,
-          "episode": 9,
-          "released": "2017-04-28T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/9/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:10",
-          "title": "Innocent Geetha",
-          "season": 1,
-          "episode": 10,
-          "released": "2017-05-05T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/10/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:11",
-          "title": "Just 5 Minutes",
-          "season": 1,
-          "episode": 11,
-          "released": "2017-05-27T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/11/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:12",
-          "title": "Dhagudumuthalu",
-          "season": 1,
-          "episode": 12,
-          "released": "2017-06-04T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/12/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:13",
-          "title": "Prank",
-          "season": 1,
-          "episode": 13,
-          "released": "2017-06-11T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/13/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:14",
-          "title": "Thanu Nenu Varsham",
-          "season": 1,
-          "episode": 14,
-          "released": "2017-06-17T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/14/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:15",
-          "title": "Gandaragolam Part 1",
-          "season": 1,
-          "episode": 15,
-          "released": "2017-06-24T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/15/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:16",
-          "title": "Gandaragolam Part 2",
-          "season": 1,
-          "episode": 16,
-          "released": "2017-07-01T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/16/w780.jpg"
-        },
-        {
-          "id": "tt15001342:1:17",
-          "title": "A Walk With Geetha",
-          "season": 1,
-          "episode": 17,
-          "released": "2017-07-16T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/1/17/w780.jpg"
-        },
-        {
-          "id": "tt15001342:3:1",
-          "title": "We Are Back",
-          "season": 3,
-          "episode": 1,
-          "released": "2023-05-01T00:00:00.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/3/1/w780.jpg"
-        },
-        {
-          "id": "tt15001342:3:2",
-          "title": "Pikaboo",
-          "season": 3,
-          "episode": 2,
-          "released": "2023-05-01T00:00:01.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/3/2/w780.jpg"
-        },
-        {
-          "id": "tt15001342:3:3",
-          "title": "Made for Each Other",
-          "season": 3,
-          "episode": 3,
-          "released": "2023-05-01T00:00:02.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/3/3/w780.jpg"
-        },
-        {
-          "id": "tt15001342:3:4",
-          "title": "Baby on Board",
-          "season": 3,
-          "episode": 4,
-          "released": "2023-05-01T00:00:03.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/3/4/w780.jpg"
-        },
-        {
-          "id": "tt15001342:3:5",
-          "title": "Bucket List",
-          "season": 3,
-          "episode": 5,
-          "released": "2023-05-01T00:00:04.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/3/5/w780.jpg"
-        },
-        {
-          "id": "tt15001342:3:6",
-          "title": "Trekking or Wrekking",
-          "season": 3,
-          "episode": 6,
-          "released": "2023-05-01T00:00:05.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/3/6/w780.jpg"
-        },
-        {
-          "id": "tt15001342:3:7",
-          "title": "Who Is Black Sheep?",
-          "season": 3,
-          "episode": 7,
-          "released": "2023-05-01T00:00:06.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/3/7/w780.jpg"
-        },
-        {
-          "id": "tt15001342:3:8",
-          "title": "Romeo and Juliet Never Die",
-          "season": 3,
-          "episode": 8,
-          "released": "2023-05-01T00:00:07.000Z",
-          "thumbnail": "https://episodes.metahub.space/tt15001342/3/8/w780.jpg"
-        }
-      ],
-      "cast": [
-        "Abhignya Vuthaluru",
-        "Supraj Ranga",
-        "Nakshathra"
-      ],
-      "director": [],
-      "releaseInfo": "2017–",
-      "background": "https://live.metahub.space/background/medium/tt15001342/img",
-      "logo": "https://live.metahub.space/logo/medium/tt15001342/img",
-      "imdbRating": "8.8",
-      "runtime": ""
-    },
     "tt5345958": {
       "schemaVersion": 1,
       "id": "tt5345958",
       "type": "series",
-      "checkedAt": "2026-12-24T23:11:06.793Z",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt5345958.json",
       "state": "ok",
       "videos": [
@@ -23791,6 +23589,227 @@
       "logo": "https://images.metahub.space/logo/medium/tt5345958/img",
       "imdbRating": "9.6",
       "runtime": "24 min"
+    },
+    "tt15001342": {
+      "schemaVersion": 1,
+      "id": "tt15001342",
+      "type": "series",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15001342.json",
+      "state": "ok",
+      "videos": [
+        {
+          "id": "tt15001342:1:1",
+          "title": "Pilot",
+          "season": 1,
+          "episode": 1,
+          "released": "2017-03-03T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/1/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:2",
+          "title": "The Breakup",
+          "season": 1,
+          "episode": 2,
+          "released": "2017-03-10T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/2/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:3",
+          "title": "Lechipodama",
+          "season": 1,
+          "episode": 3,
+          "released": "2017-03-17T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/3/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:4",
+          "title": "Birthday Surprise",
+          "season": 1,
+          "episode": 4,
+          "released": "2017-03-24T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/4/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:5",
+          "title": "Panimanishi",
+          "season": 1,
+          "episode": 5,
+          "released": "2017-03-31T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/5/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:6",
+          "title": "Truth or Dare",
+          "season": 1,
+          "episode": 6,
+          "released": "2017-04-07T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/6/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:7",
+          "title": "The Guest",
+          "season": 1,
+          "episode": 7,
+          "released": "2017-04-14T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/7/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:8",
+          "title": "Then & Now",
+          "season": 1,
+          "episode": 8,
+          "released": "2017-04-21T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/8/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:9",
+          "title": "Ardhalu Apardhalu",
+          "season": 1,
+          "episode": 9,
+          "released": "2017-04-28T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/9/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:10",
+          "title": "Innocent Geetha",
+          "season": 1,
+          "episode": 10,
+          "released": "2017-05-05T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/10/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:11",
+          "title": "Just 5 Minutes",
+          "season": 1,
+          "episode": 11,
+          "released": "2017-05-27T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/11/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:12",
+          "title": "Dhagudumuthalu",
+          "season": 1,
+          "episode": 12,
+          "released": "2017-06-04T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/12/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:13",
+          "title": "Prank",
+          "season": 1,
+          "episode": 13,
+          "released": "2017-06-11T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/13/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:14",
+          "title": "Thanu Nenu Varsham",
+          "season": 1,
+          "episode": 14,
+          "released": "2017-06-17T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/14/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:15",
+          "title": "Gandaragolam Part 1",
+          "season": 1,
+          "episode": 15,
+          "released": "2017-06-24T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/15/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:16",
+          "title": "Gandaragolam Part 2",
+          "season": 1,
+          "episode": 16,
+          "released": "2017-07-01T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/16/w780.jpg"
+        },
+        {
+          "id": "tt15001342:1:17",
+          "title": "A Walk With Geetha",
+          "season": 1,
+          "episode": 17,
+          "released": "2017-07-16T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/1/17/w780.jpg"
+        },
+        {
+          "id": "tt15001342:3:1",
+          "title": "We Are Back",
+          "season": 3,
+          "episode": 1,
+          "released": "2023-05-01T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/3/1/w780.jpg"
+        },
+        {
+          "id": "tt15001342:3:2",
+          "title": "Pikaboo",
+          "season": 3,
+          "episode": 2,
+          "released": "2023-05-01T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/3/2/w780.jpg"
+        },
+        {
+          "id": "tt15001342:3:3",
+          "title": "Made for Each Other",
+          "season": 3,
+          "episode": 3,
+          "released": "2023-05-01T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/3/3/w780.jpg"
+        },
+        {
+          "id": "tt15001342:3:4",
+          "title": "Baby on Board",
+          "season": 3,
+          "episode": 4,
+          "released": "2023-05-01T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/3/4/w780.jpg"
+        },
+        {
+          "id": "tt15001342:3:5",
+          "title": "Bucket List",
+          "season": 3,
+          "episode": 5,
+          "released": "2023-05-01T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/3/5/w780.jpg"
+        },
+        {
+          "id": "tt15001342:3:6",
+          "title": "Trekking or Wrekking",
+          "season": 3,
+          "episode": 6,
+          "released": "2023-05-01T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/3/6/w780.jpg"
+        },
+        {
+          "id": "tt15001342:3:7",
+          "title": "Who Is Black Sheep?",
+          "season": 3,
+          "episode": 7,
+          "released": "2023-05-01T00:00:06.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/3/7/w780.jpg"
+        },
+        {
+          "id": "tt15001342:3:8",
+          "title": "Romeo and Juliet Never Die",
+          "season": 3,
+          "episode": 8,
+          "released": "2023-05-01T00:00:07.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt15001342/3/8/w780.jpg"
+        }
+      ],
+      "cast": [
+        "Abhignya Vuthaluru",
+        "Supraj Ranga",
+        "Nakshathra"
+      ],
+      "director": [],
+      "releaseInfo": "2017–",
+      "background": "https://live.metahub.space/background/medium/tt15001342/img",
+      "logo": "https://live.metahub.space/logo/medium/tt15001342/img",
+      "imdbRating": "8.8",
+      "runtime": ""
     },
     "tt12368910": {
       "schemaVersion": 1,
@@ -26809,124 +26828,197 @@
       "releaseInfo": "2018–2020",
       "imdbRating": "8.4",
       "runtime": "30 min",
-      "lastAttemptAt": "2026-12-25T01:46:45.570Z",
+      "lastAttemptAt": "2026-12-25T06:38:45.203Z",
       "error": "Episode metadata identity mismatch"
     },
-    "tt15151786": {
+    "tt9054552": {
       "schemaVersion": 1,
-      "id": "tt15151786",
+      "id": "tt9054552",
       "type": "series",
-      "checkedAt": "2026-12-20T21:52:44.275Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15151786.json",
-      "state": "cached",
+      "checkedAt": "2026-12-25T06:38:45.203Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt9054552.json",
+      "state": "ok",
       "videos": [
         {
-          "id": "tt15151786:1:1",
+          "id": "tt9054552:1:1",
           "title": "Episode 1",
           "season": 1,
           "episode": 1,
-          "released": "2021-08-20T00:00:00.000Z"
+          "released": "2017-07-26T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/1/1/w780.jpg"
         },
         {
-          "id": "tt15151786:1:2",
-          "title": "Eenade edho ayyindhi",
+          "id": "tt9054552:1:2",
+          "title": "Episode 2",
           "season": 1,
           "episode": 2,
-          "released": "2021-08-20T00:00:00.000Z"
+          "released": "2017-08-02T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/1/2/w780.jpg"
         },
         {
-          "id": "tt15151786:1:3",
-          "title": "Prema entha madhuram",
+          "id": "tt9054552:1:3",
+          "title": "Episode 3",
           "season": 1,
           "episode": 3,
-          "released": "2021-08-20T00:00:00.000Z"
+          "released": "2017-08-09T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/1/3/w780.jpg"
         },
         {
-          "id": "tt15151786:1:4",
-          "title": "Priyuralu Antha Katinam",
+          "id": "tt9054552:1:4",
+          "title": "Episode 4",
           "season": 1,
           "episode": 4,
-          "released": "2021-08-20T00:00:00.000Z"
+          "released": "2017-08-16T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/1/4/w780.jpg"
         },
         {
-          "id": "tt15151786:1:5",
-          "title": "Nuvvakada Nenikkada",
+          "id": "tt9054552:1:5",
+          "title": "Episode 5",
           "season": 1,
           "episode": 5,
-          "released": "2021-08-20T00:00:00.000Z"
-        }
-      ],
-      "cast": [],
-      "director": [],
-      "releaseInfo": "2021–",
-      "imdbRating": "7.8",
-      "runtime": "",
-      "lastAttemptAt": "2026-12-25T01:46:45.570Z",
-      "error": "Episode metadata identity mismatch"
-    },
-    "tt29494549": {
-      "schemaVersion": 1,
-      "id": "tt29494549",
-      "type": "series",
-      "checkedAt": "2026-12-23T14:11:46.332Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29494549.json",
-      "state": "cached",
-      "videos": [
-        {
-          "id": "tt29494549:1:0",
-          "title": "Online pellichupulu",
-          "season": 1,
-          "episode": 0,
-          "released": "2023-10-13T00:00:00.000Z"
+          "released": "2017-08-23T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/1/5/w780.jpg"
         },
         {
-          "id": "tt29494549:1:1",
-          "title": "Online Pellichupulu",
+          "id": "tt9054552:1:6",
+          "title": "Episode 6",
           "season": 1,
-          "episode": 1,
-          "released": "2023-10-13T00:00:00.000Z"
+          "episode": 6,
+          "released": "2017-08-30T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/1/6/w780.jpg"
         },
         {
-          "id": "tt29494549:2:0",
-          "title": "Trail and Error",
+          "id": "tt9054552:1:7",
+          "title": "Episode 7",
+          "season": 1,
+          "episode": 7,
+          "released": "2017-09-07T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/1/7/w780.jpg"
+        },
+        {
+          "id": "tt9054552:1:8",
+          "title": "Episode 8",
+          "season": 1,
+          "episode": 8,
+          "released": "2017-09-14T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/1/8/w780.jpg"
+        },
+        {
+          "id": "tt9054552:1:9",
+          "title": "Episode 9",
+          "season": 1,
+          "episode": 9,
+          "released": "2017-09-23T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/1/9/w780.jpg"
+        },
+        {
+          "id": "tt9054552:1:10",
+          "title": "Episode 10",
+          "season": 1,
+          "episode": 10,
+          "released": "2017-10-11T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/1/10/w780.jpg"
+        },
+        {
+          "id": "tt9054552:2:1",
+          "title": "Borewell Boys",
           "season": 2,
-          "episode": 0,
-          "released": "2023-10-13T00:00:00.000Z"
+          "episode": 1,
+          "released": "2020-08-22T00:00:00.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/2/1/w780.jpg"
         },
         {
-          "id": "tt29494549:3:0",
-          "title": "Engineer weds Doctor",
-          "season": 3,
-          "episode": 0,
-          "released": "2023-10-13T00:00:00.000Z"
+          "id": "tt9054552:2:2",
+          "title": "A Day in the Life of Prakash Chowdary",
+          "season": 2,
+          "episode": 2,
+          "released": "2020-08-22T00:00:01.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/2/2/w780.jpg"
         },
         {
-          "id": "tt29494549:4:0",
-          "title": "Long drive",
-          "season": 4,
-          "episode": 0,
-          "released": "2023-10-13T00:00:00.000Z"
+          "id": "tt9054552:2:3",
+          "title": "Money Money",
+          "season": 2,
+          "episode": 3,
+          "released": "2020-08-22T00:00:02.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/2/3/w780.jpg"
         },
         {
-          "id": "tt29494549:5:0",
-          "title": "Maha rani",
-          "season": 5,
-          "episode": 0,
-          "released": "2023-10-13T00:00:00.000Z"
+          "id": "tt9054552:2:4",
+          "title": "Mon Amour",
+          "season": 2,
+          "episode": 4,
+          "released": "2020-08-22T00:00:03.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/2/4/w780.jpg"
+        },
+        {
+          "id": "tt9054552:2:5",
+          "title": "Dundagudu",
+          "season": 2,
+          "episode": 5,
+          "released": "2020-08-22T00:00:04.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/2/5/w780.jpg"
+        },
+        {
+          "id": "tt9054552:2:6",
+          "title": "Masterpiece",
+          "season": 2,
+          "episode": 6,
+          "released": "2020-08-22T00:00:05.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/2/6/w780.jpg"
+        },
+        {
+          "id": "tt9054552:2:7",
+          "title": "Back from the Dead",
+          "season": 2,
+          "episode": 7,
+          "released": "2020-08-22T00:00:06.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/2/7/w780.jpg"
+        },
+        {
+          "id": "tt9054552:2:8",
+          "title": "The Office",
+          "season": 2,
+          "episode": 8,
+          "released": "2020-08-22T00:00:07.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/2/8/w780.jpg"
+        },
+        {
+          "id": "tt9054552:2:9",
+          "title": "Maatalu",
+          "season": 2,
+          "episode": 9,
+          "released": "2020-08-22T00:00:08.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/2/9/w780.jpg"
+        },
+        {
+          "id": "tt9054552:2:10",
+          "title": "Pathanam",
+          "season": 2,
+          "episode": 10,
+          "released": "2020-08-22T00:00:09.000Z",
+          "thumbnail": "https://episodes.metahub.space/tt9054552/2/10/w780.jpg"
         }
       ],
-      "cast": [],
-      "director": [],
-      "releaseInfo": "2023–",
-      "imdbRating": "8.1",
-      "runtime": "",
-      "lastAttemptAt": "2026-12-25T01:46:45.570Z",
-      "error": "Episode metadata identity mismatch"
+      "cast": [
+        "Laxman Meesala",
+        "Harsha Vardhana Nannapaneni"
+      ],
+      "director": [
+        "Rohit Penumatsa",
+        "Camp Sasi"
+      ],
+      "releaseInfo": "2017–",
+      "background": "https://live.metahub.space/background/medium/tt9054552/img",
+      "logo": "https://live.metahub.space/logo/medium/tt9054552/img",
+      "imdbRating": "9.2",
+      "runtime": ""
     }
   },
   "warnings": [
-    "tt12368910: Episode metadata identity mismatch",
+    "tt29494549: Episode metadata identity mismatch",
+    "tt18336500: Episode metadata identity mismatch",
     "tt15151786: Episode metadata identity mismatch",
-    "tt29494549: Episode metadata identity mismatch"
+    "tt12368910: Episode metadata identity mismatch"
   ]
 }
