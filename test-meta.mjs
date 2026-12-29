@@ -8,6 +8,7 @@ import {manifest,MOVIE_ID} from './src/core.mjs';
 import {exportStatic} from './export.mjs';
 import {exportSeries} from './export-series.mjs';
 import {exportMetadata} from './export-meta.mjs';
+import {displaySynopsis,refreshSynopses} from './src/synopsis.mjs';
 
 test('metadata is declared, keeps current verified titles and IMDb movie playback identity',()=>{
   const id='tt28629017',resource=manifest().resources.find(x=>x.name==='meta');
@@ -82,5 +83,61 @@ test('static meta exists for every catalog page and uses the same hosted posters
     assert.equal(last.meta.poster,page.metas[0].poster);
     const episode=JSON.parse(await readFile(new URL('meta/series/'+show.id+'.json',destination)));
     assert.equal(episode.meta.videos[0].id,show.id+':1:1');
+  }finally{await rm(dir,{recursive:true,force:true});}
+});
+
+test('synopsis requires exact IMDb ID/type, keeps valid caches on failure and never uses audit notes',async()=>{
+  const now=Date.parse('2026-12-29T10:00:00Z'),movie={id:'tt1234567',type:'movie',name:'Movie',description:'Internal source evidence',ottReleaseDate:'2026-12-28',platforms:['Example']},series={id:'tt1234568',type:'series',name:'Series'};
+  const result=await refreshSynopses({},[movie],[series],{now,fetcher:async url=>url.includes(movie.id)?Response.json({meta:{id:movie.id,type:'movie',description:'A detective investigates an unexpected disappearance.',streams:[{url:'https://example.org'}]}}):Response.json({meta:{id:series.id,type:'movie',description:'Wrong type description'}})});
+  assert.equal(result.entries['movie/'+movie.id].synopsis,'A detective investigates an unexpected disappearance.');
+  assert.equal(result.entries['movie/'+movie.id].streams,undefined);
+  assert.equal(result.entries['series/'+series.id].synopsis,undefined);
+  assert.equal(displaySynopsis(movie,result.entries['movie/'+movie.id]).source,'cinemeta');
+  assert.equal(displaySynopsis(movie,{...result.entries['movie/'+movie.id],type:'series'}).description,'Telugu OTT release reported for 2026-12-28 on Example.');
+  assert.equal(displaySynopsis(movie,{id:movie.id,type:'movie',synopsis:'No plot available'}).source,'reported_facts');
+  const stale=await refreshSynopses(result,[movie],[series],{now:now+31*86400000,fetcher:async url=>url.includes(movie.id)?Response.json({meta:{id:movie.id,type:'movie'}}):Response.json({meta:{id:'tt9999999',type:'series',description:'Wrong title'}})});
+  assert.equal(stale.entries['movie/'+movie.id].state,'cached');assert.equal(stale.entries['movie/'+movie.id].synopsis,result.entries['movie/'+movie.id].synopsis);
+  assert.equal(stale.entries['series/'+series.id].state,'unavailable');
+  const failed=await refreshSynopses(stale,[movie],[series],{now:now+32*86400000,fetcher:async()=>{throw Error('network outage');}});
+  assert.equal(failed.entries['movie/'+movie.id].synopsis,result.entries['movie/'+movie.id].synopsis);
+});
+
+test('reviewed Vrushakarma synopsis requires exact title, year and corroborating cast',()=>{
+  const item={id:'tt28666886',type:'movie',name:'Vrushakarma',releaseInfo:'2026',ottReleaseDate:'2026-12-25',platforms:['ZEE5'],description:'Audit notes'};
+  const matched={id:item.id,type:'movie',name:item.name,year:'2026',cast:['Naga Chaitanya Akkineni','Meenakshi Chaudhary','Sparsh Shrivastava']};
+  assert.equal(displaySynopsis(item,{},matched).source,'reviewed');
+  for(const incorrect of [{...matched,year:'1990'},{...matched,cast:['Wrong actor']},{...matched,id:'tt1000000'},{...matched,type:'series'}])assert.equal(displaySynopsis(item,{},incorrect).source,'reported_facts');
+  assert.equal(displaySynopsis(item,{id:item.id,type:'movie',synopsis:'A valid Cinemeta plot when supplied.'},matched).source,'cinemeta');
+});
+
+test('bounded synopsis backfill prioritizes both fresh catalogs and does not starve unseen entries',async()=>{
+  const now=Date.parse('2026-12-29T10:00:00Z'), movies=[1,2,3].map(i=>({id:'tt100000'+i,type:'movie'})),shows=[{id:'tt2000001',type:'series'}];
+  let attempts=[];
+  const fetcher=async url=>{attempts.push(url);throw Error('unavailable');};
+  const first=await refreshSynopses({},movies,shows,{now,limit:2,fetcher,concurrency:1});
+  assert.deepEqual(attempts.map(x=>x.split('/meta/')[1]),['movie/tt1000001.json','series/tt2000001.json']);
+  assert.equal(first.pending,2);
+  attempts=[];
+  await refreshSynopses(first,movies,shows,{now:now+7*3600000,limit:2,fetcher,concurrency:1});
+  assert.deepEqual(attempts.map(x=>x.split('/meta/')[1]),['movie/tt1000002.json','movie/tt1000003.json']);
+});
+
+test('catalog and detail exports share exact synopsis and leave audit notes and episode IDs alone',async()=>{
+  const dir=await mkdtemp(tmpdir()+'/telugu-synopsis-test-'),destination=pathToFileURL(dir+'/'),checkedAt='2026-12-29T10:00:00Z';
+  const movie={id:'tt1111111',type:'movie',name:'Movie',ottReleaseDate:'2026-12-28',releaseInfo:'2026',description:'Full movie audit notes',platforms:['Example']};
+  const show={id:'tt2222222',type:'series',name:'Show',firstSeasonReleaseDate:'2026-12-27',releaseInfo:'2026',description:'Full series audit notes'};
+  const movies={checkedAt,movies:[movie]},series={checkedAt,series:[show]};
+  const synopses={entries:{['movie/'+movie.id]:{id:movie.id,type:'movie',synopsis:'An unusual mission confronts a young detective.'},['series/'+show.id]:{id:show.id,type:'series',synopsis:'Two friends investigate their mysterious neighborhood.'}}};
+  const details={entries:{[show.id]:{id:show.id,type:'series',videos:[{id:show.id+':1:1',season:1,episode:1,title:'Pilot'}]}}};
+  try{
+    await exportStatic(movies,destination,synopses);await exportSeries(series,destination,synopses);
+    const summary=await exportMetadata(movies,series,details,destination,synopses);assert.equal(summary.synopsisCoverage.cinemeta,2);
+    for(const [item,route,coverage] of [[movie,'catalog/movie/telugu-original-movies','coverage.json'],[show,'catalog/series/telugu-original-series','series/coverage.json']]){
+      const root=JSON.parse(await readFile(new URL(route+'.json',destination))).metas[0],page=JSON.parse(await readFile(new URL(route+'/skip=0.json',destination))).metas[0];
+      const meta=JSON.parse(await readFile(new URL('meta/'+item.type+'/'+item.id+'.json',destination))).meta;
+      assert.equal(meta.description,root.description);assert.equal(page.description,root.description);assert.equal(meta.id,item.id);assert.equal(meta.releaseInfo,item.releaseInfo);
+      const audit=JSON.parse(await readFile(new URL(coverage,destination))).accepted[0];assert.equal(audit.description,item.description);
+      if(item.type==='series')assert.equal(meta.videos[0].id,show.id+':1:1');
+    }
   }finally{await rm(dir,{recursive:true,force:true});}
 });

@@ -2,9 +2,10 @@ import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {manifest} from './src/core.mjs';
 import {titleMetadata} from './src/meta.mjs';
+import {displaySynopsis,synopsisEntry} from './src/synopsis.mjs';
 
-export async function exportMetadata(movies,series,details={},destination=new URL('./public/',import.meta.url)){
-  const summary={movies:0,series:0,seriesWithEpisodes:0,episodeCount:0,missingEpisodeIds:[],cachedEpisodeIds:[]};
+export async function exportMetadata(movies,series,details={},destination=new URL('./public/',import.meta.url),synopses={}){
+  const summary={movies:0,series:0,seriesWithEpisodes:0,episodeCount:0,missingEpisodeIds:[],cachedEpisodeIds:[],synopsisCoverage:{cinemeta:0,reviewed:0,reported_facts:0},reviewedSynopsisSources:[]};
   for(const [type,rows,cache] of [['movie',movies.movies,movies.sourceMetadataCache],['series',series.series,series.metadataCache]]){
     const folder=new URL(`meta/${type}/`,destination);await mkdir(folder,{recursive:true});
     // Reuse the completed catalog's hosted posters instead of sending Nuvio
@@ -17,7 +18,11 @@ export async function exportMetadata(movies,series,details={},destination=new UR
     }
     for(const item of rows||[]){
       if(item.type!==type)throw new Error('Metadata content type mismatch');
-      const payload=titleMetadata({...item,poster:posters.get(item.id)||item.poster},cache?.[item.id],details.entries?.[item.id]);
+      const entry=synopsisEntry(item,synopses);
+      const synopsis=displaySynopsis(item,entry,cache?.[item.id]);
+      summary.synopsisCoverage[synopsis.source]++;
+      if(synopsis.source==='reviewed')summary.reviewedSynopsisSources.push({id:item.id,type,sourceUrl:synopsis.sourceUrl});
+      const payload=titleMetadata({...item,poster:posters.get(item.id)||item.poster},cache?.[item.id],details.entries?.[item.id],entry);
       await writeFile(new URL(`${item.id}.json`,folder),JSON.stringify(payload));
       summary[type==='movie'?'movies':'series']++;
       if(type==='series'){
@@ -37,5 +42,6 @@ export async function exportMetadata(movies,series,details={},destination=new UR
 
 if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url){
   const [movies,series,details]=await Promise.all(['catalog.json','series.json','series-details.json'].map(async name=>JSON.parse(await readFile(new URL('./data/'+name,import.meta.url),'utf8'))));
-  console.log(JSON.stringify(await exportMetadata(movies,series,details)));
+  const synopses=await readFile(new URL('./data/synopses.json',import.meta.url),'utf8').then(JSON.parse).catch(error=>{if(error.code==='ENOENT')return {};throw error;});
+  console.log(JSON.stringify(await exportMetadata(movies,series,details,undefined,synopses)));
 }

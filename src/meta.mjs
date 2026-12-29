@@ -1,4 +1,5 @@
 import {parallelMap} from './identity.mjs';
+import {displaySynopsis} from './synopsis.mjs';
 
 const SIX_HOURS=6*60*60*1000;
 const imdb=id=>/^tt\d+$/.test(id||'');
@@ -54,13 +55,13 @@ export async function refreshSeriesDetails(previous={},series=[],options={}){
   return {schemaVersion:1,checkedAt,entries,warnings};
 }
 
-export function titleMetadata(item,cached={},details={}){
+export function titleMetadata(item,cached={},details={},synopsis={}){
   if(!imdb(item.id)||!['movie','series'].includes(item.type)||!text(item.name))throw new Error('Invalid catalog metadata');
   // The current verified catalog owns the displayed name (including corrections
   // to working titles). Optional facts must have the very same IMDb ID/type.
   if(cached.id!==item.id||cached.type!==item.type)cached={};
   if(details.id!==item.id||details.type!==item.type)details={};
-  const meta={id:item.id,type:item.type,name:item.name,poster:item.poster,posterShape:'poster',releaseInfo:item.releaseInfo||cached.releaseInfo||cached.year,description:item.description,genres:strings(item.genres),links:item.links||[],cast:strings([...(cached.cast||[]),...(details.cast||[])]),director:strings([...(cached.directors||[]),...(details.director||[])]),language:strings(item.genres).join(', '),country:strings(cached.countries).join(', ')};
+  const meta={id:item.id,type:item.type,name:item.name,poster:item.poster,posterShape:'poster',releaseInfo:item.releaseInfo||cached.releaseInfo||cached.year,description:displaySynopsis(item,synopsis,cached).description,genres:strings(item.genres),links:item.links||[],cast:strings([...(cached.cast||[]),...(details.cast||[])]),director:strings([...(cached.directors||[]),...(details.director||[])]),language:strings(item.genres).join(', '),country:strings(cached.countries).join(', ')};
   const released=date(item.released||cached.released||details.released);if(released&&(item.type!=='movie'||!item.releaseInfo||released.startsWith(item.releaseInfo)))meta.released=released;
   for(const field of ['background','logo']){const url=image(details[field]);if(url)meta[field]=url;}
   for(const field of ['imdbRating','runtime'])if(text(details[field]))meta[field]=details[field];

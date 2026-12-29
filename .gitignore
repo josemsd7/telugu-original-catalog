@@ -8,3 +8,4 @@ __pycache__/
 *.pyc
 data/series.json.tmp
 data/series-details.json.tmp
+data/synopses.json.tmp
