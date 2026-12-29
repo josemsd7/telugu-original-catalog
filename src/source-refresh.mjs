@@ -70,6 +70,49 @@ export function sourceReason(row,today) {
   return null;
 }
 
+// A lone January 1 within the film's own release year can be a placeholder.
+// Only consider a substantial disagreement for the same full title and service.
+// The final decision below additionally requires a resolved IMDb ID and two
+// independent sources agreeing on the later date (even while it is upcoming).
+const publisherDomain=row=>{try{return new URL(row.sourceUrl).hostname.replace(/^www\./,'');}catch{return null;}};
+const officialDate=row=>row.sourceKey?.endsWith('-official');
+function potentialNewYearConflict(early,later){
+  const day=early.ottReleaseDate;
+  return /^\d{4}-01-01$/.test(day||'')&&early.platforms?.length===1&&!officialDate(early)
+    &&later.ottReleaseDate?.slice(0,4)===day.slice(0,4)
+    &&Date.parse(later.ottReleaseDate)-Date.parse(day)>=90*86400000
+    &&normalize(early.title)===normalize(later.title)
+    &&later.platforms?.includes(early.platforms[0]);
+}
+function newYearDateConflicts(selected){
+  const byId=new Map(),rejected=new Map();
+  for(const match of selected){
+    const list=byId.get(match.meta.id)||[];list.push(match);byId.set(match.meta.id,list);
+  }
+  for(const matches of byId.values())for(const {row,meta} of matches){
+    if(!/^\d{4}-01-01$/.test(row.ottReleaseDate)||row.platforms?.length!==1||officialDate(row)
+        ||row.ottReleaseDate.slice(0,4)!==meta.year||releaseCheck(row,meta).verificationUrl)continue;
+    const domain=publisherDomain(row);if(!domain)continue;
+    const early=matches.filter(x=>x.row.ottReleaseDate===row.ottReleaseDate&&x.row.platforms?.includes(row.platforms[0]));
+    if(early.some(x=>officialDate(x.row)||releaseCheck(x.row,x.meta).verificationUrl||publisherDomain(x.row)!==domain))continue;
+    const byDate=new Map();
+    for(const x of matches){
+      if(!potentialNewYearConflict(row,x.row)||x.meta.year!==meta.year)continue;
+      const host=publisherDomain(x.row);
+      if(!host||host===domain||host.endsWith('.'+domain)||domain.endsWith('.'+host))continue;
+      const proof=byDate.get(x.row.ottReleaseDate)||new Map();
+      if(![...proof.keys()].some(h=>h===host||h.endsWith('.'+host)||host.endsWith('.'+h)))proof.set(host,x.row.sourceUrl);
+      byDate.set(x.row.ottReleaseDate,proof);
+    }
+    const corroborated=[...byDate].filter(([,proof])=>proof.size>=2);
+    if(corroborated.length===1){
+      const [corroboratedDate,proof]=corroborated[0];
+      rejected.set(row,{corroboratedDate,corroboratingSources:[...proof.values()]});
+    }
+  }
+  return rejected;
+}
+
 export function languageHint(row) {
   if(/direct\s*telugu|telugu\s*original/i.test(row.languageText))return 'Q8097';
   const match=row.languageText.match(/\b(Tamil|Hindi|Malayalam|Kannada|Marathi|Bengali|Punjabi|Odia|English)\s*(?:to|→|->)\s*Telugu\b/i);
@@ -165,11 +208,18 @@ export async function refreshFromOtt(previous={},options={}) {
   }
   if(!Array.isArray(source.rows)||!source.rows.length)throw new Error('Release source empty; preserving last successful catalog');
   const counts={},audit=[],warnings=[];
-  const record=(row,reason)=>{counts[reason]=(counts[reason]||0)+1;audit.push({title:row.title,ottReleaseDate:row.ottReleaseDate,platforms:row.platforms,sourceName:row.sourceName||'OTTReleaseMovies',sourceUrl:row.sourceUrl,reason});};
+  const record=(row,reason,evidence={})=>{if(row.ottReleaseDate>today&&reason!=='upcoming')return;counts[reason]=(counts[reason]||0)+1;audit.push({title:row.title,ottReleaseDate:row.ottReleaseDate,platforms:row.platforms,sourceName:row.sourceName||'OTTReleaseMovies',sourceUrl:row.sourceUrl,reason,...evidence});};
   let eligible=[];
   for(const row of source.rows){const reason=sourceReason(row,today);if(reason)record(row,reason);else eligible.push(row);}
+  const releaseCandidateCount=eligible.length;
+  // Future rows normally stop at the source filter. Resolve only those needed
+  // as conflicting-date evidence, but never let them become release listings.
+  const earlyRows=eligible.filter(row=>/^\d{4}-01-01$/.test(row.ottReleaseDate)&&row.platforms?.length===1&&!officialDate(row));
+  const futureEvidence=source.rows.filter(row=>row.ottReleaseDate>today&&!sourceReason(row,row.ottReleaseDate)
+    &&earlyRows.some(early=>potentialNewYearConflict(early,row)));
+  eligible.push(...futureEvidence);
   eligible.sort((a,b)=>b.ottReleaseDate.localeCompare(a.ottReleaseDate)||a.sourceRank-b.sourceRank);
-  options.onProgress?.(`Source: ${source.rows.length} release rows; ${eligible.length} candidates after source filters`);
+  options.onProgress?.(`Source: ${source.rows.length} release rows; ${releaseCandidateCount} release candidates; ${futureEvidence.length} future date evidence rows`);
   const searchCache={...(previous.sourceSearchCache||{})},metaCache={...(previous.sourceMetadataCache||{})},identities={...(previous.identities||{})},originalCache={...(previous.sourceOriginalLanguageCache||{})};
   const providerEvidence=await enrichProviderRows(eligible,previous.sourceProviderFactsCache,{fetcher,now,titleScore});
   eligible=providerEvidence.rows;warnings.push(...providerEvidence.warnings);
@@ -311,9 +361,12 @@ export async function refreshFromOtt(previous={},options={}) {
     if(valid[1]?.score===valid[0].score){record(matches[0].row,'ambiguous_movie_match');continue;}
     selected.push(valid[0]);
   }
+  const conflicts=newYearDateConflicts(selected);
   const byId=new Map(),dateCorrections=new Map();let acceptedListingCount=0;
   for(const match of selected){
     const {row,meta}=match,assessment=assess(match);
+    if(row.ottReleaseDate>today)continue;
+    if(conflicts.has(row)){record(row,'unconfirmed_new_year_date_conflict',conflicts.get(row));continue;}
     if(assessment.reason){record(row,assessment.reason);continue;}
     const superseded=supersededRelease(row,meta);
     if(superseded){record(row,'superseded_ott_announcement');dateCorrections.set(meta.id,{...superseded,supersededListingUrl:row.sourceUrl});continue;}
@@ -361,9 +414,9 @@ export async function refreshFromOtt(previous={},options={}) {
   const movies=newestFirst([...byId.values()]);
   if(!movies.length)throw new Error('No verified films from release source; preserving the last successful catalog');
   const keep=new Set(ids),searchKeys=new Set(eligible.map(x=>titleKey(x.title)));
-  return {version:VERSION,checkedAt,releaseTimeZone:RELEASE_TIME_ZONE,movies,candidateCount:eligible.length,sourceRowCount:source.rows.length,sourceName:SOURCE_NAME+' + official platform metadata + 91mobiles movies',sourceUrl:SOURCE_URL,sourceUrls:[...new Set((source.statuses||[]).filter(x=>x.rowCount>0).map(x=>x.url).filter(Boolean))],sortOrder:'source_ott_release_date_desc',datePolicy:'earliest_reported_telugu_ott_date',acceptedListingCount,duplicatesMerged:acceptedListingCount-movies.length,releaseDateConflictCount:movies.filter(x=>x.releaseDateConflicts.length).length,sourceStatus:(source.statuses||[]).map(x=>({...x,movieCount:movies.filter(m=>m.sourceNames.includes(x.name)).length,metadataMovieCount:movies.filter(m=>m.metadataSourceNames.includes(x.name)).length})),sourceSnapshots:source.snapshots||previous.sourceSnapshots||{},coverageWindowStart:source.windowStart||null,coverageHistoryDays:source.historyDays||null,counts,refreshWarnings:warnings,audit,
+  return {version:VERSION,checkedAt,releaseTimeZone:RELEASE_TIME_ZONE,movies,candidateCount:releaseCandidateCount,sourceRowCount:source.rows.length,sourceName:SOURCE_NAME+' + official platform metadata + 91mobiles movies',sourceUrl:SOURCE_URL,sourceUrls:[...new Set((source.statuses||[]).filter(x=>x.rowCount>0).map(x=>x.url).filter(Boolean))],sortOrder:'source_ott_release_date_desc',datePolicy:'earliest_reported_telugu_ott_date',acceptedListingCount,duplicatesMerged:acceptedListingCount-movies.length,releaseDateConflictCount:movies.filter(x=>x.releaseDateConflicts.length).length,sourceStatus:(source.statuses||[]).map(x=>({...x,movieCount:movies.filter(m=>m.sourceNames.includes(x.name)).length,metadataMovieCount:movies.filter(m=>m.metadataSourceNames.includes(x.name)).length})),sourceSnapshots:source.snapshots||previous.sourceSnapshots||{},coverageWindowStart:source.windowStart||null,coverageHistoryDays:source.historyDays||null,counts,refreshWarnings:warnings,audit,
     officialDetailCache,sourceProviderFactsCache:providerEvidence.cache,sourceSearchCache:Object.fromEntries(Object.entries(searchCache).filter(([k])=>searchKeys.has(k))),sourceMetadataCache:Object.fromEntries(Object.entries(metaCache).filter(([id])=>keep.has(id))),identities:Object.fromEntries(Object.entries(identities).filter(([id])=>keep.has(id))),sourceOriginalLanguageCache:Object.fromEntries(Object.entries(originalCache).filter(([id])=>needFacts.has(id))),
-    limits:['Release evidence combines publisher tables, 91mobiles movie cards, and public metadata from ZEE5, Aha, Netflix, Prime Video, SonyLIV, ETV Win and Sun NXT. Actual audio tracks and regional subscriptions are not inspected.','Discovery uses the accessible source archives with bounded pagination; there is no one-year release cutoff. Future and tentative dates, series, non-Telugu originals and non-Indian films are excluded.','Duplicate film IDs are merged. Sorting uses the earliest reported Telugu OTT date across accepted listings; conflicting platform dates remain visible in coverage data.','Original language uses Wikidata, the matching TMDB public movie page, or explicit official Original audio labels; a publisher original-language label is the final fallback. Telugu must be a confirmed original language. Unknown or conflicting originals are excluded.','Film identities use Cinemeta, IMDb public suggestions, cast where listed, country consistency and year checks. Older-film relistings more than one calendar year after the film year are excluded from new-release dates. Unmatched or ambiguous titles remain excluded and are reported in coverage data.','A failed source uses its last successful recent snapshot while other sources update. If all release sources fail, publication stops and the previous deployment is preserved.','Additional weekly sources must pass page and release checks. Source status records availability. Combined coverage is not a guarantee of every platform or every Telugu original.']};
+    limits:['Release evidence combines publisher tables, 91mobiles movie cards, and public metadata from ZEE5, Aha, Netflix, Prime Video, SonyLIV, ETV Win and Sun NXT. Actual audio tracks and regional subscriptions are not inspected.','Discovery uses the accessible source archives with bounded pagination; there is no one-year release cutoff. Future and tentative dates, series, non-Telugu originals and non-Indian films are excluded.','Duplicate film IDs are merged. Sorting uses the earliest reported Telugu OTT date across accepted listings; conflicting platform dates remain visible in coverage data. Unsupported same-year January 1 dates contradicted by two independent exact-film, same-platform later listings are excluded.','Original language uses Wikidata, the matching TMDB public movie page, or explicit official Original audio labels; a publisher original-language label is the final fallback. Telugu must be a confirmed original language. Unknown or conflicting originals are excluded.','Film identities use Cinemeta, IMDb public suggestions, cast where listed, country consistency and year checks. Older-film relistings more than one calendar year after the film year are excluded from new-release dates. Unmatched or ambiguous titles remain excluded and are reported in coverage data.','A failed source uses its last successful recent snapshot while other sources update. If all release sources fail, publication stops and the previous deployment is preserved.','Additional weekly sources must pass page and release checks. Source status records availability. Combined coverage is not a guarantee of every platform or every Telugu original.']};
 }
 
 

@@ -165,3 +165,57 @@ test('documented postponed dates cannot outrank confirmed streaming availability
  const result=await refreshFromOtt(previous,{now,source:{rows:[release,{...release,ottReleaseDate:'2026-02-26'}],snapshots:{},statuses:[]},fetcher:()=>{throw Error('Unexpected request');}});
  assert.equal(result.movies[0].ottReleaseDate,'2026-02-26');assert.equal(result.counts.superseded_ott_announcement,1);assert.equal(result.movies[0].releaseDateCorrections[0].announcedDate,'2026-02-19');
 });
+
+test('a contradicted January 1 placeholder cannot publish a film early or outrank the real date',async()=>{
+ const alias='Alias Rukmini',mowgli='Mowgli',aliasId='tt43731538',mowgliId='tt33343597';
+ const early={...row,title:alias,ottReleaseDate:'2026-01-01',platforms:['Netflix'],sourceName:'OTTReleaseMovies',sourceKey:'ottreleasemovies',sourceUrl:'https://ottreleasemovies.com/',castText:'Nithiin, Aafiya Sayed',languageText:'Telugu'};
+ const later={...early,ottReleaseDate:'2026-12-31',sourceKey:'trendraja',sourceName:'Trendraja',sourceUrl:'https://trendraja.in/telugu-movie-ott-release-dates-2021/',castText:''};
+ const later2={...later,sourceKey:'123telugu',sourceName:'123telugu',sourceUrl:'https://www.123telugu.com/mnews/latest-telugu-movie-theatrical-and-ott-release-dates-list.html',languageText:'Direct Telugu',dateYearInferred:true};
+ const genuine={...row,title:mowgli,ottReleaseDate:'2026-01-01',platforms:['ETV Win'],sourceKey:'trendraja',sourceUrl:later.sourceUrl};
+ const refresh=async (instant,rows)=>{
+   const now=Date.parse(instant),checkedAt=new Date(now).toISOString(),previous={sourceSearchCache:{},sourceMetadataCache:{},identities:{}};
+   for(const [name,id,year,cast] of [[alias,aliasId,'2026',['Nithiin','Aafiya Sayed']],[mowgli,mowgliId,'2025',['Roshan Kanakala']]]){
+     previous.sourceSearchCache[normalize(name)]={checkedAt,schemaVersion:SEARCH_SCHEMA,hits:[{id,name,year}]};
+     previous.sourceMetadataCache[id]={id,name,year,type:'movie',countries:['india'],cast,directors:[],checkedAt};
+     previous.identities[id]={...identity(['Q8097']),checkedAt};
+   }
+   return refreshFromOtt(previous,{now,source:{rows:[genuine,...rows],snapshots:{},statuses:[]},fetcher:()=>{throw Error('Unexpected request');}});
+ };
+ const before='2026-12-30T18:29:59Z',onDay='2026-12-30T18:30:00Z';
+ const d=await refresh(before,[early,later,later2]);
+ assert.deepEqual(d.movies.map(x=>x.id),[mowgliId]);assert.equal(d.counts.upcoming,2);
+ const proof=d.audit.find(x=>x.reason==='unconfirmed_new_year_date_conflict');
+ assert.equal(proof.corroboratedDate,'2026-12-31');assert.deepEqual(new Set(proof.corroboratingSources),new Set([later.sourceUrl,later2.sourceUrl]));
+ assert.equal(d.movies[0].ottReleaseDate,'2026-01-01');
+ const released=await refresh(onDay,[early,later,later2]);
+ assert.deepEqual(released.movies.map(x=>[x.id,x.ottReleaseDate]),[[aliasId,'2026-12-31'],[mowgliId,'2026-01-01']]);
+ assert.equal(released.movies[0].releaseListings.length,2);
+ // Check what the add-on clients actually receive, including the static catalog.
+ const dir=await mkdtemp(tmpdir()+'/telugu-date-test-'),destination=pathToFileURL(dir+'/');
+ try{
+   await exportStatic(d,destination);
+   const path=new URL('catalog/movie/'+MOVIE_ID+'.json',destination);
+   assert.deepEqual(JSON.parse(await readFile(path)).metas.map(x=>x.id),[mowgliId]);
+   await exportStatic(released,destination);
+   assert.equal(JSON.parse(await readFile(path)).metas[0].id,aliasId);
+ }finally{await rm(dir,{recursive:true,force:true});}
+ // A lone alternative, duplicates from one publisher, a different service,
+ // conflicting date/year/cast, tentative listings, and corroborated early
+ // dates do not justify discarding an otherwise valid report.
+ for(const variants of [
+   [later], [later,{...later2,sourceUrl:'https://www.trendraja.in/another'}],
+   [later,{...later2,platforms:['Aha']}], [later,{...later2,ottReleaseDate:'2026-12-30'}],
+   [later,{...later2,movieYearHint:'2025'}], [later,{...later2,castText:'Different Actor'}],
+   [later,{...later2,tentative:true}],
+   [later,later2,{...early,sourceKey:'another',sourceUrl:'https://example.org/january'}],
+   [later,later2,{...early,sourceKey:'netflix-official',sourceUrl:'https://www.netflix.com/in/title/12345'}]
+ ]){
+   const result=await refresh(before,[early,...variants]);
+   assert.equal(result.movies.find(x=>x.id===aliasId)?.ottReleaseDate,'2026-01-01',JSON.stringify(variants));
+ }
+ // Different services and short date disagreements still use earliest actual listing.
+ const short=await refresh(onDay,[early,{...later,ottReleaseDate:'2026-01-15'},{...later2,ottReleaseDate:'2026-01-15'}]);
+ assert.equal(short.movies.find(x=>x.id===aliasId)?.ottReleaseDate,'2026-01-01');
+ const different=await refresh(onDay,[early,{...later,platforms:['Aha']},{...later2,platforms:['Aha']}]);
+ assert.equal(different.movies.find(x=>x.id===aliasId)?.ottReleaseDate,'2026-01-01');
+});
