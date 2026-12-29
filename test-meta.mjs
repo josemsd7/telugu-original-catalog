@@ -8,7 +8,7 @@ import {manifest,MOVIE_ID} from './src/core.mjs';
 import {exportStatic} from './export.mjs';
 import {exportSeries} from './export-series.mjs';
 import {exportMetadata} from './export-meta.mjs';
-import {displaySynopsis,refreshSynopses} from './src/synopsis.mjs';
+import {displaySynopsis,refreshSynopses,ratingField,cleanRating} from './src/synopsis.mjs';
 
 test('metadata is declared, keeps current verified titles and IMDb movie playback identity',()=>{
   const id='tt28629017',resource=manifest().resources.find(x=>x.name==='meta');
@@ -137,6 +137,66 @@ test('catalog and detail exports share exact synopsis and leave audit notes and 
       const meta=JSON.parse(await readFile(new URL('meta/'+item.type+'/'+item.id+'.json',destination))).meta;
       assert.equal(meta.description,root.description);assert.equal(page.description,root.description);assert.equal(meta.id,item.id);assert.equal(meta.releaseInfo,item.releaseInfo);
       const audit=JSON.parse(await readFile(new URL(coverage,destination))).accepted[0];assert.equal(audit.description,item.description);
+      if(item.type==='series')assert.equal(meta.videos[0].id,show.id+':1:1');
+    }
+  }finally{await rm(dir,{recursive:true,force:true});}
+});
+
+test('native IMDb ratings accept only exact Cinemeta title/type and valid IMDb score',()=>{
+  const item={id:'tt1111111',type:'movie'},verified={id:item.id,type:'movie',sourceUrl:'https://v3-cinemeta.strem.io/meta/movie/'+item.id+'.json',imdbRating:'7.2'};
+  assert.deepEqual(ratingField(item,verified),{imdbRating:'7.2'});
+  assert.equal(cleanRating(7), '7.0');
+  for(const bad of [null,undefined,'','N/A','0','0.9',10.1,Infinity,'NaN','7/10','7.20','10.1',' 8.3/10 '])assert.equal(cleanRating(bad),undefined);
+  for(const bad of [{...verified,id:'tt9999999'},{...verified,type:'series'},{...verified,sourceUrl:'https://example.org'},{...verified,imdbRating:'N/A'}])assert.deepEqual(ratingField(item,bad),{});
+  assert.deepEqual(ratingField(item,{...verified,checkedAt:'2026-12-01',imdbRating:'7.0'},{...verified,checkedAt:'2026-12-29',imdbRating:'7.3'}),{imdbRating:'7.3'});
+});
+
+test('IMDb rating survives absent synopsis, updates independently and retains prior genuine score during failure',async()=>{
+  const item={id:'tt1111111',type:'movie'},now=Date.parse('2026-12-29T10:00:00Z'),key='movie/'+item.id;
+  const initial=await refreshSynopses({},[item],[],{now,fetcher:async()=>Response.json({meta:{...item,imdbRating:'8.4'}})});
+  assert.equal(initial.entries[key].state,'missing');assert.equal(initial.entries[key].synopsis,undefined);
+  assert.equal(initial.entries[key].imdbRating,'8.4');
+  const first={...initial,entries:{[key]:{...initial.entries[key],state:'ok',synopsis:'A verified plot should remain untouched.'}}};
+  const next=await refreshSynopses(first,[item],[],{now:now+8*86400000,fetcher:async()=>Response.json({meta:{...item,imdbRating:'8.6',description:'Do not overwrite synopsis in the rating-only cycle.'}})});
+  assert.equal(next.entries[key].imdbRating,'8.6');
+  for(const field of ['synopsis','state','checkedAt','lastAttemptAt'])assert.equal(next.entries[key][field],first.entries[key][field]);
+  const empty=await refreshSynopses(next,[item],[],{now:now+16*86400000,fetcher:async()=>Response.json({meta:{...item,imdbRating:'N/A'}})});
+  assert.equal(empty.entries[key].imdbRating,'8.6');assert.equal(empty.entries[key].ratingCheckedAt,next.entries[key].ratingCheckedAt);
+  const wrong=await refreshSynopses(empty,[item],[],{now:now+17*86400000,fetcher:async()=>Response.json({meta:{id:'tt9999999',type:'movie',imdbRating:'9.9'}})});
+  assert.equal(wrong.entries[key].imdbRating,'8.6');
+  const failed=await refreshSynopses(wrong,[item],[],{now:now+18*86400000,fetcher:async()=>{throw Error('network outage');}});
+  assert.equal(failed.entries[key].imdbRating,'8.6');
+  const unverified=await refreshSynopses({},[item],[],{now,fetcher:async()=>Response.json({meta:{id:item.id,type:'series',imdbRating:'9.9'}})});
+  assert.equal(unverified.entries[key].imdbRating,undefined);
+});
+
+test('series episode metadata retains valid rating when exact fresh response temporarily omits it',async()=>{
+  const id='tt1111111',show={id,type:'series'},now=Date.parse('2026-12-29T10:00:00Z'),videos=[{id:id+':1:1',season:1,episode:1,title:'Pilot'}];
+  const first=await refreshSeriesDetails({},[show],{now,fetcher:async()=>Response.json({meta:{...show,videos,imdbRating:'6.7'}})});
+  const next=await refreshSeriesDetails(first,[show],{now:now+7*3600000,fetcher:async()=>Response.json({meta:{...show,videos}})});
+  assert.equal(next.entries[id].imdbRating,'6.7');assert.equal(next.entries[id].ratingCheckedAt,first.entries[id].ratingCheckedAt);
+  assert.deepEqual(next.entries[id].videos,first.entries[id].videos);
+});
+
+test('movie and series previews and title details share native rating while unrated titles omit it',async()=>{
+  const dir=await mkdtemp(tmpdir()+'/telugu-rating-test-'),destination=pathToFileURL(dir+'/'),checkedAt='2026-12-29T10:00:00Z';
+  const movie={id:'tt1111111',type:'movie',name:'Movie',ottReleaseDate:'2026-12-28',description:'Audit text'};
+  const unrated={id:'tt1111112',type:'movie',name:'Unrated',ottReleaseDate:'2026-12-27'};
+  const show={id:'tt2222222',type:'series',name:'Show'};
+  const movies={checkedAt,movies:[movie,unrated]},series={checkedAt,series:[show]};
+  const sourceUrl=x=>'https://v3-cinemeta.strem.io/meta/'+x.type+'/'+x.id+'.json';
+  const synopses={entries:{['movie/'+movie.id]:{...movie,sourceUrl:sourceUrl(movie),imdbRating:'7.8',synopsis:'The movie plot remains unchanged.'},['movie/'+unrated.id]:{...unrated,sourceUrl:sourceUrl(unrated),imdbRating:'N/A'}}};
+  const details={entries:{[show.id]:{...show,sourceUrl:sourceUrl(show),imdbRating:'8.3',videos:[{id:show.id+':1:1',season:1,episode:1,title:'Pilot'}]}}};
+  try{
+    await exportStatic(movies,destination,synopses);await exportSeries(series,destination,synopses,details);
+    await exportMetadata(movies,series,details,destination,synopses);
+    for(const [item,route,expected] of [[movie,'catalog/movie/telugu-original-movies','7.8'],[unrated,'catalog/movie/telugu-original-movies',undefined],[show,'catalog/series/telugu-original-series','8.3']]){
+      const root=JSON.parse(await readFile(new URL(route+'.json',destination))).metas.find(x=>x.id===item.id);
+      const page=JSON.parse(await readFile(new URL(route+'/skip=0.json',destination))).metas.find(x=>x.id===item.id);
+      const meta=JSON.parse(await readFile(new URL('meta/'+item.type+'/'+item.id+'.json',destination))).meta;
+      assert.equal(meta.imdbRating,expected);assert.equal(root.imdbRating,expected);assert.equal(page.imdbRating,expected);
+      assert.equal(meta.description,root.description);
+      if(expected===undefined)assert.ok(!Object.hasOwn(meta,'imdbRating')&&!Object.hasOwn(root,'imdbRating'));
       if(item.type==='series')assert.equal(meta.videos[0].id,show.id+':1:1');
     }
   }finally{await rm(dir,{recursive:true,force:true});}

@@ -1,5 +1,5 @@
 import {parallelMap} from './identity.mjs';
-import {displaySynopsis} from './synopsis.mjs';
+import {displaySynopsis,ratingField,cleanRating,verifiedRating} from './synopsis.mjs';
 
 const SIX_HOURS=6*60*60*1000;
 const imdb=id=>/^tt\d+$/.test(id||'');
@@ -44,7 +44,7 @@ export async function refreshSeriesDetails(previous={},series=[],options={}){
       if(meta?.id!==show.id||meta.type!=='series')throw new Error('Episode metadata identity mismatch');
       const videos=episodeVideos(show.id,meta.videos);
       if(!videos.length&&old?.videos?.length)throw new Error('Episode list temporarily empty');
-      entries[show.id]={schemaVersion:1,id:show.id,type:'series',checkedAt,sourceUrl,state:videos.length?'ok':'missing_episodes',videos,cast:strings(meta.cast),director:strings(Array.isArray(meta.director)?meta.director:[meta.director]),releaseInfo:text(meta.releaseInfo),released:date(meta.released),background:image(meta.background),logo:image(meta.logo),imdbRating:text(meta.imdbRating),runtime:text(meta.runtime)};
+      entries[show.id]={schemaVersion:1,id:show.id,type:'series',checkedAt,sourceUrl,state:videos.length?'ok':'missing_episodes',videos,cast:strings(meta.cast),director:strings(Array.isArray(meta.director)?meta.director:[meta.director]),releaseInfo:text(meta.releaseInfo),released:date(meta.released),background:image(meta.background),logo:image(meta.logo),imdbRating:cleanRating(meta.imdbRating)||verifiedRating(show,old)||'',...(cleanRating(meta.imdbRating)?{ratingCheckedAt:checkedAt}:verifiedRating(show,old)?{ratingCheckedAt:old.ratingCheckedAt||old.checkedAt}:{}),runtime:text(meta.runtime)};
     }catch(error){
       const message=String(error.message||error);warnings.push(`${show.id}: ${message}`);
       const validOld=old?.schemaVersion===1&&old.id===show.id&&old.type==='series';
@@ -64,7 +64,8 @@ export function titleMetadata(item,cached={},details={},synopsis={}){
   const meta={id:item.id,type:item.type,name:item.name,poster:item.poster,posterShape:'poster',releaseInfo:item.releaseInfo||cached.releaseInfo||cached.year,description:displaySynopsis(item,synopsis,cached).description,genres:strings(item.genres),links:item.links||[],cast:strings([...(cached.cast||[]),...(details.cast||[])]),director:strings([...(cached.directors||[]),...(details.director||[])]),language:strings(item.genres).join(', '),country:strings(cached.countries).join(', ')};
   const released=date(item.released||cached.released||details.released);if(released&&(item.type!=='movie'||!item.releaseInfo||released.startsWith(item.releaseInfo)))meta.released=released;
   for(const field of ['background','logo']){const url=image(details[field]);if(url)meta[field]=url;}
-  for(const field of ['imdbRating','runtime'])if(text(details[field]))meta[field]=details[field];
+  Object.assign(meta,ratingField(item,synopsis,details));
+  if(text(details.runtime))meta.runtime=details.runtime;
   if(item.type==='series')meta.videos=episodeVideos(item.id,details.videos);
   return {meta,cacheMaxAge:600,staleRevalidate:3600};
 }

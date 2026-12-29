@@ -5,6 +5,20 @@ const HOUR=3600000,DAY=24*HOUR;
 const validItem=item=>/^tt\d+$/.test(item?.id||'')&&['movie','series'].includes(item.type);
 const key=item=>item.type+'/'+item.id;
 const matching=(item,entry)=>validItem(item)&&entry?.id===item.id&&entry.type===item.type;
+const source=item=>'https://v3-cinemeta.strem.io/meta/'+key(item)+'.json';
+export function cleanRating(value){
+  const rating=typeof value==='number'&&Number.isFinite(value)?String(value):typeof value==='string'?value.trim():'';
+  return /^(?:[1-9](?:\.[0-9])?|10(?:\.0)?)$/.test(rating)?(rating.includes('.')?rating:rating+'.0'):undefined;
+}
+export function verifiedRating(item,entry){
+  return matching(item,entry)&&entry.sourceUrl===source(item)?cleanRating(entry.imdbRating):undefined;
+}
+export function ratingField(item,synopsis,details){
+  const left=verifiedRating(item,synopsis),right=verifiedRating(item,details);
+  const stamp=entry=>Date.parse(entry?.ratingCheckedAt||entry?.checkedAt)||0;
+  const score=right&&(!left||stamp(details)>stamp(synopsis))?right:left;
+  return score?{imdbRating:score}:{};
+}
 const cleanPlot=value=>{
   if(typeof value!=='string')return '';
   const plot=value.trim();
@@ -53,35 +67,56 @@ export async function refreshSynopses(previous={},movies=[],series=[],options={}
       if(matching(item,old)&&old.schemaVersion===1)entries[key(item)]={...old};
       const valid=entries[key(item)];
       const ttl=valid?.state==='ok'?30*DAY:valid?.state==='missing'?7*DAY:6*HOUR;
-      if(!valid||!(now-Date.parse(valid.lastAttemptAt||valid.checkedAt)<ttl))candidates.push(item);
+      const synopsisDue=!options.ratingsOnly&&(!valid||!(now-Date.parse(valid.lastAttemptAt||valid.checkedAt)<ttl));
+      const ratingTtl=valid?.ratingState==='ok'?7*DAY:valid?.ratingState==='missing'?DAY:6*HOUR;
+      const ratingDue=!valid||!(now-Date.parse(valid.ratingAttemptedAt)<ratingTtl);
+      if(synopsisDue||ratingDue)candidates.push({item,synopsisDue,ratingDue});
     }
   }
-  // A rolling bounded backfill avoids turning a display-only field into a long
-  // prerequisite for live release publication. Once filled, refresh monthly.
+  // Co-fetch ratings from the same exact-ID/type title metadata request. A rating-
+  // only migration/refetch never changes synopsis state or its refresh timestamp.
+  // Existing synopsis backfill remains first (unseen titles before seen titles).
   const max=options.limit??200;
-  const batch=candidates.sort((a,b)=>Number(Boolean(entries[key(a)]))-Number(Boolean(entries[key(b)]))).slice(0,max);
+  const priority=c=>options.ratingsOnly
+    ? Number(Boolean(entries[key(c.item)]?.ratingAttemptedAt))
+    : c.synopsisDue?Number(Boolean(entries[key(c.item)]?.lastAttemptAt||entries[key(c.item)]?.checkedAt)):2+Number(Boolean(entries[key(c.item)]?.ratingAttemptedAt));
+  const batch=candidates.sort((a,b)=>priority(a)-priority(b)).slice(0,max);
   const deadline=options.deadlineMs??180000;
   let attempted=0;
   const start=Date.now();
-  await parallelMap(batch,options.concurrency||8,async item=>{
+  await parallelMap(batch,options.concurrency||8,async ({item,synopsisDue})=>{
     if(Date.now()-start>=deadline)return;
-    const k=key(item),old=entries[k],url='https://v3-cinemeta.strem.io/meta/'+k+'.json';
+    const k=key(item),old=entries[k],url=source(item);
+    const base={schemaVersion:1,id:item.id,type:item.type,sourceUrl:url};
     attempted++;
+    let next={...(old||base)};
+    const oldScore=verifiedRating(item,old);
+    const updateRating=(entry,score,state)=>{
+      delete entry.imdbRating;delete entry.ratingCheckedAt;
+      if(score){entry.imdbRating=score;entry.ratingCheckedAt=checkedAt;}
+      else if(oldScore){entry.imdbRating=oldScore;entry.ratingCheckedAt=old.ratingCheckedAt||old.checkedAt;}
+      entry.ratingAttemptedAt=checkedAt;entry.ratingState=score?'ok':oldScore?'cached':state;
+    };
     try{
       const response=await fetcher(url,{headers:{Accept:'application/json','User-Agent':'TeluguOriginalCatalog (title synopsis metadata; no playback)'},signal:AbortSignal.timeout(12000)});
       if(!response.ok)throw Error('Synopsis metadata HTTP '+response.status);
       const {meta}=await response.json();
       if(!matching(item,meta))throw Error('Synopsis metadata identity mismatch');
-      const synopsis=cleanPlot(meta.description);
-      if(!synopsis&&cleanPlot(old?.synopsis)){
-        entries[k]={...old,state:'cached',lastAttemptAt:checkedAt,error:'Synopsis temporarily absent'};
-      }else{
-        entries[k]={schemaVersion:1,id:item.id,type:item.type,sourceUrl:url,checkedAt,lastAttemptAt:checkedAt,state:synopsis?'ok':'missing',...(synopsis?{synopsis}:{})};
+      if(synopsisDue){
+        const synopsis=cleanPlot(meta.description);
+        if(!synopsis&&cleanPlot(old?.synopsis)){
+          next={...next,state:'cached',lastAttemptAt:checkedAt,error:'Synopsis temporarily absent'};
+        }else{
+          next={...base,checkedAt,lastAttemptAt:checkedAt,state:synopsis?'ok':'missing',...(synopsis?{synopsis}:{})};
+        }
       }
+      updateRating(next,cleanRating(meta.imdbRating),'missing');
     }catch(error){
       warnings.push(k+': '+String(error.message||error).slice(0,160));
-      entries[k]={...(old||{schemaVersion:1,id:item.id,type:item.type,sourceUrl:url}),state:cleanPlot(old?.synopsis)?'cached':'unavailable',lastAttemptAt:checkedAt,error:String(error.message||error).slice(0,160)};
+      if(synopsisDue)next={...next,state:cleanPlot(old?.synopsis)?'cached':'unavailable',lastAttemptAt:checkedAt,error:String(error.message||error).slice(0,160)};
+      updateRating(next,undefined,'unavailable');
     }
+    entries[k]=next;
   });
   return {schemaVersion:1,checkedAt,entries,warnings,attempted,pending:Math.max(0,candidates.length-attempted)};
 }
