@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T10:15:24.554Z",
+  "checkedAt": "2026-12-29T10:28:06.601Z",
   "entries": {
     "tt39216427": {
       "schemaVersion": 1,
@@ -23878,65 +23878,6 @@
       "imdbRating": "9.6",
       "runtime": "24 min"
     },
-    "tt29494549": {
-      "schemaVersion": 1,
-      "id": "tt29494549",
-      "type": "series",
-      "checkedAt": "2026-12-23T14:11:46.332Z",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29494549.json",
-      "state": "cached",
-      "videos": [
-        {
-          "id": "tt29494549:1:0",
-          "title": "Online pellichupulu",
-          "season": 1,
-          "episode": 0,
-          "released": "2023-10-13T00:00:00.000Z"
-        },
-        {
-          "id": "tt29494549:1:1",
-          "title": "Online Pellichupulu",
-          "season": 1,
-          "episode": 1,
-          "released": "2023-10-13T00:00:00.000Z"
-        },
-        {
-          "id": "tt29494549:2:0",
-          "title": "Trail and Error",
-          "season": 2,
-          "episode": 0,
-          "released": "2023-10-13T00:00:00.000Z"
-        },
-        {
-          "id": "tt29494549:3:0",
-          "title": "Engineer weds Doctor",
-          "season": 3,
-          "episode": 0,
-          "released": "2023-10-13T00:00:00.000Z"
-        },
-        {
-          "id": "tt29494549:4:0",
-          "title": "Long drive",
-          "season": 4,
-          "episode": 0,
-          "released": "2023-10-13T00:00:00.000Z"
-        },
-        {
-          "id": "tt29494549:5:0",
-          "title": "Maha rani",
-          "season": 5,
-          "episode": 0,
-          "released": "2023-10-13T00:00:00.000Z"
-        }
-      ],
-      "cast": [],
-      "director": [],
-      "releaseInfo": "2023–",
-      "imdbRating": "8.1",
-      "runtime": "",
-      "lastAttemptAt": "2026-12-29T10:15:24.554Z",
-      "error": "Episode metadata identity mismatch"
-    },
     "tt18336500": {
       "schemaVersion": 1,
       "id": "tt18336500",
@@ -23971,7 +23912,7 @@
       "releaseInfo": "2022–",
       "imdbRating": "7.2",
       "runtime": "",
-      "lastAttemptAt": "2026-12-29T10:15:24.554Z",
+      "lastAttemptAt": "2026-12-29T10:28:06.601Z",
       "error": "Episode metadata identity mismatch"
     },
     "tt15151786": {
@@ -24023,7 +23964,7 @@
       "releaseInfo": "2021–",
       "imdbRating": "7.8",
       "runtime": "",
-      "lastAttemptAt": "2026-12-29T10:15:24.554Z",
+      "lastAttemptAt": "2026-12-29T10:28:06.601Z",
       "error": "Episode metadata identity mismatch"
     },
     "tt12368910": {
@@ -27043,14 +26984,73 @@
       "releaseInfo": "2018–2020",
       "imdbRating": "8.4",
       "runtime": "30 min",
-      "lastAttemptAt": "2026-12-29T10:15:24.554Z",
+      "lastAttemptAt": "2026-12-29T10:28:06.601Z",
+      "error": "Episode metadata identity mismatch"
+    },
+    "tt29494549": {
+      "schemaVersion": 1,
+      "id": "tt29494549",
+      "type": "series",
+      "checkedAt": "2026-12-23T14:11:46.332Z",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29494549.json",
+      "state": "cached",
+      "videos": [
+        {
+          "id": "tt29494549:1:0",
+          "title": "Online pellichupulu",
+          "season": 1,
+          "episode": 0,
+          "released": "2023-10-13T00:00:00.000Z"
+        },
+        {
+          "id": "tt29494549:1:1",
+          "title": "Online Pellichupulu",
+          "season": 1,
+          "episode": 1,
+          "released": "2023-10-13T00:00:00.000Z"
+        },
+        {
+          "id": "tt29494549:2:0",
+          "title": "Trail and Error",
+          "season": 2,
+          "episode": 0,
+          "released": "2023-10-13T00:00:00.000Z"
+        },
+        {
+          "id": "tt29494549:3:0",
+          "title": "Engineer weds Doctor",
+          "season": 3,
+          "episode": 0,
+          "released": "2023-10-13T00:00:00.000Z"
+        },
+        {
+          "id": "tt29494549:4:0",
+          "title": "Long drive",
+          "season": 4,
+          "episode": 0,
+          "released": "2023-10-13T00:00:00.000Z"
+        },
+        {
+          "id": "tt29494549:5:0",
+          "title": "Maha rani",
+          "season": 5,
+          "episode": 0,
+          "released": "2023-10-13T00:00:00.000Z"
+        }
+      ],
+      "cast": [],
+      "director": [],
+      "releaseInfo": "2023–",
+      "imdbRating": "8.1",
+      "runtime": "",
+      "lastAttemptAt": "2026-12-29T10:28:06.601Z",
       "error": "Episode metadata identity mismatch"
     }
   },
   "warnings": [
-    "tt29494549: Episode metadata identity mismatch",
     "tt18336500: Episode metadata identity mismatch",
     "tt15151786: Episode metadata identity mismatch",
-    "tt12368910: Episode metadata identity mismatch"
+    "tt12368910: Episode metadata identity mismatch",
+    "tt29494549: Episode metadata identity mismatch"
   ]
 }
