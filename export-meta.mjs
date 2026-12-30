@@ -5,7 +5,7 @@ import {titleMetadata} from './src/meta.mjs';
 import {displaySynopsis,synopsisEntry} from './src/synopsis.mjs';
 
 export async function exportMetadata(movies,series,details={},destination=new URL('./public/',import.meta.url),synopses={}){
-  const summary={movies:0,series:0,seriesWithEpisodes:0,episodeCount:0,missingEpisodeIds:[],cachedEpisodeIds:[],synopsisCoverage:{cinemeta:0,reviewed:0,reported_facts:0},reviewedSynopsisSources:[]};
+  const summary={movies:0,series:0,seriesWithEpisodes:0,episodeCount:0,missingEpisodeIds:[],cachedEpisodeIds:[],synopsisCoverage:{cinemeta:0,reviewed:0,reported_facts:0},reviewedSynopsisSources:[],unresolvedSynopsisIds:[]};
   for(const [type,rows,cache] of [['movie',movies.movies,movies.sourceMetadataCache],['series',series.series,series.metadataCache]]){
     const folder=new URL(`meta/${type}/`,destination);await mkdir(folder,{recursive:true});
     // Reuse the completed catalog's hosted posters instead of sending Nuvio
@@ -22,6 +22,7 @@ export async function exportMetadata(movies,series,details={},destination=new UR
       const synopsis=displaySynopsis(item,entry,cache?.[item.id]);
       summary.synopsisCoverage[synopsis.source]++;
       if(synopsis.source==='reviewed')summary.reviewedSynopsisSources.push({id:item.id,type,sourceUrl:synopsis.sourceUrl});
+      if(synopsis.source==='reported_facts')summary.unresolvedSynopsisIds.push({id:item.id,type,name:item.name});
       const payload=titleMetadata({...item,poster:posters.get(item.id)||item.poster},cache?.[item.id],details.entries?.[item.id],entry);
       await writeFile(new URL(`${item.id}.json`,folder),JSON.stringify(payload));
       summary[type==='movie'?'movies':'series']++;
