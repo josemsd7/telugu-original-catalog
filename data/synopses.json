@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T06:59:40.039Z",
+  "checkedAt": "2026-12-30T09:56:29.413Z",
   "entries": {
     "movie/tt28666886": {
       "schemaVersion": 1,
@@ -11607,12 +11607,7 @@
       "ratingState": "ok"
     }
   },
-  "warnings": [
-    "series/tt29494549: Synopsis metadata identity mismatch",
-    "series/tt18336500: Synopsis metadata identity mismatch",
-    "series/tt15151786: Synopsis metadata identity mismatch",
-    "series/tt12368910: Synopsis metadata identity mismatch"
-  ],
-  "attempted": 39,
+  "warnings": [],
+  "attempted": 0,
   "pending": 0
 }
