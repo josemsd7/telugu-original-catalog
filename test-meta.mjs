@@ -71,7 +71,7 @@ test('static meta exists for every catalog page and uses the same hosted posters
     const path=new URL(`catalog/movie/${MOVIE_ID}/skip=100.json`,destination),page=JSON.parse(await readFile(path));
     page.metas[0].poster='https://example.org/hosted-page-two.jpg';await writeFile(path,JSON.stringify(page));
     const summary=await exportMetadata(movies,series,details,destination);
-    assert.equal(summary.movies,101);assert.equal(summary.series,1);assert.equal(summary.episodeCount,1);
+    assert.equal(summary.movies,101);assert.equal(summary.series,1);assert.equal(summary.episodeCount,1);assert.equal(summary.unresolvedSynopsisIds.length,102);assert.ok(summary.unresolvedSynopsisIds.some(x=>x.id===show.id&&x.type==='series'));
     const exported=JSON.parse(await readFile(new URL('manifest.json',destination)));
     const resource=exported.resources.find(x=>x.name==='meta');assert.deepEqual(resource.idPrefixes,['tt']);
     for(const item of [...movies.movies,...series.series]){
@@ -200,4 +200,27 @@ test('movie and series previews and title details share native rating while unra
       if(item.type==='series')assert.equal(meta.videos[0].id,show.id+':1:1');
     }
   }finally{await rm(dir,{recursive:true,force:true});}
+});
+
+test('reviewed synopsis fallback handles approved movie aliases and exact-ID series with missing cached credits',()=>{
+  const film={id:'tt11773426',type:'movie',name:'Kingdom',releaseInfo:'2025',links:[{url:'https://www.netflix.com/in/title/81678097'}]};
+  const identity={id:film.id,type:film.type,name:'Vd12',year:'2025',cast:['Vijay Deverakonda'],directors:['Gowtam Tinnanuri']};
+  assert.equal(displaySynopsis(film,{},identity).source,'reviewed');
+  assert.equal(displaySynopsis({...film,links:[]},{},identity).source,'reported_facts');
+  assert.equal(displaySynopsis(film,{}, {...identity,directors:['Wrong director']}).source,'reported_facts');
+  assert.equal(displaySynopsis(film,{id:film.id,type:film.type,synopsis:'Telugu OTT release reported for 2025-08-27.'},identity).source,'reviewed');
+  const show={id:'tt15151786',type:'series',name:'Tharagathi Gadhi Daati',releaseInfo:'2021–'};
+  const showIdentity={id:show.id,type:show.type,name:show.name,year:'2021',cast:[]};
+  assert.equal(displaySynopsis(show,{},showIdentity).source,'reviewed');
+  for(const incorrect of [{...showIdentity,id:'tt9999999'},{...showIdentity,type:'movie'},{...showIdentity,year:'2022'},{...showIdentity,name:'Other show'},{...showIdentity,cast:['Unrelated actor']}])assert.equal(displaySynopsis(show,{},incorrect).source,'reported_facts');
+  assert.equal(displaySynopsis(show,{id:show.id,type:show.type,synopsis:'A valid updated plot description from Cinemeta.'},showIdentity).source,'cinemeta');
+});
+
+test('a previously missing Cinemeta plot is retried after one day even when IMDb rating is fresh',async()=>{
+  const now=Date.parse('2026-12-30T10:00:00Z'),before=new Date(now-25*3600000).toISOString(),current=new Date(now).toISOString();
+  const item={id:'tt1234567',type:'movie',name:'Test film'};
+  const previous={entries:{['movie/'+item.id]:{id:item.id,type:item.type,schemaVersion:1,state:'missing',checkedAt:before,lastAttemptAt:before,ratingState:'ok',ratingAttemptedAt:current}}};
+  let calls=0;
+  const later=await refreshSynopses(previous,[item],[],{now,fetcher:async()=>{calls++;return Response.json({meta:{id:item.id,type:item.type,description:'A genuine plot now provided for this movie.'}});}});
+  assert.equal(calls,1);assert.equal(later.entries['movie/'+item.id].synopsis,'A genuine plot now provided for this movie.');
 });
