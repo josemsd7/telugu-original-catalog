@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T19:49:16.701Z",
+  "checkedAt": "2026-12-31T07:00:38.395Z",
   "entries": {
+    "movie/tt43731538": {
+      "schemaVersion": 1,
+      "id": "tt43731538",
+      "type": "movie",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43731538.json",
+      "checkedAt": "2026-12-30T19:49:16.701Z",
+      "lastAttemptAt": "2026-12-30T19:49:16.701Z",
+      "state": "ok",
+      "synopsis": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
+      "imdbRating": "9.1",
+      "ratingCheckedAt": "2026-12-30T19:49:16.701Z",
+      "ratingAttemptedAt": "2026-12-30T19:49:16.701Z",
+      "ratingState": "ok"
+    },
     "series/tt39216427": {
       "schemaVersion": 1,
       "id": "tt39216427",
@@ -13,6 +27,20 @@
       "synopsis": "A widow discovers her late husband's secret drug empire and must navigate the criminal underworld to protect her children, transforming from homemaker to ruthless leader.",
       "ratingAttemptedAt": "2026-12-30T19:49:16.701Z",
       "ratingState": "missing"
+    },
+    "movie/tt39674554": {
+      "schemaVersion": 1,
+      "id": "tt39674554",
+      "type": "movie",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39674554.json",
+      "checkedAt": "2026-12-30T19:49:16.701Z",
+      "lastAttemptAt": "2026-12-30T19:49:16.701Z",
+      "state": "ok",
+      "synopsis": "Sanju's journey from childhood to adulthood takes an emotional turn when he meets a young woman named Sahaa, whose presence awakens nostalgic memories from his past.",
+      "imdbRating": "8.3",
+      "ratingCheckedAt": "2026-12-30T19:49:16.701Z",
+      "ratingAttemptedAt": "2026-12-30T19:49:16.701Z",
+      "ratingState": "ok"
     },
     "series/tt50276390": {
       "schemaVersion": 1,
@@ -1480,9 +1508,9 @@
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29494549.json",
       "state": "unavailable",
-      "lastAttemptAt": "2026-12-30T19:49:16.701Z",
+      "lastAttemptAt": "2026-12-31T07:00:38.395Z",
       "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2026-12-30T19:49:16.701Z",
+      "ratingAttemptedAt": "2026-12-31T07:00:38.395Z",
       "ratingState": "unavailable"
     },
     "movie/tt42643672": {
@@ -2145,9 +2173,9 @@
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt18336500.json",
       "state": "unavailable",
-      "lastAttemptAt": "2026-12-30T19:49:16.701Z",
+      "lastAttemptAt": "2026-12-31T07:00:38.395Z",
       "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2026-12-30T19:49:16.701Z",
+      "ratingAttemptedAt": "2026-12-31T07:00:38.395Z",
       "ratingState": "unavailable"
     },
     "movie/tt39286108": {
@@ -2308,9 +2336,9 @@
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15151786.json",
       "state": "unavailable",
-      "lastAttemptAt": "2026-12-30T19:49:16.701Z",
+      "lastAttemptAt": "2026-12-31T07:00:38.395Z",
       "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2026-12-30T19:49:16.701Z",
+      "ratingAttemptedAt": "2026-12-31T07:00:38.395Z",
       "ratingState": "unavailable"
     },
     "movie/tt43349994": {
@@ -2966,9 +2994,9 @@
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12368910.json",
       "state": "unavailable",
-      "lastAttemptAt": "2026-12-30T19:49:16.701Z",
+      "lastAttemptAt": "2026-12-31T07:00:38.395Z",
       "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2026-12-30T19:49:16.701Z",
+      "ratingAttemptedAt": "2026-12-31T07:00:38.395Z",
       "ratingState": "unavailable"
     },
     "movie/tt14338246": {
@@ -8565,7 +8593,7 @@
       "lastAttemptAt": "2026-12-29T20:17:34.229Z",
       "state": "ok",
       "synopsis": "Radha, a blind guy meets Krishna when things are not fine in their lives. Radha hides his disability to Krishna and faces a lot of problems.",
-      "ratingAttemptedAt": "2026-12-29T20:17:34.229Z",
+      "ratingAttemptedAt": "2026-12-31T07:00:38.395Z",
       "ratingState": "missing"
     },
     "movie/tt26743568": {
@@ -11605,42 +11633,14 @@
       "ratingCheckedAt": "2026-12-30T06:59:40.039Z",
       "ratingAttemptedAt": "2026-12-30T06:59:40.039Z",
       "ratingState": "ok"
-    },
-    "movie/tt43731538": {
-      "schemaVersion": 1,
-      "id": "tt43731538",
-      "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43731538.json",
-      "checkedAt": "2026-12-30T19:49:16.701Z",
-      "lastAttemptAt": "2026-12-30T19:49:16.701Z",
-      "state": "ok",
-      "synopsis": "Krishna writes edgy and raunchy books under his wife Rukmini's name as a pseudonym, concealing his identity as the true author behind the provocative novels.",
-      "imdbRating": "9.1",
-      "ratingCheckedAt": "2026-12-30T19:49:16.701Z",
-      "ratingAttemptedAt": "2026-12-30T19:49:16.701Z",
-      "ratingState": "ok"
-    },
-    "movie/tt39674554": {
-      "schemaVersion": 1,
-      "id": "tt39674554",
-      "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39674554.json",
-      "checkedAt": "2026-12-30T19:49:16.701Z",
-      "lastAttemptAt": "2026-12-30T19:49:16.701Z",
-      "state": "ok",
-      "synopsis": "Sanju's journey from childhood to adulthood takes an emotional turn when he meets a young woman named Sahaa, whose presence awakens nostalgic memories from his past.",
-      "imdbRating": "8.3",
-      "ratingCheckedAt": "2026-12-30T19:49:16.701Z",
-      "ratingAttemptedAt": "2026-12-30T19:49:16.701Z",
-      "ratingState": "ok"
     }
   },
   "warnings": [
     "series/tt29494549: Synopsis metadata identity mismatch",
+    "series/tt12368910: Synopsis metadata identity mismatch",
     "series/tt18336500: Synopsis metadata identity mismatch",
-    "series/tt15151786: Synopsis metadata identity mismatch",
-    "series/tt12368910: Synopsis metadata identity mismatch"
+    "series/tt15151786: Synopsis metadata identity mismatch"
   ],
-  "attempted": 40,
+  "attempted": 5,
   "pending": 0
 }
