@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T07:25:28.504Z",
+  "checkedAt": "2027-01-01T20:14:03.681Z",
   "entries": {
     "movie/tt43731538": {
       "schemaVersion": 1,
@@ -25,7 +25,7 @@
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
       "synopsis": "A widow discovers her late husband's secret drug empire and must navigate the criminal underworld to protect her children, transforming from homemaker to ruthless leader.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt50986746": {
@@ -89,10 +89,10 @@
       "id": "tt28666886",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt28666886.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "series/tt50089775": {
@@ -142,10 +142,10 @@
       "id": "tt33044571",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt33044571.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "series/tt39216437": {
@@ -171,7 +171,7 @@
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
       "synopsis": "When a carefree young man meets an independent woman carrying emotional scars, their playful banter soon blossoms into love. As misunderstandings and past baggage test their bond, music, patience, and mutual support help them heal and build lasting trust.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "series/tt48242205": {
@@ -211,7 +211,7 @@
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
       "synopsis": "Jai, Siri, and Mani three inseparable friends join forces with Mythili (an aspiring filmmaker) to create a demo film that could make her dreams a reality with Jai reluctantly stepping into the lead role. When financial setbacks and misunderstandings threaten both the film and their friendship, they reunite to complete the project, discovering the true power of friendship, resilience, and believing in each other.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt35279341": {
@@ -503,7 +503,7 @@
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
       "synopsis": "Some doors should never be opened.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "series/tt43620256": {
@@ -599,7 +599,7 @@
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
       "synopsis": "Ten couples face relationship trials in a villa through challenges and truth sessions. Weekly tests reveal their authentic bonds. The most genuine, resilient pair wins this ultimate love challenge.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt36915004": {
@@ -691,10 +691,10 @@
       "id": "tt32324552",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt32324552.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "series/tt37443874": {
@@ -716,10 +716,10 @@
       "id": "tt52922878",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt52922878.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "series/tt31925699": {
@@ -941,7 +941,7 @@
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
       "synopsis": "In 1980s Secunderabad, a marginalized tribe battles discrimination and fights for citizenship under an unexpected leader's guidance, challenging systemic oppression.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "series/tt31914057": {
@@ -1275,7 +1275,7 @@
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
       "synopsis": "Follows an alcohol-addicted father with a violent past who lives peacefully with his daughter beside a waterfall and decides to take Ayyappa Deeksha at her request.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "series/tt31577377": {
@@ -1508,9 +1508,9 @@
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29494549.json",
       "state": "unavailable",
-      "lastAttemptAt": "2027-01-01T07:25:28.504Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2027-01-01T07:25:28.504Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "unavailable"
     },
     "movie/tt42643672": {
@@ -1942,7 +1942,7 @@
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
       "synopsis": "Through both her moments of fear and bravery, a woman discovers that embracing her vulnerabilities is as vital to her inner strength as facing challenges head-on.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "series/tt21617580": {
@@ -1996,7 +1996,7 @@
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
       "synopsis": "In 1980s rural Andhra Pradesh, A spirited villager unites his community through sports to defend their pride against a powerful rival.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "series/tt21267508": {
@@ -2173,9 +2173,9 @@
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt18336500.json",
       "state": "unavailable",
-      "lastAttemptAt": "2027-01-01T07:25:28.504Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2027-01-01T07:25:28.504Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "unavailable"
     },
     "movie/tt39286108": {
@@ -2285,7 +2285,7 @@
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
       "synopsis": "Yash loves his daughter, Khushi, but fails to express himself. Vedaswini adores the kid, which makes Yash envy her. Can Khushi bring these lonely hearts closer?",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt43489265": {
@@ -2336,9 +2336,9 @@
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15151786.json",
       "state": "unavailable",
-      "lastAttemptAt": "2027-01-01T07:25:28.504Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2027-01-01T07:25:28.504Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "unavailable"
     },
     "movie/tt43349994": {
@@ -2364,7 +2364,7 @@
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
       "synopsis": "Kundana vows revenge on the Kanakamedala family for unfairly usurping the ‘Samanthakamani Haaram, an exquisite piece of jewellery crafted by Kundanas father.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt35992024": {
@@ -2694,10 +2694,10 @@
       "id": "tt12363422",
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12363422.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt41526046": {
@@ -2779,7 +2779,7 @@
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
       "synopsis": "Girija, a pure hearted village girl gets deserted by her money-minded husband Akash. But circumstances force her into Kalyan's house as his dead wife Sirisha, due to their uncanny ...",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt36451817": {
@@ -2917,7 +2917,7 @@
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
       "synopsis": "Rendu Rellu Aaru is an amusing story about two young married women, Chitra and Krishna who decide to swap bodies for a brief time, in order to resolve their problems.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt40744793": {
@@ -2957,7 +2957,7 @@
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
       "synopsis": "A young escort is lured to a farmhouse and brutally assaulted by a gang. Left for dead, she survives and, the next day, rises in a drug-fueled rage to exact violent revenge. A raw story of trauma and retribution.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "series/tt9025352": {
@@ -3399,10 +3399,10 @@
       "id": "tt28629017",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt28629017.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt37803534": {
@@ -3928,10 +3928,10 @@
       "id": "tt27881494",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt27881494.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt38589147": {
@@ -3999,7 +3999,7 @@
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
       "synopsis": "After vanishing from Mumbai's underworld for a decade, mob boss Ojas Gambheera resurfaces seeking vengeance against rival crime lords.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt36242375": {
@@ -4067,7 +4067,7 @@
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
       "synopsis": "A warrior is tasked with the protection nine sacred scriptures that can turn any mortal into a deity.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt34479177": {
@@ -4229,10 +4229,10 @@
       "id": "tt11773426",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt11773426.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt37501723": {
@@ -4506,12 +4506,12 @@
       "id": "tt31711509",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt31711509.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
       "imdbRating": "6.7",
-      "ratingCheckedAt": "2026-12-31T20:06:27.050Z",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingCheckedAt": "2027-01-01T20:14:03.681Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "ok"
     },
     "movie/tt36591293": {
@@ -5195,7 +5195,7 @@
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
       "synopsis": "Adi Oka Idile is about a group of friends who grew up together in the same colony and their respective life journeys.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt34383227": {
@@ -5459,7 +5459,7 @@
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
       "synopsis": "When a single women and her boy friend reach in a small town, she begins to discover her connection to a ghost and the secret legacy her grandfather left behind",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt28258888": {
@@ -5625,7 +5625,7 @@
       "lastAttemptAt": "2026-12-29T10:28:06.905Z",
       "state": "ok",
       "synopsis": "Janaka Aithe Ganaka is a Telugu movie starring Suhas, Sangeerthana, Venalla Kishore and Rajendra Prasad in prominent roles. It is written and directed by Sandeep Reddy Bandla.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt33291011": {
@@ -5661,10 +5661,10 @@
       "id": "tt28630710",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt28630710.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt32424592": {
@@ -5868,12 +5868,12 @@
       "id": "tt32089590",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt32089590.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
       "imdbRating": "7.4",
-      "ratingCheckedAt": "2026-12-31T20:06:27.050Z",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingCheckedAt": "2027-01-01T20:14:03.681Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "ok"
     },
     "movie/tt32750432": {
@@ -7323,12 +7323,12 @@
       "id": "tt24227752",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt24227752.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
       "imdbRating": "6.1",
-      "ratingCheckedAt": "2026-12-31T20:06:27.050Z",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingCheckedAt": "2027-01-01T20:14:03.681Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "ok"
     },
     "movie/tt13927994": {
@@ -7378,12 +7378,12 @@
       "id": "tt17493810",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt17493810.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
       "imdbRating": "5.8",
-      "ratingCheckedAt": "2026-12-31T20:06:27.050Z",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingCheckedAt": "2027-01-01T20:14:03.681Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "ok"
     },
     "movie/tt29606533": {
@@ -7815,7 +7815,7 @@
       "lastAttemptAt": "2026-12-29T10:28:06.905Z",
       "state": "ok",
       "synopsis": "Groom Satya, gets to know that his wife is not a virgin on his first night. Will he accept his wife or not?",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "missing"
     },
     "movie/tt21652524": {
@@ -8215,12 +8215,12 @@
       "id": "tt21983580",
       "type": "movie",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt21983580.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "checkedAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
       "state": "missing",
       "imdbRating": "7.8",
-      "ratingCheckedAt": "2026-12-31T20:06:27.050Z",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingCheckedAt": "2027-01-01T20:14:03.681Z",
+      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
       "ratingState": "ok"
     },
     "movie/tt27350100": {
@@ -11639,10 +11639,10 @@
     }
   },
   "warnings": [
-    "series/tt29494549: Synopsis metadata identity mismatch",
     "series/tt15151786: Synopsis metadata identity mismatch",
+    "series/tt29494549: Synopsis metadata identity mismatch",
     "series/tt18336500: Synopsis metadata identity mismatch"
   ],
-  "attempted": 5,
+  "attempted": 37,
   "pending": 0
 }
