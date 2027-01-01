@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T20:06:27.050Z",
+  "checkedAt": "2027-01-01T07:25:28.504Z",
   "entries": {
     "movie/tt43731538": {
       "schemaVersion": 1,
@@ -27,6 +27,20 @@
       "synopsis": "A widow discovers her late husband's secret drug empire and must navigate the criminal underworld to protect her children, transforming from homemaker to ruthless leader.",
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
+    },
+    "movie/tt50986746": {
+      "schemaVersion": 1,
+      "id": "tt50986746",
+      "type": "movie",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt50986746.json",
+      "checkedAt": "2026-12-31T20:06:27.050Z",
+      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "state": "ok",
+      "synopsis": "Bala, a young village electrician living a simple life, embarks on an extraordinary journey of love, fantasy, comedy, adventure, and mystery. Strange events tie his family's past to his village's future, bringing unimaginable challenges.",
+      "imdbRating": "9.5",
+      "ratingCheckedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingState": "ok"
     },
     "series/tt50276390": {
       "schemaVersion": 1,
@@ -174,16 +188,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt47656914": {
+    "movie/tt37501891": {
       "schemaVersion": 1,
-      "id": "tt47656914",
+      "id": "tt37501891",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt47656914.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37501891.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A rogue scientist's pursuit of a groundbreaking discovery creates a world where artificial intelligence clashes with human emotions, revealing a mysterious connection between an ordinary woman and an advanced robot.",
-      "imdbRating": "9.1",
+      "synopsis": "After their second film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams.",
+      "imdbRating": "6.7",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -200,16 +214,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "movie/tt37501891": {
+    "movie/tt35279341": {
       "schemaVersion": 1,
-      "id": "tt37501891",
+      "id": "tt35279341",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37501891.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt35279341.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "After their second film flops, four friends reunite to make another, but clashing egos and mounting responsibilities threaten their friendship and dreams.",
-      "imdbRating": "6.7",
+      "synopsis": "Fire Star Yagna, a fading movie star, invites the three most influential people from his past to his house, only to declare that they are figments of his imagination. Determined to eliminate them and restore his crumbling reality, Yagna enters a psychological battle of wit, fear, and existential dread. The lines between truth and delusion blur forcing him to confront his own sanity.",
+      "imdbRating": "7.3",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -228,16 +242,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt35279341": {
+    "movie/tt33056753": {
       "schemaVersion": 1,
-      "id": "tt35279341",
+      "id": "tt33056753",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt35279341.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt33056753.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Fire Star Yagna, a fading movie star, invites the three most influential people from his past to his house, only to declare that they are figments of his imagination. Determined to eliminate them and restore his crumbling reality, Yagna enters a psychological battle of wit, fear, and existential dread. The lines between truth and delusion blur forcing him to confront his own sanity.",
-      "imdbRating": "7.3",
+      "synopsis": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+      "imdbRating": "6.1",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -256,16 +270,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt33056753": {
+    "movie/tt43738410": {
       "schemaVersion": 1,
-      "id": "tt33056753",
+      "id": "tt43738410",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt33056753.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43738410.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
-      "imdbRating": "6.1",
+      "synopsis": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions.",
+      "imdbRating": "7.9",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -284,34 +298,6 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt43738410": {
-      "schemaVersion": 1,
-      "id": "tt43738410",
-      "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43738410.json",
-      "checkedAt": "2026-12-29T10:11:00.029Z",
-      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
-      "state": "ok",
-      "synopsis": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions.",
-      "imdbRating": "7.9",
-      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
-      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
-      "ratingState": "ok"
-    },
-    "series/tt43715856": {
-      "schemaVersion": 1,
-      "id": "tt43715856",
-      "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43715856.json",
-      "checkedAt": "2026-12-29T10:11:00.029Z",
-      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
-      "state": "ok",
-      "synopsis": "A father burns himself alive outside the Hyderabad High Court, demanding justice for his missing daughter, Sameera. When the system moves on and forgets, one question remains.Did Sameera ever exist? A forgotten lawyer, Parshuram, is forced out of self imposed exile to fight for the answer.",
-      "imdbRating": "7.7",
-      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
-      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
-      "ratingState": "ok"
-    },
     "movie/tt44535987": {
       "schemaVersion": 1,
       "id": "tt44535987",
@@ -326,16 +312,16 @@
       "ratingAttemptedAt": "2026-12-29T20:17:34.229Z",
       "ratingState": "ok"
     },
-    "series/tt43490036": {
+    "series/tt43715856": {
       "schemaVersion": 1,
-      "id": "tt43490036",
+      "id": "tt43715856",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43490036.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43715856.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Second Marriage is an emotional romantic comedy about two beautifully imperfect people who give marriage another chance. Packed with quirky humor, heartfelt emotions, and relatable moments, the series feels like a warm hug.",
-      "imdbRating": "7.9",
+      "synopsis": "A father burns himself alive outside the Hyderabad High Court, demanding justice for his missing daughter, Sameera. When the system moves on and forgets, one question remains.Did Sameera ever exist? A forgotten lawyer, Parshuram, is forced out of self imposed exile to fight for the answer.",
+      "imdbRating": "7.7",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -354,16 +340,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt43709931": {
+    "series/tt43490036": {
       "schemaVersion": 1,
-      "id": "tt43709931",
+      "id": "tt43490036",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43709931.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43490036.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A dramatization of one of India's largest tech scams, where millions of buyers were deceived by the promise of an impossibly cheap phone, leading to a nationwide fraud.",
-      "imdbRating": "8.4",
+      "synopsis": "Second Marriage is an emotional romantic comedy about two beautifully imperfect people who give marriage another chance. Packed with quirky humor, heartfelt emotions, and relatable moments, the series feels like a warm hug.",
+      "imdbRating": "7.9",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -382,16 +368,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt43632572": {
+    "series/tt43709931": {
       "schemaVersion": 1,
-      "id": "tt43632572",
+      "id": "tt43709931",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43632572.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43709931.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "After an accident wipes his memory just days before his wedding, Santosh forgets his entire life and his love for Vaishali.",
-      "imdbRating": "8.1",
+      "synopsis": "A dramatization of one of India's largest tech scams, where millions of buyers were deceived by the promise of an impossibly cheap phone, leading to a nationwide fraud.",
+      "imdbRating": "8.4",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -410,16 +396,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt43618325": {
+    "series/tt43632572": {
       "schemaVersion": 1,
-      "id": "tt43618325",
+      "id": "tt43632572",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43618325.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43632572.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A city woman challenges a village’s deadly superstitions, uncovering deep crimes behind local myths.",
-      "imdbRating": "5.4",
+      "synopsis": "After an accident wipes his memory just days before his wedding, Santosh forgets his entire life and his love for Vaishali.",
+      "imdbRating": "8.1",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -438,16 +424,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt40857820": {
+    "series/tt43618325": {
       "schemaVersion": 1,
-      "id": "tt40857820",
+      "id": "tt43618325",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt40857820.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43618325.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Set in the 1990s, in the ruthless port town of Isakapatnam, three forces collide—a woman driven by justice, a henchman torn by loyalty, and a common man hungry for revenge—each closing in on the empire built by the port’s most powerful man, Naidu.",
-      "imdbRating": "7.9",
+      "synopsis": "A city woman challenges a village’s deadly superstitions, uncovering deep crimes behind local myths.",
+      "imdbRating": "5.4",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -466,16 +452,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt31989291": {
+    "series/tt40857820": {
       "schemaVersion": 1,
-      "id": "tt31989291",
+      "id": "tt40857820",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31989291.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt40857820.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "An unlucky teacher is assigned to teach sex ed in a hostile village. Can he balance this secret while chasing his dreams and saving his relationship?",
-      "imdbRating": "7.3",
+      "synopsis": "Set in the 1990s, in the ruthless port town of Isakapatnam, three forces collide—a woman driven by justice, a henchman torn by loyalty, and a common man hungry for revenge—each closing in on the empire built by the port’s most powerful man, Naidu.",
+      "imdbRating": "7.9",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -494,16 +480,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt43620256": {
+    "series/tt31989291": {
       "schemaVersion": 1,
-      "id": "tt43620256",
+      "id": "tt31989291",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43620256.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31989291.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "From production setbacks to financial crises, the \"Baahubali\" cast and crew recount the demanding journey behind the beloved epic film series.",
-      "imdbRating": "8.2",
+      "synopsis": "An unlucky teacher is assigned to teach sex ed in a hostile village. Can he balance this secret while chasing his dreams and saving his relationship?",
+      "imdbRating": "7.3",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -520,16 +506,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "series/tt42656754": {
+    "series/tt43620256": {
       "schemaVersion": 1,
-      "id": "tt42656754",
+      "id": "tt43620256",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt42656754.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt43620256.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "When a village’s star rooster vanishes, clueless cops Ravi and Mohan take the lead to solve the case. What starts as a hilarious search leads them to a conspiracy that threatens the entire community.",
-      "imdbRating": "6.6",
+      "synopsis": "From production setbacks to financial crises, the \"Baahubali\" cast and crew recount the demanding journey behind the beloved epic film series.",
+      "imdbRating": "8.2",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -548,16 +534,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt40600219": {
+    "series/tt42656754": {
       "schemaVersion": 1,
-      "id": "tt40600219",
+      "id": "tt42656754",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt40600219.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt42656754.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "An old mansion has a history. Something terrible happens when people mess with a statue. This causes a shock. People get scared. They start finding out hidden secrets and lies. When they finally know the truth, will it make things better or make things worse forever?",
-      "imdbRating": "6.1",
+      "synopsis": "When a village’s star rooster vanishes, clueless cops Ravi and Mohan take the lead to solve the case. What starts as a hilarious search leads them to a conspiracy that threatens the entire community.",
+      "imdbRating": "6.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -576,6 +562,34 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
+    "series/tt40600219": {
+      "schemaVersion": 1,
+      "id": "tt40600219",
+      "type": "series",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt40600219.json",
+      "checkedAt": "2026-12-29T10:11:00.029Z",
+      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
+      "state": "ok",
+      "synopsis": "An old mansion has a history. Something terrible happens when people mess with a statue. This causes a shock. People get scared. They start finding out hidden secrets and lies. When they finally know the truth, will it make things better or make things worse forever?",
+      "imdbRating": "6.1",
+      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
+      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
+      "ratingState": "ok"
+    },
+    "movie/tt39378361": {
+      "schemaVersion": 1,
+      "id": "tt39378361",
+      "type": "movie",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39378361.json",
+      "checkedAt": "2026-12-29T10:11:00.029Z",
+      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
+      "state": "ok",
+      "synopsis": "Mayookha, a young professional living alone in a urban city. When a string of brutal murders rocks the city, targeting single women . She starts noticing strange occurrences around her apartment. She's convinced she's the next target.",
+      "imdbRating": "7.0",
+      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
+      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
+      "ratingState": "ok"
+    },
     "series/tt39221022": {
       "schemaVersion": 1,
       "id": "tt39221022",
@@ -588,16 +602,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "movie/tt39378361": {
+    "movie/tt36915004": {
       "schemaVersion": 1,
-      "id": "tt39378361",
+      "id": "tt36915004",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39378361.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt36915004.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Mayookha, a young professional living alone in a urban city. When a string of brutal murders rocks the city, targeting single women . She starts noticing strange occurrences around her apartment. She's convinced she's the next target.",
-      "imdbRating": "7.0",
+      "synopsis": "A group of young boys head to a party expecting a night of fun, but soon discover the reality is far darker than they imagined. What starts as excitement spirals into terror, pushing them into a brutal fight for survival.",
+      "imdbRating": "4.2",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -616,16 +630,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt36915004": {
+    "movie/tt41740111": {
       "schemaVersion": 1,
-      "id": "tt36915004",
+      "id": "tt41740111",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt36915004.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt41740111.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A group of young boys head to a party expecting a night of fun, but soon discover the reality is far darker than they imagined. What starts as excitement spirals into terror, pushing them into a brutal fight for survival.",
-      "imdbRating": "4.2",
+      "synopsis": "A young man named Chiru, born with dextrocardia-a rare condition where his heart is on the right side of his chest faces struggles and challenges as he works to overcome his condition and achieve his goals.",
+      "imdbRating": "4.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -644,16 +658,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt41740111": {
+    "movie/tt42655940": {
       "schemaVersion": 1,
-      "id": "tt41740111",
+      "id": "tt42655940",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt41740111.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt42655940.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A young man named Chiru, born with dextrocardia-a rare condition where his heart is on the right side of his chest faces struggles and challenges as he works to overcome his condition and achieve his goals.",
-      "imdbRating": "4.6",
+      "synopsis": "Seven women from different generations leave their daily routines behind for a spontaneous getaway that sparks a journey of friendship and self-discovery.",
+      "imdbRating": "7.7",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -672,19 +686,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt42655940": {
+    "movie/tt32324552": {
       "schemaVersion": 1,
-      "id": "tt42655940",
+      "id": "tt32324552",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt42655940.json",
-      "checkedAt": "2026-12-29T10:11:00.029Z",
-      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
-      "state": "ok",
-      "synopsis": "Seven women from different generations leave their daily routines behind for a spontaneous getaway that sparks a journey of friendship and self-discovery.",
-      "imdbRating": "7.7",
-      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
-      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
-      "ratingState": "ok"
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt32324552.json",
+      "checkedAt": "2026-12-31T20:06:27.050Z",
+      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "state": "missing",
+      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingState": "missing"
     },
     "series/tt37443874": {
       "schemaVersion": 1,
@@ -700,11 +711,11 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt32324552": {
+    "movie/tt52922878": {
       "schemaVersion": 1,
-      "id": "tt32324552",
+      "id": "tt52922878",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt32324552.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt52922878.json",
       "checkedAt": "2026-12-31T20:06:27.050Z",
       "lastAttemptAt": "2026-12-31T20:06:27.050Z",
       "state": "missing",
@@ -725,31 +736,6 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt52922878": {
-      "schemaVersion": 1,
-      "id": "tt52922878",
-      "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt52922878.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
-      "state": "missing",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
-      "ratingState": "missing"
-    },
-    "series/tt36600023": {
-      "schemaVersion": 1,
-      "id": "tt36600023",
-      "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt36600023.json",
-      "checkedAt": "2026-12-29T10:11:00.029Z",
-      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
-      "state": "ok",
-      "synopsis": "Mayasabha is a period political drama set in Mid 70s Andhra Pradesh. Krishnama Naidu, an idealistic student leader and a charismatic MS Rami Reddy wade into the world of Andhra politics. As they turn thick friends, they strive to use politics as a means to achieve public good. But caste fault lines erupt, loyalties are tested and their bond is pushed to the brink. Will their friendship sustain the brutal ascent of power where there is place for only one at the summit?",
-      "imdbRating": "8.9",
-      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
-      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
-      "ratingState": "ok"
-    },
     "movie/tt41221277": {
       "schemaVersion": 1,
       "id": "tt41221277",
@@ -764,16 +750,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt37356230": {
+    "series/tt36600023": {
       "schemaVersion": 1,
-      "id": "tt37356230",
+      "id": "tt36600023",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt37356230.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt36600023.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Three boys. One elite college. A system that demands perfection. Arjun, Imran, and Raju come from different worlds but share one secret: they don’t want to be here. As rebellion sparks friendship, their bond deepens amid pressure, heartbreak, and identity struggles. Guided by a radical teacher with a troubled past, they must decide who they truly are—beyond marks and expectations.",
-      "imdbRating": "6.4",
+      "synopsis": "Mayasabha is a period political drama set in Mid 70s Andhra Pradesh. Krishnama Naidu, an idealistic student leader and a charismatic MS Rami Reddy wade into the world of Andhra politics. As they turn thick friends, they strive to use politics as a means to achieve public good. But caste fault lines erupt, loyalties are tested and their bond is pushed to the brink. Will their friendship sustain the brutal ascent of power where there is place for only one at the summit?",
+      "imdbRating": "8.9",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -792,16 +778,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt37353853": {
+    "series/tt37356230": {
       "schemaVersion": 1,
-      "id": "tt37353853",
+      "id": "tt37356230",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt37353853.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt37356230.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Set in the 1980s in the remote and fear-stricken, eerie village of Viraatapalem, which faces a strange chilling curse – every bride dies mysteriously on her wedding day, halting marriages for over a decade. A determined police constable refuses to believe this superstition and, along with a reformed convict, begins to unearth shocking secrets the villagers want hidden.",
-      "imdbRating": "5.8",
+      "synopsis": "Three boys. One elite college. A system that demands perfection. Arjun, Imran, and Raju come from different worlds but share one secret: they don’t want to be here. As rebellion sparks friendship, their bond deepens amid pressure, heartbreak, and identity struggles. Guided by a radical teacher with a troubled past, they must decide who they truly are—beyond marks and expectations.",
+      "imdbRating": "6.4",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -820,16 +806,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt36912840": {
+    "series/tt37353853": {
       "schemaVersion": 1,
-      "id": "tt36912840",
+      "id": "tt37353853",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt36912840.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt37353853.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Devika, a compassionate and grounded music teacher living a seemingly ordinary life, is engaged to an insecured and possessive Jaggu. Meanwhile, she bumps into a stranger Danny and his arrival begins to shift Devika's world, leading her down an unforeseen path of self-discovery and unexpected connections.",
-      "imdbRating": "8.7",
+      "synopsis": "Set in the 1980s in the remote and fear-stricken, eerie village of Viraatapalem, which faces a strange chilling curse – every bride dies mysteriously on her wedding day, halting marriages for over a decade. A determined police constable refuses to believe this superstition and, along with a reformed convict, begins to unearth shocking secrets the villagers want hidden.",
+      "imdbRating": "5.8",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -848,16 +834,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt35977284": {
+    "series/tt36912840": {
       "schemaVersion": 1,
-      "id": "tt35977284",
+      "id": "tt36912840",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt35977284.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt36912840.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A filmmaker revisits his hometown, remembering childhood moments that shaped him - first love, lasting friendships, his initial plane ride, and early heartaches that influenced who he became.",
-      "imdbRating": "6.1",
+      "synopsis": "Devika, a compassionate and grounded music teacher living a seemingly ordinary life, is engaged to an insecured and possessive Jaggu. Meanwhile, she bumps into a stranger Danny and his arrival begins to shift Devika's world, leading her down an unforeseen path of self-discovery and unexpected connections.",
+      "imdbRating": "8.7",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -876,16 +862,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt36238306": {
+    "series/tt35977284": {
       "schemaVersion": 1,
-      "id": "tt36238306",
+      "id": "tt35977284",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt36238306.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt35977284.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A guy whose touch has supernatural abilities builds a team to solve complex cases, unaware they're being hunted by an enigmatic murderer.",
-      "imdbRating": "4.8",
+      "synopsis": "A filmmaker revisits his hometown, remembering childhood moments that shaped him - first love, lasting friendships, his initial plane ride, and early heartaches that influenced who he became.",
+      "imdbRating": "6.1",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -904,16 +890,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt35465105": {
+    "series/tt36238306": {
       "schemaVersion": 1,
-      "id": "tt35465105",
+      "id": "tt36238306",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt35465105.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt36238306.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Two families become entangled in revenge, greed, and payback. Rising tensions unearth buried secrets that impact multiple lives.",
-      "imdbRating": "7.6",
+      "synopsis": "A guy whose touch has supernatural abilities builds a team to solve complex cases, unaware they're being hunted by an enigmatic murderer.",
+      "imdbRating": "4.8",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -932,16 +918,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt31914057": {
+    "series/tt35465105": {
       "schemaVersion": 1,
-      "id": "tt31914057",
+      "id": "tt35465105",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31914057.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt35465105.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Shyam, an engineering graduate from Hyderabad, reluctantly takes up the job of Panchayat Secretary in Sivarapalli, a remote village in Telangana, due to a lack of job options. The show follows Shyam as he navigates the idiosyncrasies and absurdities of village life and his job while preparing for the GMAT, hoping to leave the village and move to the USA.",
-      "imdbRating": "7.2",
+      "synopsis": "Two families become entangled in revenge, greed, and payback. Rising tensions unearth buried secrets that impact multiple lives.",
+      "imdbRating": "7.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -958,16 +944,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "series/tt34733919": {
+    "series/tt31914057": {
       "schemaVersion": 1,
-      "id": "tt34733919",
+      "id": "tt31914057",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt34733919.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31914057.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "When 'god' goes on a killing spree in an idyllic village, a police officer with a traumatic past gets inadvertently pulled into the mystery.",
-      "imdbRating": "7.1",
+      "synopsis": "Shyam, an engineering graduate from Hyderabad, reluctantly takes up the job of Panchayat Secretary in Sivarapalli, a remote village in Telangana, due to a lack of job options. The show follows Shyam as he navigates the idiosyncrasies and absurdities of village life and his job while preparing for the GMAT, hoping to leave the village and move to the USA.",
+      "imdbRating": "7.2",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -986,16 +972,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt32047599": {
+    "series/tt34733919": {
       "schemaVersion": 1,
-      "id": "tt32047599",
+      "id": "tt34733919",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32047599.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt34733919.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "In the 1970s, the people of Amaragiri are devastated by a plague that causes memory loss. A detective, Rama Krishna, arrives to investigate the case. Will he find the cause or fall prey to the curse?",
-      "imdbRating": "7.3",
+      "synopsis": "When 'god' goes on a killing spree in an idyllic village, a police officer with a traumatic past gets inadvertently pulled into the mystery.",
+      "imdbRating": "7.1",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1014,16 +1000,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt31924772": {
+    "series/tt32047599": {
       "schemaVersion": 1,
-      "id": "tt31924772",
+      "id": "tt32047599",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31924772.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32047599.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Featuring genuine conversations, fun moments and a healthy dose of quirk- this is The Rana Daggubati Show. It’s not just another show, it’s an experience—one that dares to break norms and redefine entertainment by featuring fun and exciting conversations with stars from telugu industry and beyond.",
-      "imdbRating": "6.6",
+      "synopsis": "In the 1970s, the people of Amaragiri are devastated by a plague that causes memory loss. A detective, Rama Krishna, arrives to investigate the case. Will he find the cause or fall prey to the curse?",
+      "imdbRating": "7.3",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1042,16 +1028,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt33091601": {
+    "series/tt31924772": {
       "schemaVersion": 1,
-      "id": "tt33091601",
+      "id": "tt31924772",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt33091601.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31924772.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A lavish inheritance and a pharma empire lure a dead scientist's relatives to a remote island. The excitement turns into horror when they realise it's a trap.",
-      "imdbRating": "4.2",
+      "synopsis": "Featuring genuine conversations, fun moments and a healthy dose of quirk- this is The Rana Daggubati Show. It’s not just another show, it’s an experience—one that dares to break norms and redefine entertainment by featuring fun and exciting conversations with stars from telugu industry and beyond.",
+      "imdbRating": "6.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1070,16 +1056,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt30821976": {
+    "series/tt33091601": {
       "schemaVersion": 1,
-      "id": "tt30821976",
+      "id": "tt33091601",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30821976.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt33091601.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Balu, Ravi and Meenakshi, three employees at an IT company, are desperate to be 'benched', each for their own personal reasons. However, when confronted by their flaws, can each of them learn to overcome their issues and grow? 'Bench Life' stars Dr. Rajendra Prasad, Vaibhav, Charan Peri, Ritika Singh, Aakanksha Singh, Nayan Sarika, Venkatesh Kakumanu and Tanikella Bharani.",
-      "imdbRating": "7.2",
+      "synopsis": "A lavish inheritance and a pharma empire lure a dead scientist's relatives to a remote island. The excitement turns into horror when they realise it's a trap.",
+      "imdbRating": "4.2",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1098,16 +1084,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt15722548": {
+    "series/tt30821976": {
       "schemaVersion": 1,
-      "id": "tt15722548",
+      "id": "tt30821976",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15722548.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30821976.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Young, socially awkward yet morally grounded SI cadet Brinda stumbles upon a brutal murder with a chilling modus operandi. As the killer slips through her grasp, she faces personal and bureaucratic turmoil, but the hardest challenge is the moral reckoning that could define her career and conscience. Will Brinda uphold justice, or lose herself in the chaos closer to home?",
-      "imdbRating": "7.3",
+      "synopsis": "Balu, Ravi and Meenakshi, three employees at an IT company, are desperate to be 'benched', each for their own personal reasons. However, when confronted by their flaws, can each of them learn to overcome their issues and grow? 'Bench Life' stars Dr. Rajendra Prasad, Vaibhav, Charan Peri, Ritika Singh, Aakanksha Singh, Nayan Sarika, Venkatesh Kakumanu and Tanikella Bharani.",
+      "imdbRating": "7.2",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1126,16 +1112,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt28756614": {
+    "series/tt15722548": {
       "schemaVersion": 1,
-      "id": "tt28756614",
+      "id": "tt15722548",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt28756614.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15722548.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Pushpa, a courtesan, arrives in Peddapalli and falls in love with Darshi. While the couple prepares for their new life together, their dream to be married is shattered when Darshi gets forced to marry someone else.",
-      "imdbRating": "7.1",
+      "synopsis": "Young, socially awkward yet morally grounded SI cadet Brinda stumbles upon a brutal murder with a chilling modus operandi. As the killer slips through her grasp, she faces personal and bureaucratic turmoil, but the hardest challenge is the moral reckoning that could define her career and conscience. Will Brinda uphold justice, or lose herself in the chaos closer to home?",
+      "imdbRating": "7.3",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1154,16 +1140,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt32176549": {
+    "series/tt28756614": {
       "schemaVersion": 1,
-      "id": "tt32176549",
+      "id": "tt28756614",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32176549.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt28756614.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "When Madhan seeks refuge from gambling debt at his girlfriend Shashi empty family home, their clandestine love story becomes a two weeks game of comedic deception when the family returns unexpectedly early.",
-      "imdbRating": "9.1",
+      "synopsis": "Pushpa, a courtesan, arrives in Peddapalli and falls in love with Darshi. While the couple prepares for their new life together, their dream to be married is shattered when Darshi gets forced to marry someone else.",
+      "imdbRating": "7.1",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1182,16 +1168,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt32539169": {
+    "series/tt32176549": {
       "schemaVersion": 1,
-      "id": "tt32539169",
+      "id": "tt32176549",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32539169.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32176549.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Years after Sudheer and Pallavi are disowned by their families for defying the caste system, a tragedy brings them back to their hometown. Soon, they find themselves entangled in an accidental death.",
-      "imdbRating": "6.4",
+      "synopsis": "When Madhan seeks refuge from gambling debt at his girlfriend Shashi empty family home, their clandestine love story becomes a two weeks game of comedic deception when the family returns unexpectedly early.",
+      "imdbRating": "9.1",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1210,16 +1196,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt32468463": {
+    "series/tt32539169": {
       "schemaVersion": 1,
-      "id": "tt32468463",
+      "id": "tt32539169",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32468463.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32539169.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A spirit named Maya, cursed to live among mortals as punishment for a wicked deed, embarks on a mission to sacrifice 100 men to save her kind, but her resolve wavers when she encounters a kind-hearted young man named Krishna.",
-      "imdbRating": "4.8",
+      "synopsis": "Years after Sudheer and Pallavi are disowned by their families for defying the caste system, a tragedy brings them back to their hometown. Soon, they find themselves entangled in an accidental death.",
+      "imdbRating": "6.4",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1238,16 +1224,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt32501022": {
+    "series/tt32468463": {
       "schemaVersion": 1,
-      "id": "tt32501022",
+      "id": "tt32468463",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32501022.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32468463.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "It's the year 2896, in future city of Kasi, Bhairava is a bounty hunter with dreams of getting into the Complex, and BU-JZ1, an AI pilot of a Cargo ship, waiting for her promotion. At their lowest point, these two unlikely souls, find each other to set off a crackling story of ambition, adventure, partnership and mainly friendship.",
-      "imdbRating": "7.6",
+      "synopsis": "A spirit named Maya, cursed to live among mortals as punishment for a wicked deed, embarks on a mission to sacrifice 100 men to save her kind, but her resolve wavers when she encounters a kind-hearted young man named Krishna.",
+      "imdbRating": "4.8",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1266,15 +1252,15 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt31577377": {
+    "series/tt32501022": {
       "schemaVersion": 1,
-      "id": "tt31577377",
+      "id": "tt32501022",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31577377.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt32501022.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "This IPL season meet the Party animal Thulasi Ram from Thulasivanam.",
+      "synopsis": "It's the year 2896, in future city of Kasi, Bhairava is a bounty hunter with dreams of getting into the Complex, and BU-JZ1, an AI pilot of a Cargo ship, waiting for her promotion. At their lowest point, these two unlikely souls, find each other to set off a crackling story of ambition, adventure, partnership and mainly friendship.",
       "imdbRating": "7.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
@@ -1292,16 +1278,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "series/tt30852844": {
+    "series/tt31577377": {
       "schemaVersion": 1,
-      "id": "tt30852844",
+      "id": "tt31577377",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30852844.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt31577377.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Cleanliness is her obsession. But what happens when this fetish leads to a highly qualified professional getting mistaken for a housemaid?",
-      "imdbRating": "7.0",
+      "synopsis": "This IPL season meet the Party animal Thulasi Ram from Thulasivanam.",
+      "imdbRating": "7.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1320,16 +1306,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt29764006": {
+    "series/tt30852844": {
       "schemaVersion": 1,
-      "id": "tt29764006",
+      "id": "tt30852844",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29764006.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30852844.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A nostalgic trip down memory lane, delving into the everyday life of a middle-class family.",
-      "imdbRating": "8.7",
+      "synopsis": "Cleanliness is her obsession. But what happens when this fetish leads to a highly qualified professional getting mistaken for a housemaid?",
+      "imdbRating": "7.0",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1348,16 +1334,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt30490534": {
+    "series/tt29764006": {
       "schemaVersion": 1,
-      "id": "tt30490534",
+      "id": "tt29764006",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30490534.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29764006.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "In 'Karimnagar's Most Wanted' Four small-town dreamers face adversity after a real estate deal goes wrong. Framed by a corrupt politician, they endure prison horrors. Upon release, they turn the tables, becoming feared underworld figures. A clash with an influential foe tests their mettle, leading to a relentless battle for survival.",
-      "imdbRating": "8.0",
+      "synopsis": "A nostalgic trip down memory lane, delving into the everyday life of a middle-class family.",
+      "imdbRating": "8.7",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1376,16 +1362,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt30401803": {
+    "series/tt30490534": {
       "schemaVersion": 1,
-      "id": "tt30401803",
+      "id": "tt30490534",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30401803.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30490534.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A newly appointed police officer is assigned to a hit and run case, where a pregnant couple lost their child. What seems like a simple open and shut case, turns out to be a complicated web involving several seemingly unconnected people. To solve the case, the officer has to hunt down a serial killer, a trained Naxal, a suspended cop, and a terrorist organization, while facing his own painful past.",
-      "imdbRating": "7.5",
+      "synopsis": "In 'Karimnagar's Most Wanted' Four small-town dreamers face adversity after a real estate deal goes wrong. Framed by a corrupt politician, they endure prison horrors. Upon release, they turn the tables, becoming feared underworld figures. A clash with an influential foe tests their mettle, leading to a relentless battle for survival.",
+      "imdbRating": "8.0",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1404,16 +1390,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt29961423": {
+    "series/tt30401803": {
       "schemaVersion": 1,
-      "id": "tt29961423",
+      "id": "tt30401803",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29961423.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt30401803.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A young bride's life is in peril when she marries into a mysterious household. Despite her dark past, she is determined to uncover the secrets of her new family.",
-      "imdbRating": "6.4",
+      "synopsis": "A newly appointed police officer is assigned to a hit and run case, where a pregnant couple lost their child. What seems like a simple open and shut case, turns out to be a complicated web involving several seemingly unconnected people. To solve the case, the officer has to hunt down a serial killer, a trained Naxal, a suspended cop, and a terrorist organization, while facing his own painful past.",
+      "imdbRating": "7.5",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1432,6 +1418,34 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
+    "series/tt29961423": {
+      "schemaVersion": 1,
+      "id": "tt29961423",
+      "type": "series",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29961423.json",
+      "checkedAt": "2026-12-29T10:11:00.029Z",
+      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
+      "state": "ok",
+      "synopsis": "A young bride's life is in peril when she marries into a mysterious household. Despite her dark past, she is determined to uncover the secrets of her new family.",
+      "imdbRating": "6.4",
+      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
+      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
+      "ratingState": "ok"
+    },
+    "movie/tt31417054": {
+      "schemaVersion": 1,
+      "id": "tt31417054",
+      "type": "movie",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt31417054.json",
+      "checkedAt": "2026-12-29T10:11:00.029Z",
+      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
+      "state": "ok",
+      "synopsis": "Two close friends become entangled in a high-stakes conflict driven by power, ego, and vengeance, exploring how circumstances shape human nature.",
+      "imdbRating": "6.8",
+      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
+      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
+      "ratingState": "ok"
+    },
     "series/tt19868374": {
       "schemaVersion": 1,
       "id": "tt19868374",
@@ -1446,15 +1460,15 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt31417054": {
+    "movie/tt39818587": {
       "schemaVersion": 1,
-      "id": "tt31417054",
+      "id": "tt39818587",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt31417054.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39818587.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Two close friends become entangled in a high-stakes conflict driven by power, ego, and vengeance, exploring how circumstances shape human nature.",
+      "synopsis": "Follows an investigation into a double murder in 1999, with unexpected characters roped into the case as they search for justice amid intrigue and secrets.",
       "imdbRating": "6.8",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
@@ -1474,15 +1488,15 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt39818587": {
+    "movie/tt37161651": {
       "schemaVersion": 1,
-      "id": "tt39818587",
+      "id": "tt37161651",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39818587.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37161651.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Follows an investigation into a double murder in 1999, with unexpected characters roped into the case as they search for justice amid intrigue and secrets.",
+      "synopsis": "Two young people navigate their first experience of love, dealing with its powerful emotions and obstacles while discovering the delicate nature of newfound romance.",
       "imdbRating": "6.8",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
@@ -1494,21 +1508,21 @@
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29494549.json",
       "state": "unavailable",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
+      "lastAttemptAt": "2027-01-01T07:25:28.504Z",
       "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingAttemptedAt": "2027-01-01T07:25:28.504Z",
       "ratingState": "unavailable"
     },
-    "movie/tt37161651": {
+    "movie/tt42643672": {
       "schemaVersion": 1,
-      "id": "tt37161651",
+      "id": "tt42643672",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37161651.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt42643672.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Two young people navigate their first experience of love, dealing with its powerful emotions and obstacles while discovering the delicate nature of newfound romance.",
-      "imdbRating": "6.8",
+      "synopsis": "An aspiring fashion designer fights to prove himself against his father's wishes. Just as love enters his life, a mysterious disappearance sets him on an unforgettable journey into a hidden world where his true destiny awaits.",
+      "imdbRating": "5.7",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1527,16 +1541,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt42643672": {
+    "movie/tt37537340": {
       "schemaVersion": 1,
-      "id": "tt42643672",
+      "id": "tt37537340",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt42643672.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37537340.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "An aspiring fashion designer fights to prove himself against his father's wishes. Just as love enters his life, a mysterious disappearance sets him on an unforgettable journey into a hidden world where his true destiny awaits.",
-      "imdbRating": "5.7",
+      "synopsis": "Vasu Babu and Manga are living in their own blissful world, until a ruthless threat targets their romance. As powerful enemies move to separate them, Vasu must fight for his woman.",
+      "imdbRating": "3.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1555,16 +1569,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt37537340": {
+    "movie/tt43123022": {
       "schemaVersion": 1,
-      "id": "tt37537340",
+      "id": "tt43123022",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37537340.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43123022.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Vasu Babu and Manga are living in their own blissful world, until a ruthless threat targets their romance. As powerful enemies move to separate them, Vasu must fight for his woman.",
-      "imdbRating": "3.6",
+      "synopsis": "A middle-class man's carefully balanced life is turned upside down by unexpected challenges that test his dreams, relationships, and resilience. As he faces one setback after another, he discovers the true meaning of family, perseverance, and self-worth.",
+      "imdbRating": "5.5",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1583,16 +1597,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt43123022": {
+    "movie/tt40036552": {
       "schemaVersion": 1,
-      "id": "tt43123022",
+      "id": "tt40036552",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43123022.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt40036552.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A middle-class man's carefully balanced life is turned upside down by unexpected challenges that test his dreams, relationships, and resilience. As he faces one setback after another, he discovers the true meaning of family, perseverance, and self-worth.",
-      "imdbRating": "5.5",
+      "synopsis": "A young corporate worker relocates to his village and works remotely. While there, he develops a passion for agriculture and applies his expertise to modernize farming practices.",
+      "imdbRating": "4.8",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1611,16 +1625,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt40036552": {
+    "movie/tt41874413": {
       "schemaVersion": 1,
-      "id": "tt40036552",
+      "id": "tt41874413",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt40036552.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt41874413.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A young corporate worker relocates to his village and works remotely. While there, he develops a passion for agriculture and applies his expertise to modernize farming practices.",
-      "imdbRating": "4.8",
+      "synopsis": "A seemingly perfect couple's life takes an unsettling turn when an unexpected presence enters their world. What begins as admiration slowly spirals into emotional chaos, blurring the lines between love, attachment, and obsession.",
+      "imdbRating": "3.9",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1639,16 +1653,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt41874413": {
+    "movie/tt41993585": {
       "schemaVersion": 1,
-      "id": "tt41874413",
+      "id": "tt41993585",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt41874413.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt41993585.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A seemingly perfect couple's life takes an unsettling turn when an unexpected presence enters their world. What begins as admiration slowly spirals into emotional chaos, blurring the lines between love, attachment, and obsession.",
-      "imdbRating": "3.9",
+      "synopsis": "Three roommates borrow money from a dangerous lender to start a business. When their plan fails, they face serious consequences. Caught in a risky situation, they must use their wits to survive and fix their mistakes.",
+      "imdbRating": "4.3",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1667,16 +1681,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt41993585": {
+    "movie/tt38907371": {
       "schemaVersion": 1,
-      "id": "tt41993585",
+      "id": "tt38907371",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt41993585.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt38907371.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Three roommates borrow money from a dangerous lender to start a business. When their plan fails, they face serious consequences. Caught in a risky situation, they must use their wits to survive and fix their mistakes.",
-      "imdbRating": "4.3",
+      "synopsis": "Follows an aspiring politician who falls in love with Sukumari, a beautiful and soft-natured woman, while her father conceals a secret that threatens their relationship.",
+      "imdbRating": "4.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1695,16 +1709,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt38907371": {
+    "movie/tt43733008": {
       "schemaVersion": 1,
-      "id": "tt38907371",
+      "id": "tt43733008",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt38907371.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43733008.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Follows an aspiring politician who falls in love with Sukumari, a beautiful and soft-natured woman, while her father conceals a secret that threatens their relationship.",
-      "imdbRating": "4.6",
+      "synopsis": "Hidden secrets of four girls which can't be shared to outside world.",
+      "imdbRating": "8.0",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1723,16 +1737,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt43733008": {
+    "movie/tt41230714": {
       "schemaVersion": 1,
-      "id": "tt43733008",
+      "id": "tt41230714",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43733008.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt41230714.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Hidden secrets of four girls which can't be shared to outside world.",
-      "imdbRating": "8.0",
+      "synopsis": "A poor man struggles against his family's misfortune and discovers that it was caused by someone else. He then fights against him and helps society.",
+      "imdbRating": "7.4",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1751,16 +1765,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt41230714": {
+    "movie/tt40572470": {
       "schemaVersion": 1,
-      "id": "tt41230714",
+      "id": "tt40572470",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt41230714.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt40572470.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A poor man struggles against his family's misfortune and discovers that it was caused by someone else. He then fights against him and helps society.",
-      "imdbRating": "7.4",
+      "synopsis": "Munna, an ordinary boy in an ordinary world, sees a beauty that feels beyond his reach. While he struggles to become worthy of her, she is quietly learning to leave.",
+      "imdbRating": "7.8",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1779,16 +1793,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt40572470": {
+    "movie/tt42577497": {
       "schemaVersion": 1,
-      "id": "tt40572470",
+      "id": "tt42577497",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt40572470.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt42577497.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Munna, an ordinary boy in an ordinary world, sees a beauty that feels beyond his reach. While he struggles to become worthy of her, she is quietly learning to leave.",
-      "imdbRating": "7.8",
+      "synopsis": "A pregnant woman's murder in a suspected black magic ritual leads an officer to reopen a cold case. As those connected to the crime die mysteriously, the probe reveals a disturbing network of superstition, corruption, and secrets.",
+      "imdbRating": "6.2",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1807,16 +1821,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt42577497": {
+    "movie/tt37895011": {
       "schemaVersion": 1,
-      "id": "tt42577497",
+      "id": "tt37895011",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt42577497.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37895011.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A pregnant woman's murder in a suspected black magic ritual leads an officer to reopen a cold case. As those connected to the crime die mysteriously, the probe reveals a disturbing network of superstition, corruption, and secrets.",
-      "imdbRating": "6.2",
+      "synopsis": "Plagued by guilt and fear, an eccentric aristocrat retreats into his ancestral manor, creating an alternate world that deeply blurs reality and imagination.",
+      "imdbRating": "8.2",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1835,16 +1849,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt37895011": {
+    "movie/tt32065777": {
       "schemaVersion": 1,
-      "id": "tt37895011",
+      "id": "tt32065777",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37895011.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt32065777.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Plagued by guilt and fear, an eccentric aristocrat retreats into his ancestral manor, creating an alternate world that deeply blurs reality and imagination.",
-      "imdbRating": "8.2",
+      "synopsis": "A chosen warrior protects a mystical, serpent-bound Himalayan temple from those seeking to steal the power of the Brahma Kamalam, a divine relic.",
+      "imdbRating": "6.5",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1863,16 +1877,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt32065777": {
+    "movie/tt39388107": {
       "schemaVersion": 1,
-      "id": "tt32065777",
+      "id": "tt39388107",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt32065777.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39388107.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A chosen warrior protects a mystical, serpent-bound Himalayan temple from those seeking to steal the power of the Brahma Kamalam, a divine relic.",
-      "imdbRating": "6.5",
+      "synopsis": "Govind has spent years saving broken relationships until his own begins to fall apart. As long-buried truths come to light, can the man with all the answers find one for himself?",
+      "imdbRating": "7.9",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1891,16 +1905,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt39388107": {
+    "movie/tt35182033": {
       "schemaVersion": 1,
-      "id": "tt39388107",
+      "id": "tt35182033",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39388107.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt35182033.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Govind has spent years saving broken relationships until his own begins to fall apart. As long-buried truths come to light, can the man with all the answers find one for himself?",
-      "imdbRating": "7.9",
+      "synopsis": "A feared rowdy-turned-politician, Gedela Raju, is murdered on the night of his political rise in Kakinada. As the investigation unfolds, seven interconnected lives-driven by secrets, ambition, and betrayal-lead back to one shocking truth behind his death.",
+      "imdbRating": "4.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1919,34 +1933,6 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt35182033": {
-      "schemaVersion": 1,
-      "id": "tt35182033",
-      "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt35182033.json",
-      "checkedAt": "2026-12-29T10:11:00.029Z",
-      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
-      "state": "ok",
-      "synopsis": "A feared rowdy-turned-politician, Gedela Raju, is murdered on the night of his political rise in Kakinada. As the investigation unfolds, seven interconnected lives-driven by secrets, ambition, and betrayal-lead back to one shocking truth behind his death.",
-      "imdbRating": "4.6",
-      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
-      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
-      "ratingState": "ok"
-    },
-    "series/tt21617580": {
-      "schemaVersion": 1,
-      "id": "tt21617580",
-      "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21617580.json",
-      "checkedAt": "2026-12-29T10:11:00.029Z",
-      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
-      "state": "ok",
-      "synopsis": "Eight youngsters join a renowned IT company assuming that their struggles are over. But, their excitement is short-lived when they realise that life has more in store for them than they had imagined.",
-      "imdbRating": "7.6",
-      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
-      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
-      "ratingState": "ok"
-    },
     "movie/tt32237111": {
       "schemaVersion": 1,
       "id": "tt32237111",
@@ -1959,16 +1945,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "series/tt21265148": {
+    "series/tt21617580": {
       "schemaVersion": 1,
-      "id": "tt21265148",
+      "id": "tt21617580",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21265148.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21617580.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A quick-witted, aspiring detective strives to grow up as a professional, and he struggles to cope with the sluggish agency old personnel in which he is working.",
-      "imdbRating": "6.7",
+      "synopsis": "Eight youngsters join a renowned IT company assuming that their struggles are over. But, their excitement is short-lived when they realise that life has more in store for them than they had imagined.",
+      "imdbRating": "7.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -1987,16 +1973,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt21267508": {
+    "series/tt21265148": {
       "schemaVersion": 1,
-      "id": "tt21267508",
+      "id": "tt21265148",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21267508.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21265148.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "In Buchivolu village, Sarpanch Kodandam's son Gopal threatens to jump off a water tank for his crush Surekha. With his image and career at stake, Kodandam appoints SI Vamshi to find Surekha, who is missing.",
-      "imdbRating": "5.5",
+      "synopsis": "A quick-witted, aspiring detective strives to grow up as a professional, and he struggles to cope with the sluggish agency old personnel in which he is working.",
+      "imdbRating": "6.7",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2013,16 +1999,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "series/tt18341722": {
+    "series/tt21267508": {
       "schemaVersion": 1,
-      "id": "tt18341722",
+      "id": "tt21267508",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt18341722.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21267508.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A new generation of love stories, the love and fascination between the lovers, the dynamics of their relationships, their funny conversations and their conflicts.",
-      "imdbRating": "6.1",
+      "synopsis": "In Buchivolu village, Sarpanch Kodandam's son Gopal threatens to jump off a water tank for his crush Surekha. With his image and career at stake, Kodandam appoints SI Vamshi to find Surekha, who is missing.",
+      "imdbRating": "5.5",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2041,16 +2027,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt21048590": {
+    "series/tt18341722": {
       "schemaVersion": 1,
-      "id": "tt21048590",
+      "id": "tt18341722",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21048590.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt18341722.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Anya’s YouTube channel becomes popular when her viewers find hints of paranormal activity in her home. She uses the haunted house to her advantage, but dancing with the devil comes at a price.",
-      "imdbRating": "4.1",
+      "synopsis": "A new generation of love stories, the love and fascination between the lovers, the dynamics of their relationships, their funny conversations and their conflicts.",
+      "imdbRating": "6.1",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2069,16 +2055,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt20784064": {
+    "series/tt21048590": {
       "schemaVersion": 1,
-      "id": "tt20784064",
+      "id": "tt21048590",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt20784064.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt21048590.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Set in the backdrop of Anantapur, in 1993,  A dual murder takes place, setting off a series of unforeseen consequences and twists after a cop named Lenin embarks on an investigation.",
-      "imdbRating": "7.1",
+      "synopsis": "Anya’s YouTube channel becomes popular when her viewers find hints of paranormal activity in her home. She uses the haunted house to her advantage, but dancing with the devil comes at a price.",
+      "imdbRating": "4.1",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2097,16 +2083,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt19336492": {
+    "series/tt20784064": {
       "schemaVersion": 1,
-      "id": "tt19336492",
+      "id": "tt20784064",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt19336492.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt20784064.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "The assassination of Sri Ramulu, a communist labourer, causes a stir. Sri Ramulu's oldest son, Hari, is a Naxalite rebel operating from the forest using guerrilla warfare against the landlords, and the news of his father's death infuriates him. He takes it upon himself to find the person responsible for his father's murder, which sparks a conflict between the village's most powerful goons.",
-      "imdbRating": "6.5",
+      "synopsis": "Set in the backdrop of Anantapur, in 1993,  A dual murder takes place, setting off a series of unforeseen consequences and twists after a cop named Lenin embarks on an investigation.",
+      "imdbRating": "7.1",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2125,15 +2111,15 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt19372336": {
+    "series/tt19336492": {
       "schemaVersion": 1,
-      "id": "tt19372336",
+      "id": "tt19336492",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt19372336.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt19336492.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "After newlyweds Ajay and Geetha are brutally murdered, their families come together in grief. But the situation takes a new twist when the suspected killer arrives at their doorstep.",
+      "synopsis": "The assassination of Sri Ramulu, a communist labourer, causes a stir. Sri Ramulu's oldest son, Hari, is a Naxalite rebel operating from the forest using guerrilla warfare against the landlords, and the news of his father's death infuriates him. He takes it upon himself to find the person responsible for his father's murder, which sparks a conflict between the village's most powerful goons.",
       "imdbRating": "6.5",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
@@ -2153,16 +2139,19 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "series/tt18336500": {
+    "series/tt19372336": {
       "schemaVersion": 1,
-      "id": "tt18336500",
+      "id": "tt19372336",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt18336500.json",
-      "state": "unavailable",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
-      "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
-      "ratingState": "unavailable"
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt19372336.json",
+      "checkedAt": "2026-12-29T10:11:00.029Z",
+      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
+      "state": "ok",
+      "synopsis": "After newlyweds Ajay and Geetha are brutally murdered, their families come together in grief. But the situation takes a new twist when the suspected killer arrives at their doorstep.",
+      "imdbRating": "6.5",
+      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
+      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
+      "ratingState": "ok"
     },
     "movie/tt25402450": {
       "schemaVersion": 1,
@@ -2174,6 +2163,31 @@
       "state": "ok",
       "synopsis": "Follows Venkata Laxmi, a village girl who claims Sanju has been murdered, and introduces Mareechika, a US-returned woman, into his life, leading to shifting relationships and a murder investigation.",
       "imdbRating": "4.8",
+      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
+      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
+      "ratingState": "ok"
+    },
+    "series/tt18336500": {
+      "schemaVersion": 1,
+      "id": "tt18336500",
+      "type": "series",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt18336500.json",
+      "state": "unavailable",
+      "lastAttemptAt": "2027-01-01T07:25:28.504Z",
+      "error": "Synopsis metadata identity mismatch",
+      "ratingAttemptedAt": "2027-01-01T07:25:28.504Z",
+      "ratingState": "unavailable"
+    },
+    "movie/tt39286108": {
+      "schemaVersion": 1,
+      "id": "tt39286108",
+      "type": "movie",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39286108.json",
+      "checkedAt": "2026-12-29T10:11:00.029Z",
+      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
+      "state": "ok",
+      "synopsis": "When a little girl is hunted to be killed by a powerful politician and his ruthless criminal network, an unassuming dog groomer becomes her guardian angel as her fate dangles between survival and certain death.",
+      "imdbRating": "4.5",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2192,16 +2206,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt39286108": {
+    "movie/tt31101398": {
       "schemaVersion": 1,
-      "id": "tt39286108",
+      "id": "tt31101398",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39286108.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt31101398.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "When a little girl is hunted to be killed by a powerful politician and his ruthless criminal network, an unassuming dog groomer becomes her guardian angel as her fate dangles between survival and certain death.",
-      "imdbRating": "4.5",
+      "synopsis": "Follows three best friends on an 800-kilometer bicycle ride as they navigate friendship, self-discovery, and life's fears.",
+      "imdbRating": "6.9",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2220,16 +2234,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt31101398": {
+    "movie/tt43594823": {
       "schemaVersion": 1,
-      "id": "tt31101398",
+      "id": "tt43594823",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt31101398.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43594823.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Follows three best friends on an 800-kilometer bicycle ride as they navigate friendship, self-discovery, and life's fears.",
-      "imdbRating": "6.9",
+      "synopsis": "An accidental recording reveals a chilling crime, pushing Vaishnavi into a dangerous fight for truth and justice.",
+      "imdbRating": "6.8",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2248,16 +2262,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt43594823": {
+    "movie/tt43718525": {
       "schemaVersion": 1,
-      "id": "tt43594823",
+      "id": "tt43718525",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43594823.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43718525.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "An accidental recording reveals a chilling crime, pushing Vaishnavi into a dangerous fight for truth and justice.",
-      "imdbRating": "6.8",
+      "synopsis": "A writer is on the lookout for new a rental house after the owners of his current home ask him to vacate the place.",
+      "imdbRating": "9.2",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2274,16 +2288,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "movie/tt43718525": {
+    "movie/tt43489265": {
       "schemaVersion": 1,
-      "id": "tt43718525",
+      "id": "tt43489265",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43718525.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43489265.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A writer is on the lookout for new a rental house after the owners of his current home ask him to vacate the place.",
-      "imdbRating": "9.2",
+      "synopsis": "When a Pedda Pitta - a bird considered to be a messenger of death, is spotted in a village, the sarpanch proposes a bizzare solution to lift its curse. Will his plan work?",
+      "imdbRating": "9.0",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2302,31 +2316,6 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt43489265": {
-      "schemaVersion": 1,
-      "id": "tt43489265",
-      "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43489265.json",
-      "checkedAt": "2026-12-29T10:11:00.029Z",
-      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
-      "state": "ok",
-      "synopsis": "When a Pedda Pitta - a bird considered to be a messenger of death, is spotted in a village, the sarpanch proposes a bizzare solution to lift its curse. Will his plan work?",
-      "imdbRating": "9.0",
-      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
-      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
-      "ratingState": "ok"
-    },
-    "series/tt15151786": {
-      "schemaVersion": 1,
-      "id": "tt15151786",
-      "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15151786.json",
-      "state": "unavailable",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
-      "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
-      "ratingState": "unavailable"
-    },
     "movie/tt42316559": {
       "schemaVersion": 1,
       "id": "tt42316559",
@@ -2337,6 +2326,31 @@
       "state": "ok",
       "synopsis": "Follows a visually impaired girl and a boy who cannot walk as their lives intersect through a matchmaking arrangement.",
       "imdbRating": "7.2",
+      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
+      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
+      "ratingState": "ok"
+    },
+    "series/tt15151786": {
+      "schemaVersion": 1,
+      "id": "tt15151786",
+      "type": "series",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15151786.json",
+      "state": "unavailable",
+      "lastAttemptAt": "2027-01-01T07:25:28.504Z",
+      "error": "Synopsis metadata identity mismatch",
+      "ratingAttemptedAt": "2027-01-01T07:25:28.504Z",
+      "ratingState": "unavailable"
+    },
+    "movie/tt43349994": {
+      "schemaVersion": 1,
+      "id": "tt43349994",
+      "type": "movie",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43349994.json",
+      "checkedAt": "2026-12-29T10:11:00.029Z",
+      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
+      "state": "ok",
+      "synopsis": "Gopal, a voluntary teacher, faces a strange form of discrimination at his new posting but chooses to resist and assert his rights.",
+      "imdbRating": "8.7",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2353,16 +2367,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "movie/tt43349994": {
+    "movie/tt35992024": {
       "schemaVersion": 1,
-      "id": "tt43349994",
+      "id": "tt35992024",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt43349994.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt35992024.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Gopal, a voluntary teacher, faces a strange form of discrimination at his new posting but chooses to resist and assert his rights.",
-      "imdbRating": "8.7",
+      "synopsis": "Follows a man who becomes obsessively attached to a girl in love with someone else, descending into a dark psychological state as he struggles with rejection, leading to dangerous consequences.",
+      "imdbRating": "6.7",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2381,16 +2395,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt35992024": {
+    "movie/tt34545743": {
       "schemaVersion": 1,
-      "id": "tt35992024",
+      "id": "tt34545743",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt35992024.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt34545743.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Follows a man who becomes obsessively attached to a girl in love with someone else, descending into a dark psychological state as he struggles with rejection, leading to dangerous consequences.",
-      "imdbRating": "6.7",
+      "synopsis": "In the picturesque Godavari villages, a kind-hearted auto driver and a spirited college girl fall in love, but their bond is tested by her father's expectations and unforeseen challenges.",
+      "imdbRating": "7.2",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2409,16 +2423,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt34545743": {
+    "movie/tt38907386": {
       "schemaVersion": 1,
-      "id": "tt34545743",
+      "id": "tt38907386",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt34545743.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt38907386.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "In the picturesque Godavari villages, a kind-hearted auto driver and a spirited college girl fall in love, but their bond is tested by her father's expectations and unforeseen challenges.",
-      "imdbRating": "7.2",
+      "synopsis": "An attendant on a flight from Dubai to Kochi gets caught up in a dangerous situation.",
+      "imdbRating": "5.4",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2437,16 +2451,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt38907386": {
+    "movie/tt39708015": {
       "schemaVersion": 1,
-      "id": "tt38907386",
+      "id": "tt39708015",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt38907386.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39708015.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "An attendant on a flight from Dubai to Kochi gets caught up in a dangerous situation.",
-      "imdbRating": "5.4",
+      "synopsis": "Follows Indians facing challenges while trying to travel to the USA and the struggles they encounter after reaching there.",
+      "imdbRating": "4.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2465,16 +2479,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt39708015": {
+    "movie/tt40108671": {
       "schemaVersion": 1,
-      "id": "tt39708015",
+      "id": "tt40108671",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39708015.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt40108671.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Follows Indians facing challenges while trying to travel to the USA and the struggles they encounter after reaching there.",
-      "imdbRating": "4.6",
+      "synopsis": "4 friends of the Cult Gang are chosen as heroes in a film,but shooting stops due to financial issues.To save their dream,they do kidnapping for money and get trapped in risky trouble involving faction leader Rami Reddy.Will they survive?",
+      "imdbRating": "9.3",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2493,16 +2507,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt40108671": {
+    "movie/tt35027300": {
       "schemaVersion": 1,
-      "id": "tt40108671",
+      "id": "tt35027300",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt40108671.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt35027300.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "4 friends of the Cult Gang are chosen as heroes in a film,but shooting stops due to financial issues.To save their dream,they do kidnapping for money and get trapped in risky trouble involving faction leader Rami Reddy.Will they survive?",
-      "imdbRating": "9.3",
+      "synopsis": "Leelavathi is a successful and spirited film director whose marriage with Ram Sethu begins falling apart. The relationship is strained by ego, changing gender roles, and the husband feeling overshadowed by his wife's success. Things complicate further when Sethu asks for a divorce and admits he has feelings for another woman, Nicola Sebastian. The couple is then forced to confront unresolved feelings and unearth hidden truths about their marriage.",
+      "imdbRating": "3.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2521,16 +2535,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt35027300": {
+    "movie/tt33090909": {
       "schemaVersion": 1,
-      "id": "tt35027300",
+      "id": "tt33090909",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt35027300.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt33090909.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Leelavathi is a successful and spirited film director whose marriage with Ram Sethu begins falling apart. The relationship is strained by ego, changing gender roles, and the husband feeling overshadowed by his wife's success. Things complicate further when Sethu asks for a divorce and admits he has feelings for another woman, Nicola Sebastian. The couple is then forced to confront unresolved feelings and unearth hidden truths about their marriage.",
-      "imdbRating": "3.6",
+      "synopsis": "Karthik, a rebellious troublemaker, clashes violently with local criminals and must confront them to protect his family.",
+      "imdbRating": "3.3",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2549,16 +2563,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt33090909": {
+    "movie/tt37919259": {
       "schemaVersion": 1,
-      "id": "tt33090909",
+      "id": "tt37919259",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt33090909.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37919259.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Karthik, a rebellious troublemaker, clashes violently with local criminals and must confront them to protect his family.",
-      "imdbRating": "3.3",
+      "synopsis": "A detective's relentless pursuit of a serial killer becomes a dangerous obsession as bodies multiply across the city. Each clue draws him deeper into darkness, blurring the boundaries between duty and destiny.",
+      "imdbRating": "6.2",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2577,16 +2591,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt37919259": {
+    "movie/tt36822352": {
       "schemaVersion": 1,
-      "id": "tt37919259",
+      "id": "tt36822352",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37919259.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt36822352.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A detective's relentless pursuit of a serial killer becomes a dangerous obsession as bodies multiply across the city. Each clue draws him deeper into darkness, blurring the boundaries between duty and destiny.",
-      "imdbRating": "6.2",
+      "synopsis": "After a devastating cyclone displaces a fishing community, they seek refuge only to fall under the control of ruthless drug dealers. Amid the turmoil, a carefree young fisherman is forced to grow up after a personal tragedy, torn between love and his duty to protect his people, as he rises to stand against oppression.",
+      "imdbRating": "7.4",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2605,16 +2619,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt36822352": {
+    "movie/tt38162660": {
       "schemaVersion": 1,
-      "id": "tt36822352",
+      "id": "tt38162660",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt36822352.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt38162660.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "After a devastating cyclone displaces a fishing community, they seek refuge only to fall under the control of ruthless drug dealers. Amid the turmoil, a carefree young fisherman is forced to grow up after a personal tragedy, torn between love and his duty to protect his people, as he rises to stand against oppression.",
-      "imdbRating": "7.4",
+      "synopsis": "In a remote 1996 village, a shared television vanishes, causing chaos and suspicion. As the community searches for it, one man becomes caught up in the mystery with unexpected results.",
+      "imdbRating": "4.7",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2633,16 +2647,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt38162660": {
+    "movie/tt35064785": {
       "schemaVersion": 1,
-      "id": "tt38162660",
+      "id": "tt35064785",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt38162660.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt35064785.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "In a remote 1996 village, a shared television vanishes, causing chaos and suspicion. As the community searches for it, one man becomes caught up in the mystery with unexpected results.",
-      "imdbRating": "4.7",
+      "synopsis": "In a village divided between Karmani and Dharmani lineages, Chandu and Bujjamma are born into rival sides of a feud and grown as enemies. When love blossoms between them, it disrupts the village's beliefs about loyalty, identity, and fate.",
+      "imdbRating": "7.0",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2661,16 +2675,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt35064785": {
+    "movie/tt30413898": {
       "schemaVersion": 1,
-      "id": "tt35064785",
+      "id": "tt30413898",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt35064785.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt30413898.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "In a village divided between Karmani and Dharmani lineages, Chandu and Bujjamma are born into rival sides of a feud and grown as enemies. When love blossoms between them, it disrupts the village's beliefs about loyalty, identity, and fate.",
-      "imdbRating": "7.0",
+      "synopsis": "Follows an angry convict seeking vengeance against his former girlfriend who betrayed him.",
+      "imdbRating": "7.4",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2686,16 +2700,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "movie/tt30413898": {
+    "movie/tt41526046": {
       "schemaVersion": 1,
-      "id": "tt30413898",
+      "id": "tt41526046",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt30413898.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt41526046.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Follows an angry convict seeking vengeance against his former girlfriend who betrayed him.",
-      "imdbRating": "7.4",
+      "synopsis": "A rural comedy drama about a soft spoken man whose life turned upside down after he married his childhood love.",
+      "imdbRating": "4.9",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2714,16 +2728,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt41526046": {
+    "movie/tt34464200": {
       "schemaVersion": 1,
-      "id": "tt41526046",
+      "id": "tt34464200",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt41526046.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt34464200.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A rural comedy drama about a soft spoken man whose life turned upside down after he married his childhood love.",
-      "imdbRating": "4.9",
+      "synopsis": "Amid the chaos of a vibrant Telugu wedding, Surya races against Laggam Time to confess his love to the bride-to-be, only to trigger a groom's disappearance that sends the entire celebration into comic mayhem.",
+      "imdbRating": "9.5",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2742,16 +2756,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
     },
-    "movie/tt34464200": {
+    "movie/tt31593809": {
       "schemaVersion": 1,
-      "id": "tt34464200",
+      "id": "tt31593809",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt34464200.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt31593809.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Amid the chaos of a vibrant Telugu wedding, Surya races against Laggam Time to confess his love to the bride-to-be, only to trigger a groom's disappearance that sends the entire celebration into comic mayhem.",
-      "imdbRating": "9.5",
+      "synopsis": "A seasoned motocross rider returns to the grueling sport he once abandoned, confronting fierce competition and a father who might push him to the brink.",
+      "imdbRating": "6.3",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2768,16 +2782,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "movie/tt31593809": {
+    "movie/tt36451817": {
       "schemaVersion": 1,
-      "id": "tt31593809",
+      "id": "tt36451817",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt31593809.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt36451817.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "A seasoned motocross rider returns to the grueling sport he once abandoned, confronting fierce competition and a father who might push him to the brink.",
-      "imdbRating": "6.3",
+      "synopsis": "Returning home after a decade, an NRI chasing romance inadvertently awakens an ancient darkness long feared by his village. As the threat intensifies, love turns deadly and life hangs in the balance.",
+      "imdbRating": "6.6",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2796,16 +2810,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
     },
-    "movie/tt36451817": {
+    "movie/tt29722301": {
       "schemaVersion": 1,
-      "id": "tt36451817",
+      "id": "tt29722301",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt36451817.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt29722301.json",
       "checkedAt": "2026-12-29T10:11:00.029Z",
       "lastAttemptAt": "2026-12-29T10:11:00.029Z",
       "state": "ok",
-      "synopsis": "Returning home after a decade, an NRI chasing romance inadvertently awakens an ancient darkness long feared by his village. As the threat intensifies, love turns deadly and life hangs in the balance.",
-      "imdbRating": "6.6",
+      "synopsis": "Sodara is a heartfelt story set in a rural village where deep-rooted traditions and strong family values shape everyday life. At its center are two brothers-Chiru, the elder, known for his responsibility and unwavering sense of duty, and Pavan, the younger, whose charm and impulsiveness often get him into trouble.",
+      "imdbRating": "5.5",
       "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
       "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
       "ratingState": "ok"
@@ -2824,34 +2838,6 @@
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
     },
-    "movie/tt29722301": {
-      "schemaVersion": 1,
-      "id": "tt29722301",
-      "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt29722301.json",
-      "checkedAt": "2026-12-29T10:11:00.029Z",
-      "lastAttemptAt": "2026-12-29T10:11:00.029Z",
-      "state": "ok",
-      "synopsis": "Sodara is a heartfelt story set in a rural village where deep-rooted traditions and strong family values shape everyday life. At its center are two brothers-Chiru, the elder, known for his responsibility and unwavering sense of duty, and Pavan, the younger, whose charm and impulsiveness often get him into trouble.",
-      "imdbRating": "5.5",
-      "ratingCheckedAt": "2026-12-29T10:23:19.529Z",
-      "ratingAttemptedAt": "2026-12-29T10:23:19.529Z",
-      "ratingState": "ok"
-    },
-    "series/tt9861940": {
-      "schemaVersion": 1,
-      "id": "tt9861940",
-      "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt9861940.json",
-      "checkedAt": "2026-12-29T10:15:24.806Z",
-      "lastAttemptAt": "2026-12-29T10:15:24.806Z",
-      "state": "ok",
-      "synopsis": "Revolves around a woman struggling to free herself from the daily doldrums of marriage. After her workaholic husband, who barely notices her, forgets their wedding anniversary, Subbu takes her friend's well-intentioned advice and decides to take a day off for herself. The series then follows her one-day escapade.",
-      "imdbRating": "5.0",
-      "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
-      "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
-      "ratingState": "ok"
-    },
     "movie/tt38355298": {
       "schemaVersion": 1,
       "id": "tt38355298",
@@ -2866,16 +2852,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
     },
-    "series/tt9486344": {
+    "series/tt9861940": {
       "schemaVersion": 1,
-      "id": "tt9486344",
+      "id": "tt9861940",
       "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt9486344.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt9861940.json",
       "checkedAt": "2026-12-29T10:15:24.806Z",
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
-      "synopsis": "The story revolves around Madhur Anand and his missing wife, Vaishnavi. When Madhur lodges a complaint with the police about his missing wife, he realises that the police aren't in any urgency to resolve the case. Upset, Madhur decides to unearth the mystery behind his missing wife himself. Will Madhur be able to find out about his missing wife alone forms the rest of the story.",
-      "imdbRating": "7.8",
+      "synopsis": "Revolves around a woman struggling to free herself from the daily doldrums of marriage. After her workaholic husband, who barely notices her, forgets their wedding anniversary, Subbu takes her friend's well-intentioned advice and decides to take a day off for herself. The series then follows her one-day escapade.",
+      "imdbRating": "5.0",
       "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
@@ -2894,6 +2880,34 @@
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
     },
+    "series/tt9486344": {
+      "schemaVersion": 1,
+      "id": "tt9486344",
+      "type": "series",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt9486344.json",
+      "checkedAt": "2026-12-29T10:15:24.806Z",
+      "lastAttemptAt": "2026-12-29T10:15:24.806Z",
+      "state": "ok",
+      "synopsis": "The story revolves around Madhur Anand and his missing wife, Vaishnavi. When Madhur lodges a complaint with the police about his missing wife, he realises that the police aren't in any urgency to resolve the case. Upset, Madhur decides to unearth the mystery behind his missing wife himself. Will Madhur be able to find out about his missing wife alone forms the rest of the story.",
+      "imdbRating": "7.8",
+      "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
+      "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
+      "ratingState": "ok"
+    },
+    "movie/tt33610673": {
+      "schemaVersion": 1,
+      "id": "tt33610673",
+      "type": "movie",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt33610673.json",
+      "checkedAt": "2026-12-29T10:15:24.806Z",
+      "lastAttemptAt": "2026-12-29T10:15:24.806Z",
+      "state": "ok",
+      "synopsis": "In a quiet village where gossip spreads faster than the wind, a swaggering young man becomes the talk of the town after his wedding night sparks unexpected rumours. What follows is a hilarious chain of misunderstandings, ego clashes, and small-town chaos. Mension House Mallesh is a lively rural entertainer packed with satire and nonstop laughter.",
+      "imdbRating": "5.7",
+      "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
+      "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
+      "ratingState": "ok"
+    },
     "series/tt13545860": {
       "schemaVersion": 1,
       "id": "tt13545860",
@@ -2906,16 +2920,16 @@
       "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
       "ratingState": "missing"
     },
-    "movie/tt33610673": {
+    "movie/tt40744793": {
       "schemaVersion": 1,
-      "id": "tt33610673",
+      "id": "tt40744793",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt33610673.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt40744793.json",
       "checkedAt": "2026-12-29T10:15:24.806Z",
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
-      "synopsis": "In a quiet village where gossip spreads faster than the wind, a swaggering young man becomes the talk of the town after his wedding night sparks unexpected rumours. What follows is a hilarious chain of misunderstandings, ego clashes, and small-town chaos. Mension House Mallesh is a lively rural entertainer packed with satire and nonstop laughter.",
-      "imdbRating": "5.7",
+      "synopsis": "A young Foley artist has grown up hearing a mysterious voice called Suyodhana and often visualises a figure resembling Duryodhana. Raised by his mother and supported by his childhood friend and partner, his life takes a turn when he is accused of his father’s murder, leading to an investigation that uncovers deeper layers of his past.",
+      "imdbRating": "5.2",
       "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
@@ -2934,19 +2948,17 @@
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
     },
-    "movie/tt40744793": {
+    "movie/tt37617685": {
       "schemaVersion": 1,
-      "id": "tt40744793",
+      "id": "tt37617685",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt40744793.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37617685.json",
       "checkedAt": "2026-12-29T10:15:24.806Z",
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
-      "synopsis": "A young Foley artist has grown up hearing a mysterious voice called Suyodhana and often visualises a figure resembling Duryodhana. Raised by his mother and supported by his childhood friend and partner, his life takes a turn when he is accused of his father’s murder, leading to an investigation that uncovers deeper layers of his past.",
-      "imdbRating": "5.2",
-      "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
-      "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
-      "ratingState": "ok"
+      "synopsis": "A young escort is lured to a farmhouse and brutally assaulted by a gang. Left for dead, she survives and, the next day, rises in a drug-fueled rage to exact violent revenge. A raw story of trauma and retribution.",
+      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
+      "ratingState": "missing"
     },
     "series/tt9025352": {
       "schemaVersion": 1,
@@ -2962,29 +2974,6 @@
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
     },
-    "movie/tt37617685": {
-      "schemaVersion": 1,
-      "id": "tt37617685",
-      "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt37617685.json",
-      "checkedAt": "2026-12-29T10:15:24.806Z",
-      "lastAttemptAt": "2026-12-29T10:15:24.806Z",
-      "state": "ok",
-      "synopsis": "A young escort is lured to a farmhouse and brutally assaulted by a gang. Left for dead, she survives and, the next day, rises in a drug-fueled rage to exact violent revenge. A raw story of trauma and retribution.",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
-      "ratingState": "missing"
-    },
-    "series/tt12368910": {
-      "schemaVersion": 1,
-      "id": "tt12368910",
-      "type": "series",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12368910.json",
-      "state": "unavailable",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
-      "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
-      "ratingState": "unavailable"
-    },
     "movie/tt36256491": {
       "schemaVersion": 1,
       "id": "tt36256491",
@@ -2995,6 +2984,34 @@
       "state": "ok",
       "synopsis": "A chance reunion. An unfinished love. When Ram and Mithila meet again, one night changes everything - turning their story into an unexpected search. A journey of love, memories, and mystery that keeps you hooked till the end.",
       "imdbRating": "8.0",
+      "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
+      "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
+      "ratingState": "ok"
+    },
+    "series/tt12368910": {
+      "schemaVersion": 1,
+      "id": "tt12368910",
+      "type": "series",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt12368910.json",
+      "checkedAt": "2027-01-01T07:25:28.504Z",
+      "lastAttemptAt": "2027-01-01T07:25:28.504Z",
+      "state": "ok",
+      "synopsis": "Due to certain circumstances Avani, a maid Marries Akshay, Singapore returned son of RadhaKrishna. Her problems increase as she struggles to become a deserving daughter in law. Will she prove to be a deserving daughter-in -law?",
+      "imdbRating": "8.4",
+      "ratingCheckedAt": "2027-01-01T07:25:28.504Z",
+      "ratingAttemptedAt": "2027-01-01T07:25:28.504Z",
+      "ratingState": "ok"
+    },
+    "movie/tt14338246": {
+      "schemaVersion": 1,
+      "id": "tt14338246",
+      "type": "movie",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt14338246.json",
+      "checkedAt": "2026-12-29T10:15:24.806Z",
+      "lastAttemptAt": "2026-12-29T10:15:24.806Z",
+      "state": "ok",
+      "synopsis": "A tribal boy is shaped by the values of his teacher, who gives him the name 'Bhagat Singh'. He grows up deeply rooted in strong morals, which guide his actions throughout his life.He stands firm against injustice and takes on powerful evil forces, even when facing overwhelming odds.",
+      "imdbRating": "4.0",
       "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
@@ -3013,16 +3030,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
     },
-    "movie/tt14338246": {
+    "movie/tt40541175": {
       "schemaVersion": 1,
-      "id": "tt14338246",
+      "id": "tt40541175",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt14338246.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt40541175.json",
       "checkedAt": "2026-12-29T10:15:24.806Z",
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
-      "synopsis": "A tribal boy is shaped by the values of his teacher, who gives him the name 'Bhagat Singh'. He grows up deeply rooted in strong morals, which guide his actions throughout his life.He stands firm against injustice and takes on powerful evil forces, even when facing overwhelming odds.",
-      "imdbRating": "4.0",
+      "synopsis": "Hema and Arun’s bond begins with a chance accident and grows closer with time. But with Hema already married, emotions start to complicate everything. Will this connection cost her the life she has built?",
+      "imdbRating": "5.5",
       "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
@@ -3041,16 +3058,16 @@
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
     },
-    "movie/tt40541175": {
+    "movie/tt39821405": {
       "schemaVersion": 1,
-      "id": "tt40541175",
+      "id": "tt39821405",
       "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt40541175.json",
+      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39821405.json",
       "checkedAt": "2026-12-29T10:15:24.806Z",
       "lastAttemptAt": "2026-12-29T10:15:24.806Z",
       "state": "ok",
-      "synopsis": "Hema and Arun’s bond begins with a chance accident and grows closer with time. But with Hema already married, emotions start to complicate everything. Will this connection cost her the life she has built?",
-      "imdbRating": "5.5",
+      "synopsis": "Nilave traces the journey of Arjun, a lonely and emotionally anxious young man searching for companionship. In a world of fleeting connections, he discovers a magical love and goes to extraordinary lengths to make it eternal.",
+      "imdbRating": "7.9",
       "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
@@ -3065,20 +3082,6 @@
       "state": "ok",
       "synopsis": "Two friends, Amrutham and Anjaneyulu, come up with different plans to boost their hotel business. In the process, they make silly mistakes and fail hysterically.",
       "imdbRating": "9.6",
-      "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
-      "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
-      "ratingState": "ok"
-    },
-    "movie/tt39821405": {
-      "schemaVersion": 1,
-      "id": "tt39821405",
-      "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt39821405.json",
-      "checkedAt": "2026-12-29T10:15:24.806Z",
-      "lastAttemptAt": "2026-12-29T10:15:24.806Z",
-      "state": "ok",
-      "synopsis": "Nilave traces the journey of Arjun, a lonely and emotionally anxious young man searching for companionship. In a world of fleeting connections, he discovers a magical love and goes to extraordinary lengths to make it eternal.",
-      "imdbRating": "7.9",
       "ratingCheckedAt": "2026-12-29T10:23:34.062Z",
       "ratingAttemptedAt": "2026-12-29T10:23:34.062Z",
       "ratingState": "ok"
@@ -8593,7 +8596,7 @@
       "lastAttemptAt": "2026-12-29T20:17:34.229Z",
       "state": "ok",
       "synopsis": "Radha, a blind guy meets Krishna when things are not fine in their lives. Radha hides his disability to Krishna and faces a lot of problems.",
-      "ratingAttemptedAt": "2026-12-31T07:00:38.395Z",
+      "ratingAttemptedAt": "2027-01-01T07:25:28.504Z",
       "ratingState": "missing"
     },
     "movie/tt26743568": {
@@ -11633,28 +11636,13 @@
       "ratingCheckedAt": "2026-12-30T06:59:40.039Z",
       "ratingAttemptedAt": "2026-12-30T06:59:40.039Z",
       "ratingState": "ok"
-    },
-    "movie/tt50986746": {
-      "schemaVersion": 1,
-      "id": "tt50986746",
-      "type": "movie",
-      "sourceUrl": "https://v3-cinemeta.strem.io/meta/movie/tt50986746.json",
-      "checkedAt": "2026-12-31T20:06:27.050Z",
-      "lastAttemptAt": "2026-12-31T20:06:27.050Z",
-      "state": "ok",
-      "synopsis": "Bala, a young village electrician living a simple life, embarks on an extraordinary journey of love, fantasy, comedy, adventure, and mystery. Strange events tie his family's past to his village's future, bringing unimaginable challenges.",
-      "imdbRating": "9.5",
-      "ratingCheckedAt": "2026-12-31T20:06:27.050Z",
-      "ratingAttemptedAt": "2026-12-31T20:06:27.050Z",
-      "ratingState": "ok"
     }
   },
   "warnings": [
-    "series/tt15151786: Synopsis metadata identity mismatch",
-    "series/tt18336500: Synopsis metadata identity mismatch",
     "series/tt29494549: Synopsis metadata identity mismatch",
-    "series/tt12368910: Synopsis metadata identity mismatch"
+    "series/tt15151786: Synopsis metadata identity mismatch",
+    "series/tt18336500: Synopsis metadata identity mismatch"
   ],
-  "attempted": 39,
+  "attempted": 5,
   "pending": 0
 }
