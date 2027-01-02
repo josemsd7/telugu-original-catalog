@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T20:14:03.681Z",
+  "checkedAt": "2027-01-02T06:55:51.671Z",
   "entries": {
     "movie/tt43731538": {
       "schemaVersion": 1,
@@ -1508,9 +1508,9 @@
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt29494549.json",
       "state": "unavailable",
-      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-02T06:55:51.671Z",
       "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
+      "ratingAttemptedAt": "2027-01-02T06:55:51.671Z",
       "ratingState": "unavailable"
     },
     "movie/tt42643672": {
@@ -2173,9 +2173,9 @@
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt18336500.json",
       "state": "unavailable",
-      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-02T06:55:51.671Z",
       "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
+      "ratingAttemptedAt": "2027-01-02T06:55:51.671Z",
       "ratingState": "unavailable"
     },
     "movie/tt39286108": {
@@ -2336,9 +2336,9 @@
       "type": "series",
       "sourceUrl": "https://v3-cinemeta.strem.io/meta/series/tt15151786.json",
       "state": "unavailable",
-      "lastAttemptAt": "2027-01-01T20:14:03.681Z",
+      "lastAttemptAt": "2027-01-02T06:55:51.671Z",
       "error": "Synopsis metadata identity mismatch",
-      "ratingAttemptedAt": "2027-01-01T20:14:03.681Z",
+      "ratingAttemptedAt": "2027-01-02T06:55:51.671Z",
       "ratingState": "unavailable"
     },
     "movie/tt43349994": {
@@ -11639,10 +11639,10 @@
     }
   },
   "warnings": [
-    "series/tt15151786: Synopsis metadata identity mismatch",
     "series/tt29494549: Synopsis metadata identity mismatch",
-    "series/tt18336500: Synopsis metadata identity mismatch"
+    "series/tt18336500: Synopsis metadata identity mismatch",
+    "series/tt15151786: Synopsis metadata identity mismatch"
   ],
-  "attempted": 37,
+  "attempted": 3,
   "pending": 0
 }
